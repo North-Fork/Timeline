@@ -12,6 +12,18 @@ Also works for CVs. See Data Formats below.
 
 It loads by default the data from a local file. You can drag your own file into the file drop box, or give it a Google Sheet URL. The Google Sheet must be Published. Terrible things will happen if your file is not formatted properlly. See Data Format section below.
 
+## Tested Platforms
+
+This app has been tested on the following platforms only. Contributors should note any regressions on these targets and test on them before submitting changes.
+
+| Platform | Browser | Notes |
+|----------|---------|-------|
+| macOS | Brave | Primary development browser |
+| iPhone 14, iOS 26.2 | Safari | |
+| iPad Pro 11" 4th gen, iOS 26.2 | Safari | |
+
+---
+
 ## Getting Started
 
 ### Recommended: Chrome or Brave
@@ -57,16 +69,26 @@ Browsers other than Chrome/Brave block local file access, so the data cannot loa
 
 ## Loading Data
 
-Three ways to load data:
-
 **1. Pre-generated local file (default, fastest)**
 The timeline loads `timeline-data.xlsx` automatically on startup via the pre-built `data/timeline-data/timeline-data.js` file.
 
 **2. Drag and drop**
-Drag any `.xlsx` or `.csv` file onto the drop zone in the sidebar.
+Drag a file onto the drop zone in the sidebar, or click **Browse for file**. Supported formats:
 
-**3. Google Sheets**
-Paste a published Google Sheets URL into the URL field in the sidebar and click **Load** (or press Enter). The sheet must be published to the web (**File → Share → Publish to web**). The URL is remembered between sessions but is never fetched automatically — click Load each time you want to refresh.
+| File type | Use for |
+|-----------|---------|
+| `.xlsx` / `.csv` | Events (research/project data) or CV |
+| `.txt` | CV plain text |
+| `.json` | ORCID record export |
+
+**3. URL / ID field**
+Paste a URL or ID into the field below the drop zone and click **Load** (or press Enter). The value is remembered between sessions but never fetched automatically. Supported inputs:
+
+| Input | What it loads |
+|-------|--------------|
+| Google Sheets URL | Published spreadsheet (must be published to web via **File → Share → Publish to web**) |
+| Google Doc URL | Published CV Google Doc |
+| ORCID iD | Bare iD (`0000-0001-5000-0007`) or full URL (`https://orcid.org/…`) — fetched live from the ORCID public API |
 
 ---
 
@@ -82,19 +104,30 @@ python3 data/timeline-data/make_data_js.py
 
 ### CV data
 
-Replace `data/cv-data/cv.txt` with your own CV text file of the same name, then run:
+Paste the URL of your published Google Doc CV into the URL field and click **Load** — no local files needed.
 
-```
-python3 data/cv-data/generate_cv_xlsx.py
-python3 data/cv-data/make_cv_data_js.py
-```
+#### Public and private CV data (collaborator note)
 
-Alternatively, paste the URL of your published Google Doc CV into the URL field and click **Load** — no local files needed.
+The CV timeline has two builds:
 
-Requires Python 3 and the openpyxl library:
-```
-pip3 install openpyxl
-```
+| Build | Data | How to access |
+|-------|------|---------------|
+| **Public** | Research-Creation only | Add `?public` to the URL — e.g. `index.html?public` |
+| **Private** | All CV sections | Local only — not in this repo |
+
+`cv-data-public.js` (Research-Creation) is auto-generated weekly by GitHub Actions and committed to this repo. It is the only CV data file collaborators need to work with.
+
+The full private CV (`cv-data.js`, containing Funding and Teaching & Service sections) is gitignored and never pushed. It is generated locally by the repo owner only and is not available to collaborators.
+
+---
+
+## Filters
+
+The **Filters** section in the sidebar controls which events are visible on the timeline.
+
+### Category reorder
+
+The Category section shows a ⠿ drag handle to the left of each row. Drag rows up or down to reorder the timeline lanes — the order updates live as you drag. Your custom order persists across page refreshes and is saved and restored with View files.
 
 ---
 
@@ -190,7 +223,9 @@ Recognised team roles (in display order): `RA-Undergraduate`, `RA-Masters`, `RA-
 
 ### CV Data
 
-There is no auto-loaded CV file — you must load CV data manually each session using one of the three methods below.
+The CV Data handling is currently optimized to read Jason Lewis' CV format. It is not a general purpose CV parser yet, though if you format your CV in a similar way, it should work.
+
+There is no auto-loaded CV file — you must load CV data manually each session using one of the four methods below.
 
 **Method 1 — Drag and drop (or Browse) a `.txt` file**
 
@@ -205,6 +240,10 @@ Paste the published URL of a Google Doc CV into the URL field and click **Load**
 **Method 3 — From an Excel or CSV file (`.xlsx` / `.csv`)**
 
 The file should have a `Group` column (the CV section name, e.g. *Employment*, *Books*, *Solo Exhibitions*) plus `start date`, `end date`, `headline`, and `description` columns. Drag the file onto the drop zone or use **Browse file**. Run `data/cv-data/make_cv_data_js.py` to pre-generate a local data file that loads automatically on startup (advanced use).
+
+**Method 4 — Load from ORCID**
+
+Paste your ORCID iD (e.g. `0000-0001-5000-0007`) or full ORCID URL into the URL field and click **Load**. The timeline fetches your public record live from the ORCID API and displays all sections — Works, Employment, Education, Funding, Distinctions, Service, Memberships, and Invited Positions. Alternatively, export your ORCID record as a `.json` file from orcid.org and drag it onto the drop zone.
 
 **Converting your CV to the right format**
 
@@ -234,3 +273,30 @@ Bibliography-style entries with no date prefix are also supported — the parser
 **Links in entries**
 
 Any hyperlink found in an entry is surfaced as a **More Info ↗** link in the Storybox. To mark a link as the full text of a publication, annotate the entry with `{`*`text`*`}` where the word *text* is hyperlinked to the document URL — the parser detects this convention and labels the link **Text ↗** in the Storybox instead.
+
+**Publication cover images (Dissemination events)**
+
+For events in the Dissemination category groups — Books/Chapters, Journal Articles, Invited Publications, Op-Ed — the Storybox will automatically display a cover image if one is available. Images are sourced from the [jasonlewis.org media library](https://jasonlewis.org/category/publication/) and stored in a pre-built lookup table at `data/cv-data/pub-images.js`.
+
+To refresh the lookup after new publications are added to jasonlewis.org:
+
+```
+cd data/cv-data
+python3 fetch_pub_images.py
+```
+
+The script fetches the WP media library via the WordPress REST API, matches publication titles to cv.xlsx headlines by keyword overlap, and rewrites `pub-images.js`. Requires Python 3 and openpyxl.
+
+> **Note on new publication titles:** jasonlewis.org/category/publication/ is JavaScript-rendered and cannot be scraped statically. When a new publication appears on the site, add its title to the `WEBSITE_TITLES` list in `fetch_pub_images.py`. New cover images uploaded to jasonlewis.org are discovered automatically via the WP media API without any manual changes.
+
+**Automated weekly updates (GitHub Actions)**
+
+The repo includes a GitHub Actions workflow (`.github/workflows/update-cv.yml`) that runs every Monday at 06:00 UTC on the `Timeline-AbTeC-Media` branch. It:
+
+1. Fetches the three published Google Doc CV sections and rebuilds `cv-data.js`
+2. Fetches the jasonlewis.org media library and rebuilds `pub-images.js`
+3. Commits and pushes both files if anything changed
+
+To trigger a manual run: go to **Actions → Weekly CV update → Run workflow** in the GitHub repository UI.
+
+No secrets beyond the default `GITHUB_TOKEN` are required — the CV Google Docs and the WP media API are both publicly accessible.

@@ -1,5 +1,187 @@
 # Changelog
 
+## Session 24 — 2026-04-02
+
+### Fix: file drop-zone hidden on narrow windows
+- `index.html`: the `@media (hover: none), (max-width: 1024px)` block was hiding `#drop-zone` on any window ≤1024px wide, not just touch devices; added a `@media (hover: hover)` override to restore it on desktop/trackpad regardless of window width
+
+### Export: List now offers Markdown or CSV format
+- "List" button replaced with a **List ▾** dropdown that opens a menu above it with two choices: `.md — Markdown` and `.csv — Spreadsheet`
+- CSV export includes columns: Start Date, End Date, Group, Headline, Description, Org, Program, Project; fields are properly quoted (commas and embedded quotes handled); filename uses the sidebar title, e.g. `CV-Timeline-List-1991-2026.csv`
+- Dropdown closes on item selection or click-outside
+
+---
+
+## Session 23 — 2026-03-16
+
+### Pre-fetch Flickr CDN URLs script (Timeline-013)
+- `data/timeline-data/fetch_flickr_thumbs.py` — batch script that calls noembed.com for every row whose Media column has a Flickr URL and whose Media Thumbnail column is empty; writes the returned CDN `.jpg` URL into Media Thumbnail so the live app loads drawer images without any runtime noembed calls
+- Resumable: saves a `flickr_thumb_cache.json` sidecar after each successful fetch; on re-run, cached URLs are applied instantly with no network request
+- ~1.1 s delay between live requests to avoid rate-limiting noembed
+- Automatically regenerates `timeline-data.js` when targeting `timeline-data.xlsx`; prints a reminder for other files
+- Usage: `cd data/timeline-data && python3 fetch_flickr_thumbs.py [optional-filename.xlsx]`
+
+### CV Storybox: media embeds from description text (Timeline-eu6)
+- `extractMediaUrlFromText()` helper added — extracts the first Vimeo/YouTube/Flickr/SoundCloud URL embedded in free text; Vimeo pattern matches numeric IDs only, so trailing citation junk like `.2012` is not captured
+- `renderMedia()` Case 4: if no `ev.media` / thumbnail / image URL is set, scans `ev.description` for a media URL and recurses with it; Documentaries entries with embedded Vimeo links now display an embedded player in the Storybox
+- `parseCVText()` and `parseGDoc()` in `cv-utilities.js`: strip leading `Obx Labs.` attribution prefix from Documentaries headlines before `gdocExtractTitle()` extracts the title fragment, so the actual documentary title ("Skins 2.0: Skins Summer Institute") is used rather than "Obx Labs"
+
+## Session 22 — 2026-03-15  ·  tag: V.03.06-Timeline-Carts-Draft
+
+### Cards view for People / Team timeline
+- **Cards toggle** — "Cards" button appears in the zoom controls whenever a people-format file is loaded; hidden for all other formats
+- **Cards on (amber)** — each person renders as a 75×75px portrait + name text + thin colored extent bar below the photo; row height expands to 104px to accommodate
+- **Cards off (gray)** — reverts to standard bars with 25px circular vignette at left edge + 75×74px portrait in hover tooltip (the V.03.06-Timeline-Vignettes behavior)
+- `peopleCards` state variable; defaults to `false` on every file load — user must click Cards to activate
+- Tooltip portrait suppressed in cards mode (portrait already full-size on the bar)
+- `PEOPLE_PHOTO`, `PEOPLE_BAR_H`, `PEOPLE_LANE_H`, `PEOPLE_ROW_H` constants added for cards layout geometry
+- `.tb-btn.active` CSS class added (amber highlight) for toggle button active state
+- `FEATURES-WISH-LIST.md` — "Refining Cards View" section added with 7 refinement items
+
+### Research Team section — Storybox
+- Rewrote role ordering: flat list replacing the old RA-grouped sub-level block
+- Canonical order: Primary Investigator, Co-director, Postdoctoral Fellow, PhD, Masters, Undergraduate, Research Staff
+- `ROLE_ORDER` array drives display label mapping (e.g. `RA-PhD` → "PhD") and sort position
+- Removed Staff and unrecognised-role fallback (not present in team data)
+
+### People format category row order
+- Timeline rows now always load in canonical role order for people format, ignoring any saved localStorage order from other formats
+- Order: Primary Investigator, Co-director, Postdoctoral Fellow, PhD, Masters, Undergraduate
+
+---
+
+## Session 21 — 2026-03-15  ·  tag: V.03.06-Timeline-Vignettes
+
+### Portrait vignettes on timeline and hover
+- **Timeline bars** — `people` format events show a 25×25 circular portrait at the left edge of each bar; text label shifts right to avoid overlap; events without a matched photo render as normal bars
+- **Hover tooltip** — portrait shown as a 75×74px rectangle below the category/date fields; hidden for events without a photo
+- **Storybox** — portrait shown as fallback media when no other media is set (people format only)
+- All three portrait display sites (bar, tooltip, Storybox) gated on `currentFormat === 'people'`; AbTeC and CV timelines are unaffected
+- `currentFormat` module-level state variable added so `drawEventBar()`, `showTooltip()`, and `openDrawer()` can check the active format without threading it through call arguments
+
+## Session 20 — 2026-03-15  ·  tag: V.03.05-Team
+
+### People / Team timeline format
+- New `people` format: add a `format` column with value `people` to any xlsx; `detectFormat()` reads it and sets the sidebar title to **AbTeC People**
+- `FORMAT_TITLES` extended: `{ abtec, cv, people }`; falls through to `cv` normalizeRow branch (group/org/etc. map correctly)
+- `data/fetch_people_images.py` — scrapes `https://www.obxlabs.net/people`; fuzzy-matches names from team xlsx; writes `data/people-images.js` (`window.__PEOPLE_IMAGES__`)
+- `image/abtec-team/` — 76 team portraits downloaded as `FirstName-LastName.ext`; Jason Lewis added manually (his name div is hidden on the people page)
+- `data/people-images.js` — keys are xlsx headline values; values are local `image/abtec-team/` paths
+- `openDrawer()` shows portrait when `ev.headline` matches a `__PEOPLE_IMAGES__` key and no other media is set
+- Bios scraped from `div.msg_body` on obxlabs.net/people; personal URLs picked preferring h5 URL-text links, skipping institutional domains; written to xlsx `description` + `headline_url` columns
+- `data/timeline-data/ra-team-data.js` — Python-generated JS from RA team xlsx (bypasses SheetJS for testing)
+
+### Bug fixes
+- **xlsx drag-and-drop lost long cell values** — `readAsBinaryString` + `type:'binary'` mishandles large UTF-8 shared string tables; switched to `readAsArrayBuffer` + `type:'array'` (current SheetJS best practice)
+- **Tooltip showed full bio on hover** — now shows name, category, and dates only; full bio reserved for Storybox
+- **`"present"` in end date** — parsed as today's date at load time; displayed literally as "present" in both hover tooltip and Storybox date range
+
+## Session 19 — 2026-03-15
+
+### ORCID support
+- New `utilities/orcid-utilities.js` — exports `window.ORCIDFormat` with `detect()`, `parse()`, `fetchByID()`
+- Parses all ORCID sections: Works, Employment, Education, Funding, Distinctions, Service, Memberships, Invited Positions
+- Fetches live from the ORCID public API (no auth required); also accepts dropped `.json` export files
+- Tested against ORCID iD `0000-0003-0130-8544` — 87 events parsed across 10 groups
+
+### Unified URL load field
+- Collapsed Google Sheets, Google Doc, and ORCID inputs into a single field (`#url-box`) with auto-detection
+- Detection order: ORCID iD / URL → Google Doc URL → Google Sheets URL
+- Old `GSHEET_LS_KEY` → `URL_LS_KEY`; localStorage remembers last input across all types
+
+### File drop updates
+- Added `.json` handler in `load()` for ORCID export files
+- Drop-zone hint text updated: "Drop Events (.xlsx, .csv) or CV (.xlsx, .txt, .json)"
+- File input `accept` updated to include `.json`
+
+### Restructured utilities
+- `cv.js` → `utilities/cv-utilities.js`
+- `utilities/orcid-utilities.js` added alongside it
+- All path references updated in `index.html`, `test.html`, `CLAUDE.md`, `HANDOFF.md`
+
+### Externalized logo and taglines
+- Logo renamed: `image/AbTeCLogo-Horizontal-Primary.png` → `image/logo.png`
+- Pre-history / post-history watermark text externalized to `data/taglines.js` (loaded via `<script src>`, works with `file://`)
+- Watermark variable names updated: `pastWatermarkG` → `preHistoryWatermarkG`, `futureWatermarkG` → `postHistoryWatermarkG`
+- Watermark rendering now dynamic — supports any number of lines at 110px spacing
+
+### Handoff packaging
+- `Handoff-File-Drop/` — self-contained handoff folder with File section visible; auto-loads `cv-data-public.js`
+- `Handoff-No-File-Drop/` — handoff folder with File section hidden
+- `package-handoff.sh` — syncs all current source files into `Handoff-File-Drop/`, applies handoff-specific patches, and zips; always use this instead of zipping manually
+- `image/` directory and `data/taglines.js` now included in all handoff folders
+
+### Planning and docs
+- `PLANNING.md` — full design spec for Smart Mapper (heuristic-first, Claude API fallback)
+- `FEATURES-WISH-LIST.md` — Smart Mapper entry added with pointer to `PLANNING.md`
+- `README.md` — Loading Data section rewritten; CV methods expanded to four (added ORCID)
+- `CLAUDE.md` — updated for all structural changes; `image/` directory section added
+- `HANDOFF.md` — packaging instructions added; `package-handoff.sh` documented
+
+---
+
+## Session 18 — 2026-03-12
+
+### CV Storybox — description fidelity improvements
+
+- **Italic title detection for CSS-class-based italic**: GDocs published HTML often uses CSS classes (e.g. `class="c14"`) rather than inline `font-style:italic` or `<em>` tags for italic text. `extract_italic_title()` now parses the document `<style>` block at the start of `parse_doc()` to collect italic class names, then checks span classes against that set. Fixes book titles like "Against Reduction" and "Educational, Psychological..." that were showing author lists instead.
+
+- **Book chapters: chapter title as headline**: For book chapter entries, the chapter title is in quotes and the volume title is in italics. `_strategy3_headline()` now prefers quoted text (chapter title) over italic text (volume title). Fixes image lookup for ~15 chapters whose titles match keys in `pub-images.js`. Also adds single-quote (`\x27`) support so entries like `'Reworlding AI Through Future Imaginaries'` are detected.
+
+- **Italic markup preserved in Storybox description**: New `tag_to_desc_html()` converts GDoc HTML tags to an HTML string, wrapping italic spans in `<em>` while HTML-escaping all text content. Bibliography entries (Strategy 3 path) now store HTML descriptions, so book titles, journal names, and conference names render in italic in the Storybox. Non-bibliography entries (employment, keynotes, etc.) use the plain-text path unchanged.
+
+- **More Info links from `{text}` / `{link}` annotations**: GDoc annotation syntax encodes a URL as `{` + `<a href="google.com/url?q=ACTUAL_URL">text</a>` + `}`. New `extract_annotation_url()` decodes the Google redirect wrapper and returns the target URL. Stored as `headline_url` on each row; `normalizeRow()` reads it as `headlineUrl` so the Storybox shows a More Info link. `tag_to_desc_html()` strips the `{text}` / `{link}` markers from the rendered description.
+
+- **`generate_cv_xlsx.py` updated**: Added `headline_url` column to xlsx output; HTML stripped from descriptions before writing (xlsx is plain text). `normalizeRow()` updated to read `headlineurl` first, then fall back to extracting a URL from the headline field.
+
+### Code quality
+
+- Collaborator-facing comments added to `index.html`: block comment at `detectFormat()` explains the dual-format (AbTeC / CV) architecture; `// CV only` markers on all `CVFormat.*` call sites in `parse()`, `buildFilters()`, and `openDrawer()`; head comment explains `cv.js` and `pub-images.js`.
+- `HANDOFF.md` created: lists the four files to FTP-upload for a CV build handoff, test URL, and summary of what's new.
+
+---
+
+## Session 17 — 2026-03-12
+
+### Code refactoring — Extract CV code to `cv.js`
+- Created `cv.js`: an IIFE (~537 lines) that exports `window.CVFormat` with all CV-specific logic
+- Moved from `index.html` to `cv.js`: `GDOC_SECTION_MAP/PROJECT_MAP/MONTHS`, gdoc helpers, `parseCVText`, `parseGDoc`, `loadFromGDoc`, `GROUP_ORDER`, `DIM_LABELS`, `DISSEMINATION_GROUPS`, `catSubGroupsFor`, `programGroupsFor`, `computeThemeLanes`, `buildFiltersThemes`, `appendViewModeToggle`, `renderTags`, `lookupPubImage`
+- `index.html` reduced by ~437 lines; 17 `CVFormat.*` call sites replace inline CV blocks
+- `DISSEMINATION_GROUPS` aliased at module level in `index.html` so existing call sites are unchanged
+- Bug fix: added `handle.setPointerCapture(e.pointerId)` to the category drag handler (correct pointer capture for drag; previously relied solely on document-level listeners)
+- `test.html` updated: `fw.gdocParseDateRange(...)` → `fw.CVFormat._gdocParseDateRange(...)`; ~25 new assertions covering `CVFormat` module, `parseCVText`, `lookupPubImage`, `DISSEMINATION_GROUPS`, and AbTeC regression
+
+---
+
+## Session 16 — 2026-03-10
+
+### Category drag reorder
+- Each row in the Category filter section now has a ⠿ drag handle on the left
+- Drag any category up or down to reorder the timeline rows; order updates live during drag
+- A floating ghost clone follows the cursor while dragging; the original row stays dimmed in-place as a drop indicator
+- Order persists across page refresh (saved to `localStorage`) and is included in saved View files (captured in `captureView()`, restored in `applyView()`)
+- `groupOrder` module-level array drives row order in both `redraw()` and `buildExportSVG()`; initialized from localStorage on each `parse()` with new groups appended at the end
+
+### UI — View and File sections
+- Both the **View** and **File** sidebar sections now start **collapsed by default** on all platforms (previously only collapsed on touch devices)
+
+### Code refactoring — Readability / Maintainability / Efficiency (Stages 1–3)
+- **Stage 2 (trivial fixes):** stale HTTP fallback URL, export title element fix, dead `renderMedia` Case 5 removed, stale `timeline.html` deleted, debug `loadTestData()` call removed, `generateTicks()` safety guard warning, export heuristic comment, `innerHTML` trust comments, CORS proxy trust note
+- **Stage 3 (small-effort fixes):** `fh.getParent()` non-standard API removed, `isEventVisible()` extracted (deduplicating 3-way copy-paste), `accordionState.clear()` on reload, `FILTER_LAYOUT` stubs removed, named toolbar action functions (`doZoomIn`, `doZoomOut`, `doToday`), SheetJS pinned to 0.20.3 with SRI hash
+
+### Code refactoring — Optimization (Opt-Stages 1–2)
+- **O1** RAF-throttle mousemove: at most one `redraw()` per animation frame during pan
+- **O2** Cache `visEvs`: `_visEvsDirty` flag; O(n) filter skipped on pure pan/zoom frames
+- **O3** Cache tick arrays by scale level: `generateTicks()` only runs when zoom crosses a threshold
+- **O6** Event delegation for event bars: removed ~3 per-element listeners per bar; CSS hover handles opacity; three delegated listeners on `evG` handle tooltip and click
+- **O7** Eliminate `getComputedTextLength()` layout flush: replaced with `label.length * 7` heuristic
+- **O9** `eventsByGroup` index (`Map<group, Event[]>`) built once in `parse()`; used in `syncCategoryVis()` and `syncDimVis()` — O(g×n) → O(total events)
+
+### Unit tests
+- `test.html` expanded to cover all refactor stages and category reorder feature
+
+---
+
 ## Session 15 — 2026-03-09
 
 ### Search dimming
@@ -27,7 +209,7 @@
 #### File section redesign
 - Replaced separate `#sidebar-files` (inside `#filters`) and `#sidebar-print` with a unified `#sidebar-file-section` containing two named subsections: **Import** and **Export**
 - Section header styled to match the **Filters** header (same `color: #9ca3af`, `font-size: 12px`, `font-weight: 700`, `border-bottom`)
-- Partial-width divider (`border-top: 1px solid #B5B7B9; margin: 0 8px`) separates Import from Export
+- Partial-width divider (`border-top: 1px solid #374151; margin: 0 8px`) separates Import from Export
 - Section labelled **File** (singular); collapses/expands via click on header with ▶ arrow indicator
 - Loads **collapsed by default** on touch devices; expanded on desktop
 - `buildFilters()` no longer saves/restores `#sidebar-files` — it now lives outside `#filters`

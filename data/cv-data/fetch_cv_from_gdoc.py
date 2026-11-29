@@ -18,9 +18,10 @@ Usage:
 Writes cv-data.js alongside this script.
 Requires: pip3 install beautifulsoup4
 """
-import json, re, sys
+import html as _html, json, re, sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import unquote
 from urllib.request import urlopen, Request
 from urllib.error import URLError
 
@@ -266,11 +267,36 @@ def split_date_prefix(text):
 
 def extract_title(text):
     """Pull out a title: prefers quoted text, falls back to first sentence."""
-    m = re.search(r'["\u201c]([^"\u201d]{4,})["\u201d]', text)
+    m = re.search(r'[\u201c\u2018"]([^\u201d\u2019"]{4,})[\u201d\u2019"]', text)
     if m:
-        return m.group(1).strip()
+        return m.group(1).strip().rstrip('.,;').strip()
     parts = re.split(r'(?<=[a-z\)])[.;]', text, maxsplit=1)
     return parts[0].strip()[:200] if parts else text[:200]
+
+
+def extract_italic_title(tag, italic_classes=None):
+    """Extract the first meaningfully-long italic span from a BS4 tag, or None.
+
+    Google Docs publishes italic text as <em>, <i>, <span style="font-style:italic">,
+    or (commonly) <span class="cN"> where the class maps to font-style:italic in the
+    document's <style> block. Pass italic_classes (a set of CSS class names) to
+    catch the class-based variant. Used for bibliography entries where book/journal
+    titles are italicised rather than quoted.
+    """
+    for el in tag.find_all(['em', 'i']):
+        t = el.get_text().strip().rstrip('.,;').strip()
+        if len(t) > 4:
+            return t
+    for span in tag.find_all('span'):
+        style = span.get('style', '')
+        classes = span.get('class', [])
+        is_italic = ('italic' in style or
+                     (italic_classes and any(c in italic_classes for c in classes)))
+        if is_italic:
+            t = span.get_text().strip().rstrip('.,;').strip()
+            if len(t) > 4:
+                return t
+    return None
 
 
 # ── Supervision headline normalisation ───────────────────────────────────────
@@ -325,6 +351,70 @@ def normalize_supervision(text, group):
     return text, thesis
 
 
+def extract_annotation_url(tag):
+    """Extract the URL from a GDoc {text} or {link} annotation.
+
+    Google Docs encodes these as a literal '{' text node followed by
+    <a href="https://www.google.com/url?q=ACTUAL_URL&...">text</a> (or 'link')
+    followed by a '}' text node. Decodes the Google redirect wrapper and
+    returns the target URL, or '' if none found.
+    """
+    for a in tag.find_all('a'):
+        if a.get_text().strip().lower() in ('text', 'link'):
+            href = a.get('href', '')
+            m = re.search(r'[?&]q=([^&]+)', href)
+            if m:
+                return unquote(m.group(1))
+            return href
+    return ''
+
+
+def tag_to_desc_html(tag, italic_classes):
+    """Convert a BS4 tag to an HTML string, wrapping italic runs in <em>.
+
+    All text content is HTML-escaped so the result is safe to use as innerHTML.
+    Non-breaking spaces become regular spaces; {…} annotation blocks are removed.
+    Used for bibliography description fields so book/journal titles render in italic.
+    """
+    parts = []
+    for child in tag.children:
+        if not hasattr(child, 'name'):  # NavigableString
+            txt = re.sub(r'\s*\{[^}]*\}\s*', ' ', str(child).replace('\xa0', ' '))
+            parts.append(_html.escape(txt))
+        else:
+            child_classes = child.get('class', [])
+            child_style   = child.get('style', '')
+            is_italic = (
+                child.name in ('em', 'i') or
+                'italic' in child_style or
+                (italic_classes and any(c in italic_classes for c in child_classes))
+            )
+            inner = re.sub(r'\s*\{[^}]*\}\s*', ' ',
+                           child.get_text().replace('\xa0', ' '))
+            if is_italic:
+                parts.append(f'<em>{_html.escape(inner)}</em>')
+            else:
+                parts.append(_html.escape(inner))
+    result = ''.join(parts)
+    # Strip {text} / {link} annotation markers (left by extract_annotation_url)
+    result = re.sub(r'\s*\{\s*(text|link)\s*\}\s*', ' ', result)
+    result = re.sub(r' {2,}', ' ', result).strip()
+    return result
+
+
+def _strategy3_headline(tag, italic_classes, clean_full):
+    """Pick the best headline for a bibliography entry (Strategy 3 path).
+
+    Chapter entries: chapter title is in quotes → use that (it matches pub-images keys).
+    Book / standalone entries: no quotes → use the italic book title (extract_italic_title).
+    Final fallback: extract_title first-sentence logic.
+    """
+    m = re.search(r'[\u201c\u2018"\x27]([^\u201d\u2019"\x27]{4,})[\u201d\u2019"\x27]', clean_full)
+    if m:
+        return m.group(1).strip().rstrip('.,;').strip()
+    return extract_italic_title(tag, italic_classes) or extract_title(clean_full)
+
+
 # ── HTML parsing ─────────────────────────────────────────────────────────────
 
 def parse_doc(html):
@@ -332,6 +422,15 @@ def parse_doc(html):
     rows  = []
     group = None
     last  = None
+
+    # Extract CSS class names that correspond to font-style:italic in the GDoc HTML.
+    # GDocs often uses classes like "c14" for italic instead of inline styles.
+    italic_classes = set()
+    for style_tag in soup.find_all('style'):
+        for m in re.finditer(
+                r'\.([\w-]+)[^{]*\{[^}]*font-style\s*:\s*italic',
+                style_tag.string or ''):
+            italic_classes.add(m.group(1))
 
     for tag in soup.find_all(['h1','h2','h3','h4','h5','h6','p','li']):
         raw  = tag.get_text(' ')
@@ -385,6 +484,7 @@ def parse_doc(html):
                     'end date':    end or start,
                     'headline':    headline,
                     'description': desc,
+                    'headline_url': extract_annotation_url(tag),
                     'project':     '',
                     'group':       group,
                 }
@@ -417,8 +517,11 @@ def parse_doc(html):
             row  = {
                 'start date':  d,
                 'end date':    d,
-                'headline':    extract_title(clean_full),
-                'description': clean_full,
+                # For book chapters: quoted text is the chapter title (preferred for matching).
+                # For books / standalone works: no quotes → fall back to italic title.
+                'headline':    _strategy3_headline(tag, italic_classes, clean_full),
+                'description': tag_to_desc_html(tag, italic_classes),
+                'headline_url': extract_annotation_url(tag),
                 'project':     '',
                 'group':       group,
             }
@@ -591,12 +694,15 @@ def main():
         required = [True, False, False]
 
     all_rows = []
-    for url, req in zip(urls, required):
+    for i, (url, req) in enumerate(zip(urls, required)):
         html = fetch_url(url, required=req)
         if html is None:
             continue
         print()
         rows = parse_doc(html)
+        if i == 0:                        # Research-Creation doc → mark for public build
+            for r in rows:
+                r['_research'] = True
         all_rows.extend(rows)
 
     # Enrich with org / program / funding_group / category_group
@@ -613,8 +719,15 @@ def main():
             row['headline']    = extract_title(desc_clean)
             row['description'] = desc_clean
 
+    # Split off Research-Creation rows before removing the marker
+    research_rows = [r for r in all_rows if r.get('_research')]
+    for r in all_rows:
+        r.pop('_research', None)
+
     # Sort by canonical group order
-    all_rows.sort(key=lambda r: GRP_ORDER.index(r['group']) if r['group'] in GRP_ORDER else 99)
+    sort_key = lambda r: GRP_ORDER.index(r['group']) if r['group'] in GRP_ORDER else 99
+    all_rows.sort(key=sort_key)
+    research_rows.sort(key=sort_key)
 
     # Summary
     counts = {}
@@ -628,15 +741,29 @@ def main():
     for g in sorted(unlisted):
         print(f"  {g:45s} {counts[g]:3d}  ← unlisted group")
 
-    dst = Path(__file__).parent / "cv-data.js"
+    base = Path(__file__).parent
+
+    dst = base / "cv-data.js"
     dst.write_text(
         "// Generated by fetch_cv_from_gdoc.py — re-run to refresh from Google Docs.\n"
+        "// Contains all three CV sections (Research-Creation, Funding, Teaching & Service).\n"
         "window.__TIMELINE_DATA__ = "
         + json.dumps(all_rows, ensure_ascii=False, indent=2)
         + ";\n",
         encoding='utf-8',
     )
     print(f"\nWrote {len(all_rows)} rows  →  {dst}")
+
+    dst_pub = base / "cv-data-public.js"
+    dst_pub.write_text(
+        "// Generated by fetch_cv_from_gdoc.py — re-run to refresh from Google Docs.\n"
+        "// Contains Research-Creation CV only (public-facing build).\n"
+        "window.__TIMELINE_DATA__ = "
+        + json.dumps(research_rows, ensure_ascii=False, indent=2)
+        + ";\n",
+        encoding='utf-8',
+    )
+    print(f"Wrote {len(research_rows)} rows  →  {dst_pub}  (Research-Creation only)")
 
 
 if __name__ == '__main__':
