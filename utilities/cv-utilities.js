@@ -85,6 +85,103 @@
     return `${String(m).padStart(2,'0')}/${String(d).padStart(2,'0')}/${String(y).padStart(4,'0')}`;
   }
 
+  // === Month/day extraction from bibliography-style text ===
+  // Entries whose only date is a bare year (citations, or a "2019" prefix) often
+  // name the month or day in the text: "… Keynote. Oct. 22, 2021." This recovers
+  // it so the event isn't pinned to January 1.
+  // Mirror of extract_bib_date() in data/cv-data/fetch_cv_from_gdoc.py — keep in sync.
+  const BIB_MON  = '(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|' +
+                   'Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?';
+  const BIB_YR   = '((?:19|20)\\d{2})';
+  const BIB_DASH = '\\s*[-\\u2013\\u2014/]\\s*';
+  const BIB_SEASON = '(Spring|Summer|Fall|Autumn|Winter)';
+  const BIB_SEASONS = { spring: 4, summer: 7, fall: 10, autumn: 10, winter: 1 };
+  const BIB_PATTERNS = [   // most → least specific
+    ['mymy',  new RegExp(`\\b${BIB_MON},?\\s+${BIB_YR}${BIB_DASH}${BIB_MON},?\\s+${BIB_YR}\\b`, 'g')],
+    ['sysy',  new RegExp(`\\b${BIB_SEASON},?\\s+${BIB_YR}${BIB_DASH}${BIB_SEASON},?\\s+${BIB_YR}\\b`, 'gi')],
+    ['mdmdy', new RegExp(`\\b${BIB_MON}\\s+(\\d{1,2})${BIB_DASH}${BIB_MON}\\s+(\\d{1,2})[,.]?\\s+${BIB_YR}\\b`, 'g')],
+    ['mddy',  new RegExp(`\\b${BIB_MON}\\s+(\\d{1,2})(?:${BIB_DASH}(\\d{1,2}))?[,.]?\\s+${BIB_YR}\\b`, 'g')],
+    ['ddmy',  new RegExp(`\\b(\\d{1,2})(?:${BIB_DASH}(\\d{1,2}))?\\s+${BIB_MON}[,.]?\\s+${BIB_YR}\\b`, 'g')],
+    ['mmy',   new RegExp(`\\b${BIB_MON}${BIB_DASH}${BIB_MON}[,.]?\\s+${BIB_YR}\\b`, 'g')],
+    ['my',    new RegExp(`\\b${BIB_MON}[,.]?\\s+${BIB_YR}\\b`, 'g')],
+    ['sy',    new RegExp(`\\b${BIB_SEASON},?\\s+${BIB_YR}\\b`, 'gi')],
+  ];
+  const BIB_MD = new RegExp(`\\b${BIB_MON}\\s+(\\d{1,2})(?:${BIB_DASH}(\\d{1,2}))?\\b(?![,.]?\\s*\\d)`, 'g');
+
+  function bibMon(w) { return GDOC_MONTHS[w.toLowerCase().replace(/\.$/, '').slice(0, 3)] || 0; }
+  function bibDayOk(...ds) { return ds.every(d => d >= 1 && d <= 31); }
+
+  function bibMatch(kind, g, years) {
+    if (kind === 'mymy' || kind === 'sysy') {
+      const conv = kind === 'mymy' ? bibMon : (w => BIB_SEASONS[w.toLowerCase()]);
+      const m1 = conv(g[0]), y1 = +g[1], m2 = conv(g[2]), y2 = +g[3];
+      if (m1 && m2 && (years.has(y1) || years.has(y2)) && (y1 < y2 || (y1 === y2 && m1 <= m2)))
+        return [gdocFmt(y1, m1), gdocFmt(y2, m2)];
+      return null;
+    }
+    const y = +g[g.length - 1];
+    if (!years.has(y)) return null;
+    if (kind === 'mdmdy') {
+      const m1 = bibMon(g[0]), d1 = +g[1], m2 = bibMon(g[2]), d2 = +g[3];
+      if (m1 && m2 && bibDayOk(d1, d2) && m1 <= m2) return [gdocFmt(y, m1, d1), gdocFmt(y, m2, d2)];
+    } else if (kind === 'mddy') {
+      const mo = bibMon(g[0]), d1 = +g[1], d2 = g[2] ? +g[2] : d1;
+      if (mo && bibDayOk(d1, d2)) return [gdocFmt(y, mo, d1), gdocFmt(y, mo, Math.max(d1, d2))];
+    } else if (kind === 'ddmy') {
+      const d1 = +g[0], d2 = g[1] ? +g[1] : d1, mo = bibMon(g[2]);
+      if (mo && bibDayOk(d1, d2)) return [gdocFmt(y, mo, d1), gdocFmt(y, mo, Math.max(d1, d2))];
+    } else if (kind === 'mmy') {
+      const m1 = bibMon(g[0]), m2 = bibMon(g[1]);
+      if (m1 && m2) return [gdocFmt(y, m1), gdocFmt(y, Math.max(m1, m2))];
+    } else if (kind === 'my') {
+      const mo = bibMon(g[0]);
+      if (mo) return [gdocFmt(y, mo), gdocFmt(y, mo)];
+    } else if (kind === 'sy') {
+      const mo = BIB_SEASONS[g[0].toLowerCase()];
+      return [gdocFmt(y, mo), gdocFmt(y, mo)];
+    }
+    return null;
+  }
+
+  // Returns [start, end] (MM/DD/YYYY) for the last date in `text` falling in
+  // `year` (or year..endYear for a range entry), or [null, null].
+  function gdocExtractBibDate(text, year, endYear) {
+    text = text.replace(/[\s\xa0]+/g, ' ').replace(/ ([.,])/g, '$1');
+    const years = new Set();
+    for (let y = year; y <= (endYear || year); y++) years.add(y);
+    let best = null;
+    const taken = [];
+    for (const [kind, rx] of BIB_PATTERNS) {
+      for (const m of text.matchAll(rx)) {
+        const s = m.index, e = m.index + m[0].length;
+        if (taken.some(([ts, te]) => s < te && ts < e)) continue;
+        const r = bibMatch(kind, m.slice(1), years);
+        if (!r) continue;
+        taken.push([s, e]);
+        if (!best || s > best.pos) best = { pos: s, r };
+      }
+    }
+    if (!best && !endYear) {
+      for (const m of text.matchAll(BIB_MD)) {
+        const mo = bibMon(m[1]), d1 = +m[2], d2 = m[3] ? +m[3] : d1;
+        if (mo && bibDayOk(d1, d2)) best = { pos: m.index, r: [gdocFmt(year, mo, d1), gdocFmt(year, mo, Math.max(d1, d2))] };
+      }
+    }
+    return best ? best.r : [null, null];
+  }
+
+  // For a Strategy-1 entry whose date prefix is a bare year or year range,
+  // refine [start, end] from the entry text when it names a month/day.
+  function gdocRefinePrefixDate(prefix, text, start, end) {
+    const yr = prefix.replace(/\s/g, '').match(/^(\d{4})(?:-(\d{2}|\d{4}))?$/);
+    if (!yr) return [start, end];
+    const sy = +yr[1];
+    const ey = yr[2] ? (yr[2].length === 4 ? +yr[2] : Math.floor(sy / 100) * 100 + +yr[2]) : null;
+    const [s2, e2] = gdocExtractBibDate(text, sy, ey);
+    if (!s2) return [start, end];
+    return [s2, (ey === null || +e2.slice(-4) === ey) ? e2 : end];
+  }
+
   function gdocYy4(yy) { return yy <= 29 ? 2000 + yy : 1900 + yy; }
 
   function gdocParseDateRange(s) {
@@ -198,8 +295,9 @@
       if (sep) {
         const cleanDate = sep[1].trim();
         const rest      = sep[2].trim().replace(/\s*\{[^}]*\}\s*$/, '').trim();
-        const [start, end] = gdocParseDateRange(cleanDate);
+        let [start, end] = gdocParseDateRange(cleanDate);
         if (start) {
+          [start, end] = gdocRefinePrefixDate(cleanDate.replace(/[\u2013\u2014]/g, '-'), rest, start, end || start);
           const row = { 'start date': start, 'end date': end || start,
             'headline': rest, 'description': '', 'group': group, 'project': GDOC_PROJECT_MAP[group] || '' };
           rows.push(row); lastRow = row;
@@ -218,8 +316,9 @@
       const years = [...line.matchAll(/\b(19\d{2}|20\d{2})\b/g)].map(m => parseInt(m[1]));
       if (years.length) {
         const year = years[years.length - 1];
-        const d = gdocFmt(year);
-        const row = { 'start date': d, 'end date': d,
+        let [start, end] = gdocExtractBibDate(line, year);
+        if (!start) start = end = gdocFmt(year);
+        const row = { 'start date': start, 'end date': end,
           'headline': gdocExtractTitle(line), 'description': line, 'group': group, 'project': GDOC_PROJECT_MAP[group] || '' };
         rows.push(row); lastRow = row;
       }
@@ -251,9 +350,10 @@
       const [dateCandidate, rest] = gdocSplitNbsp(rawTag);
       if (dateCandidate) {
         const cleanDate = dateCandidate.replace(/\xa0/g, '').trim();
-        const [start, end] = gdocParseDateRange(cleanDate);
+        let [start, end] = gdocParseDateRange(cleanDate);
         if (start) {
           const restClean = rest.replace(/\xa0/g, ' ').replace(/\s*\{[^}]*\}\s*$/, '').trim();
+          [start, end] = gdocRefinePrefixDate(cleanDate.replace(/[\u2013\u2014]/g, '-'), restClean, start, end || start);
           const headlineVal = entryLink.url ? `<a href="${entryLink.url}">${restClean}</a>` : restClean;
           const row = { 'start date': start, 'end date': end || start,
             'headline': headlineVal, 'headline link label': entryLink.url ? entryLink.label : '',
@@ -277,10 +377,11 @@
       const years = [...cleanFull.matchAll(/\b(19\d{2}|20\d{2})\b/g)].map(m => parseInt(m[1]));
       if (years.length) {
         const year = years[years.length - 1];
-        const d = gdocFmt(year);
+        let [start, end] = gdocExtractBibDate(cleanFull, year);
+        if (!start) start = end = gdocFmt(year);
         const titleText = gdocExtractTitle(cleanFull);
         const headlineVal = entryLink.url ? `<a href="${entryLink.url}">${titleText}</a>` : titleText;
-        const row = { 'start date': d, 'end date': d,
+        const row = { 'start date': start, 'end date': end,
           'headline': headlineVal, 'headline link label': entryLink.url ? entryLink.label : '',
           'description': cleanFull, 'group': group, 'project': GDOC_PROJECT_MAP[group] || '' };
         rows.push(row); lastRow = row;
@@ -533,5 +634,6 @@
     renderTags,
     lookupPubImage,
     _gdocParseDateRange: gdocParseDateRange,  // test-only
+    _gdocExtractBibDate: gdocExtractBibDate,  // test-only
   };
 }());

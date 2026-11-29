@@ -3,7 +3,7 @@
 window.__TIMELINE_DATA__ = [
   {
     "start date": "06/01/2019",
-    "end date": "03/12/2026",
+    "end date": "11/29/2026",
     "headline": "Special Advisor to the Provost, Indigenous Spaces and Donor Relations",
     "description": "",
     "headline_url": "",
@@ -16,7 +16,7 @@ window.__TIMELINE_DATA__ = [
   },
   {
     "start date": "06/01/2014",
-    "end date": "03/12/2026",
+    "end date": "11/29/2026",
     "headline": "University Research Chair in Computational Media and the Indigenous Future Imaginary (Tier 1), Concordia University, Montreal, QC, Canada.",
     "description": "",
     "headline_url": "",
@@ -29,8 +29,21 @@ window.__TIMELINE_DATA__ = [
   },
   {
     "start date": "06/01/2014",
-    "end date": "03/12/2026",
+    "end date": "11/29/2026",
     "headline": "Professor of Computation Arts, Dept. of Design and Computation Arts, Faculty of Fine Arts, Concordia University, Montreal, QC, Canada.",
+    "description": "",
+    "headline_url": "",
+    "project": "",
+    "group": "Employment",
+    "org": "Concordia University",
+    "program": "",
+    "funding_group": "",
+    "category_group": ""
+  },
+  {
+    "start date": "08/01/2025",
+    "end date": "08/01/2026",
+    "headline": "Visiting Professor, Dept. of Political Science and Dept. of Information and Computer Sciences, University of Hawai‘i at Mānoa, Honolulu, HI, USA.",
     "description": "",
     "headline_url": "",
     "project": "",
@@ -134,7 +147,7 @@ window.__TIMELINE_DATA__ = [
   {
     "start date": "05/01/1994",
     "end date": "09/01/1994",
-    "headline": "Conceptualizer, Associate Producer and Research Coordinator of the Electric Carnival, Lollapalooza ‘94 North American Tour.",
+    "headline": "Conceptualizer, Associate Producer, and Research Coordinator of the Electric Carnival, Lollapalooza ‘94 North American Tour.",
     "description": "",
     "headline_url": "",
     "project": "",
@@ -1331,7 +1344,7 @@ window.__TIMELINE_DATA__ = [
     "start date": "01/01/2023",
     "end date": "01/01/2023",
     "headline": "Good Technology is Messy",
-    "description": "“Good Technology is Messy.” Eleanor Drage and Kerry Mckereth (Eds.), (pp. 21-27). <em>The Good Robot: Why Technologies of the Future Need Feminism</em>. London: Bloomsbury Press. 2023.",
+    "description": "“Good Technology is Messy.” Eleanor Drage and Kerry McInerney (Eds.), (pp. 21-27). <em>The Good Robot: Why Technologies of the Future Need Feminism</em>. London: Bloomsbury Press. 2023.",
     "headline_url": "https://www.bloomsbury.com/ca/good-robot-9781350399952/#:~:text=This%20book%20explores%20both%20the,of%20entities%20we%20cannot%20predict.",
     "project": "",
     "group": "Books/Chapters",
@@ -1344,7 +1357,7 @@ window.__TIMELINE_DATA__ = [
     "start date": "01/01/2023",
     "end date": "01/01/2023",
     "headline": "Making Kin with the Machines",
-    "description": "Lewis, Jason Edward, Noelani Arista, Archer Pechawis, and Suzanne Kite. “Making Kin with the Machines.” Stephen Cave, Eleanor Drage and Kerry Mckereth (Eds.) <em>Feminist AI: Critical Perspectives on Data, Algorithms and Intelligent Machines, </em>(pp. 19-31). Oxford: Oxford University Press. 2023 Reprint. doi.org/10.1093/oso/9780192889898.002.0007",
+    "description": "Lewis, Jason Edward, Noelani Arista, Archer Pechawis, and Suzanne Kite. “Making Kin with the Machines.” Stephen Cave, Eleanor Drage and Kerry McInerney (Eds.) <em>Feminist AI: Critical Perspectives on Algorithms, Data, and Intelligent Machines, </em>(pp. 19-31). Oxford: Oxford University Press. 2023 Reprint. doi.org/10.1093/oso/9780192889898.002.0007",
     "headline_url": "https://www.dropbox.com/scl/fi/ojdzolfcvgyq008qwrn3j/Lewis-J.-N.-Arista-A.-Pechawis-S.-Kite.-Making-Kin-with-the-Machines.-Feminist-AI-Critical-Perspectives-on-Data-Algorithms-and-Intelligent-Machines.-Oxford-UK-Oxford-University-Press-2023..pdf?rlkey=0434hp698vv564zjsbmv1hqgo&dl=0",
     "project": "",
     "group": "Books/Chapters",
@@ -1357,7 +1370,7 @@ window.__TIMELINE_DATA__ = [
     "start date": "01/01/2023",
     "end date": "01/01/2023",
     "headline": "The Future Imaginary",
-    "description": "“The Future Imaginary.” <em>Routledge Handbook of CoFuturisums, </em>Bodhisattva Chattopadhyay, Grace Dillon, Isiah Lavender and Taryne Jade Taylor (Eds.), (pp. 11-22). New York:Routledge. 2023. doi.org/10.4324/9780429317828.",
+    "description": "“The Future Imaginary.” <em>Routledge Handbook of CoFuturisums, </em>Bodhisattva Chattopadhyay, Grace Dillon, Isiah Lavender and Taryne Jade Taylor (Eds.), (pp. 11-22). New York:Routledge. 2023. doi.org/10.4324/9780429317828-3.",
     "headline_url": "https://www.dropbox.com/scl/fi/xlhq4c7jrnk0mh9g9bwex/Lewis-J.-The-Future-Imaginary-T-he-Routledge-Handbook-of-CoFuturisms.-2023.pdf?rlkey=d2budbeo6cyvq4lszhtliap72&dl=0",
     "project": "",
     "group": "Books/Chapters",
@@ -1536,6 +1549,45 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
+    "start date": "01/01/2026",
+    "end date": "01/01/2026",
+    "headline": "Future Imaginaries of Indigenous AI",
+    "description": "Yolgörmez, Ceyda, Suzanne Kite, Michelle Lee Brown, and Jason Edward Lewis. “Future Imaginaries of Indigenous AI.” Imaginations: Journal of Cross-Cultural Image Studies, Special Issue: (Re)Imagining AI Interventions /// Intervening (into) AI Imaginaries, Vol. 17, No. 1 (2026), pp. 19–50. https://doi.org/10.17742/IMAGE29762.",
+    "headline_url": "",
+    "project": "",
+    "group": "Journal Articles",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "01/01/2026",
+    "end date": "01/01/2026",
+    "headline": "Collaborative Design Methodologies for Weaving Culturally Grounded Visual Identities for Technology Development",
+    "description": "Waiwiri, Renee, Tarcisio Cataldi, Kimiora Whaanga, Julia Fortin, Johnson Witehira, and Jason Edward Lewis. “Collaborative Design Methodologies for Weaving Culturally Grounded Visual Identities for Technology Development.” 18th International Conference on Cross-Cultural Design at the 28th Conference on Human Computer Interaction International. Montreal. pp. 377-396. 2026. https://doi.org/10.1007/978-3-032-29900-0.",
+    "headline_url": "",
+    "project": "",
+    "group": "Journal Articles",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "01/01/2026",
+    "end date": "01/01/2026",
+    "headline": "Future Imaginaries of Indigenous AI",
+    "description": "Yolgörmez, Ceyda, Suzanne Kite, Michelle Brown, and Jason Edward Lewis. “Future Imaginaries of Indigenous AI,” Imaginations. Special Issue: <em>(Re)Imagining AI Interventions///Intervening (into) AI Imaginaries</em>. Vol. 17 No. 1 (2026). https://doi.org/10.17742/IMAGE29762.",
+    "headline_url": "",
+    "project": "",
+    "group": "Journal Articles",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
     "start date": "01/01/2024",
     "end date": "01/01/2024",
     "headline": "Abundant Intelligences: Placing AI Within Indigenous Knowledge Frameworks",
@@ -1549,8 +1601,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "07/01/2018",
+    "end date": "07/01/2018",
     "headline": "Making Kin with the Machines",
     "description": "Lewis, Jason Edward, Noelani Arista, Archer Pechawis and Suzanne Kite. “Making Kin with the Machines.” <em>Journal of Design and Science. </em>Issue 3.5, Summer 2018. doi.org/10.21428/bfafd97b",
     "headline_url": "https://doi.org/10.21428/bfafd97b",
@@ -1562,8 +1614,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "08/01/2018",
+    "end date": "08/01/2018",
     "headline": "The Future is Indigenous",
     "description": "Lewis, Jason Edward and Skawennati. “The Future is Indigenous.” <em>Leonardo </em>51, No. 4, (pp. 422 – 423) August 2018. doi.org/10.1162/leon_a_01654.",
     "headline_url": "https://www.dropbox.com/scl/fi/52e3jnk5218q9tbj4hdep/Lewis-J-and-Skawennati.-The-Future-Is-Indigenous.-2018.pdf?rlkey=wks4qono05uoao4ff639ttddl&dl=0",
@@ -1627,8 +1679,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "12/12/2009",
+    "end date": "12/15/2009",
     "headline": "Writing with Complex Type",
     "description": "Lewis, Jason E. and Bruno Nadeau. “Writing with Complex Type.” Simon Penny (Ed.),<em> Proceedings of the Digital Arts and Culture 2009 Conference</em>, December 12 - 15, Irvine: UC Irvine. 2009. https://escholarship.org/uc/item/37n6g0ww.",
     "headline_url": "https://www.dropbox.com/s/ngsvshg3fdj9pmq/Lewis%2C%20J%20and%20B.%20Nadeau.%20Post%20PostScript%20Please.%20Digital%20Creativity.pdf?dl=0",
@@ -1653,8 +1705,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "09/15/2007",
+    "end date": "09/18/2007",
     "headline": "The Next Text Project",
     "description": "“The Next Text Project.” <em>Proceedings of the Digital Arts and Culture Conference 2007</em>, September 15 – 18. Andrew Hutchinson (Ed.), (pp.204 – 213) Perth: Curtin University of Technology. 2007.",
     "headline_url": "http://www.obxlabs.net/obx_docs/Writing-Designing-Programming-Next-Text-Project.pdf",
@@ -1666,8 +1718,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "10/23/2006",
+    "end date": "10/27/2006",
     "headline": "Taking Sides: Dynamic Text and Hip-Hop Performance",
     "description": "Lewis, Jason and Yannick Assogba. “Taking Sides: Dynamic Text and Hip-Hop Performance.” <em>Proceedings of the 14th ACM International Conference on Multimedia</em>. Oct. 23-27. ACM Press. 2006.",
     "headline_url": "http://www.obxlabs.net/obx_docs/taking_sides.pdf",
@@ -1679,8 +1731,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "12/01/2005",
+    "end date": "12/06/2005",
     "headline": "Inter-inactivity",
     "description": "Lewis, Jason and Bruno Nadeau. “Inter-inactivity.” <em>Proceedings of the Digital Arts and Culture Conference</em>. Copenhagen: IT University of Copenhagen. Dec. 1 – 6, 2005.",
     "headline_url": "https://www.dropbox.com/s/dhp11qzzahwxwf8/Lewis%2C%20J%20and%20B%20Nadeau.%20Inter-inactivity.%20Digital%20Arts%20and%20Culture.%202005.pdf?dl=0",
@@ -1692,8 +1744,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "05/18/2005",
+    "end date": "05/20/2005",
     "headline": "SenseText: Gesture-based Text Visualization",
     "description": "Lewis, Jason and Frank Tsonis. “SenseText: Gesture-based Text Visualization.” <em>Proceedings of the 6th International Workshop on Gesture in Human-Computer Interaction and Simulation</em>. Sylvie Gibet, et al. (Eds.), Berder Island, France,Frankfurt: Spring Verlag. May 18-20, 2005.",
     "headline_url": "https://www.dropbox.com/scl/fi/1wso2a52uvyetr435cmbs/Lewis-J.-F.-Tsonis-SenseText-Gesture-Based-Control-of-Text-Visualization.pdf?rlkey=m0xo00l43x2ktat5ww3w5ihgy&dl=0",
@@ -1705,8 +1757,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "09/04/2004",
+    "end date": "09/16/2004",
     "headline": "Alien Letter Forms: An Ecosystem for Evolutionary Letterforms",
     "description": "Lewis, Jason and David Bouchard. “Alien Letter Forms: An Ecosystem for Evolutionary Letterforms.” <em>Proceedings of COSIGN Conference on Computational Semiotics,</em><em> </em>Andy Clarke (Ed.), (pp. 82 – 86), Split: University of Split, Sept. 4 – 16. 2004.",
     "headline_url": "https://www.dropbox.com/scl/fi/vj1uibtguco7uicwnmd0v/Lewis-J.-D.-Bouchard-Alien_Letter_Forms.pdf?rlkey=vx0k1p0q3wqandrd2hoi7ph3e&dl=0",
@@ -1731,10 +1783,36 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "11/11/2026",
+    "end date": "11/11/2026",
+    "headline": "Integrating Artificial Intelligence into Indigenous Kinship Networks",
+    "description": "“Integrating Artificial Intelligence into Indigenous Kinship Networks.” INIHKD 2026: Reclaiming Indigenous Ecologies for Love for Future Generations. Keynote. Nov. 11, 2026.",
+    "headline_url": "https://inihkd.com/inihkd-2026/",
+    "project": "",
+    "group": "Keynotes",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "09/16/2026",
+    "end date": "09/16/2026",
+    "headline": "Beyond Weird: Indigenous Logics in AI Systems",
+    "description": "“Beyond Weird: Indigenous Logics in AI Systems.” Beyond Weird Conference. Online. Keynote. Sept. 16, 2026.",
+    "headline_url": "https://www.beyondweird.org/",
+    "project": "",
+    "group": "Keynotes",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "03/02/2023",
+    "end date": "03/02/2023",
     "headline": "Future Imaginaries of Abundant Intelligences",
-    "description": "“Future Imaginaries of Abundant Intelligences.” <em>Interaction 23</em>. Zürich, Switzerland. Keynote. 2 March, 2023.",
+    "description": "“Future Imaginaries of Abundant Intelligences.” Interaction 23. Zürich, Switzerland. Keynote. 2 March, 2023.",
     "headline_url": "https://interaction23.ixda.org/sessions/future-imaginaries-of-abundant-intelligences.html",
     "project": "",
     "group": "Keynotes",
@@ -1744,8 +1822,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "10/22/2021",
+    "end date": "10/22/2021",
     "headline": "Creating Future Imaginaries through Indigenous AI",
     "description": "“Creating Future Imaginaries through Indigenous AI.” EPIC Conference 2021. Ethnopraxis in Industry. Keynote. Oct. 22, 2021.",
     "headline_url": "https://2021.epicpeople.org/keynotes/",
@@ -1757,8 +1835,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/24/2021",
+    "end date": "09/24/2021",
     "headline": "Stack Trace: The Limits of History",
     "description": "Rayvon Fouchél, Lisa Nakmura, Lucy Suchman, and Jason Edward Lewis.“Stack Trace: The Limits of History”, SIGCIS (Special Interest Group for Computing, Information, and Society) Annual Meeting. Online. Sept. 24, 2021.",
     "headline_url": "http://meetings.sigcis.org/",
@@ -1770,8 +1848,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/24/2021",
+    "end date": "09/24/2021",
     "headline": "22nd-Century Proto-typing",
     "description": "“22nd-Century Proto-typing.” in the <em>PIVOT 2021 Dismantling/Reassembling Tools for Alternative Futures</em>. Pluriversal Design Special Interest Group of the Design Research Society and the Public Visualization Lab of OCAD University. Toronto, ON. Keynote. Sept. 24, 2021.",
     "headline_url": "https://pivot2021conference.com/keynotes/",
@@ -1783,8 +1861,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "02/26/2021",
+    "end date": "02/26/2021",
     "headline": "Abundant Intelligence: Against Impoverished Intelligences",
     "description": "“Abundant Intelligence: Against Impoverished Intelligences.” Workshop on Intersectionality and Inclusion for the Joint National Science Foundation (U.S.) and National Science and Engineering Research Council (NSERC). Ottawa, ON. Feb. 26, 2021",
     "headline_url": "",
@@ -1796,8 +1874,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/23/2021",
+    "end date": "01/23/2021",
     "headline": "Expansive, Embracing, Evolving - Looking Beyond Impoverished Intelligences",
     "description": "“Expansive, Embracing, Evolving - Looking Beyond Impoverished Intelligences.” Marshall McLuhan Lecture. <em>Transmediale Festival</em>. Berlin, Germany. Jan. 23, 2021.",
     "headline_url": "https://transmediale.de/almanac/expansive-embracing-evolving-looking-beyond-impoverished-intelligences",
@@ -1809,8 +1887,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/21/2021",
+    "end date": "01/21/2021",
     "headline": "Beyond Impoverished Intelligences",
     "description": "“Beyond Impoverished Intelligences.” CIFAR AI Chairs, CIFAR, Toronto, ON. Jan. 21, 2021.",
     "headline_url": "https://events.cifar.ca/website/18516/home/",
@@ -1822,8 +1900,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/06/2020",
+    "end date": "10/06/2020",
     "headline": "The Future Imaginary: Strategies for Building Indigenous Technologies",
     "description": "“The Future Imaginary: Strategies for Building Indigenous Technologies.” <em>Technodigenous Virtual Gathering. </em>Vancouver, B.C. <em> </em>Opening speaker. Oct. 6, 2020.",
     "headline_url": "https://www.technodigenous.org/event-01/",
@@ -1835,8 +1913,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "11/07/2019",
+    "end date": "11/07/2019",
     "headline": "Practicing the Future, Together",
     "description": "“Practicing the Future, Together.”RELAB Research-Creation Lab, Edmonton, AB. Keynote speaker.<em> </em>Nov. 7, 2019.",
     "headline_url": "https://re-lab.ca/symposia/unsettle-the-future/schedule/",
@@ -1848,8 +1926,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "08/21/2019",
+    "end date": "08/21/2019",
     "headline": "Making Kin with the Machines",
     "description": "Suzanne Kite. “Making Kin with the Machines”. <em>MUTEK - Music, Sound and New Technologies, </em>Keynote speaker<em>. </em>Montreal, QC. Aug. 21, 2019.",
     "headline_url": "https://medias.mutek.org/montreal/MUTEK20_IMGDepliant_WEB.pdf",
@@ -1861,8 +1939,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "10/10/2018",
+    "end date": "10/10/2018",
     "headline": "White Supremacy It",
     "description": "“White Supremacy It&#x27;s Not Just for People Anymore!” <em>Transnational Materialities. </em>Association of Internet Researchers (AoIR) UQAM, Montreal, QC. Keynote. Oct. 10, 2018.",
     "headline_url": "https://aoir.org/wp-content/uploads/2018/10/AoIR_2018_ConfSched.pdf",
@@ -1874,8 +1952,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "09/20/2018",
+    "end date": "09/22/2018",
     "headline": "Turtle Island <3 AbTeC Island",
     "description": "Skawennati, and Jason Edward Lewis.“Turtle Island &lt;3 AbTeC Island.” DEL 2018 - Digitally Engaged Learning Conference. York University, Toronto, ON. Keynote. Sep. 20 - 22, 2018.",
     "headline_url": "https://irdl.info.yorku.ca/event/artist-talk-skawennati-jason-edward-lewis-turtle-island-3-abtec-island/",
@@ -1887,8 +1965,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "08/13/2018",
+    "end date": "08/18/2018",
     "headline": "Mod Cyberspace, Mod the World!",
     "description": "Skawennati, and Jason Edward Lewis. “Mod Cyberspace, Mod the World!” Electronic Literature Organization Annual Conference 2018, UQAM, Montreal, QC. Keynote. Aug. 13 - 18, 2018.",
     "headline_url": "https://sites.grenadine.uqam.ca/sites/nt2/en/elo2018/schedule/29",
@@ -1900,8 +1978,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/06/2017",
+    "end date": "12/06/2017",
     "headline": "Holding Territory, Making Futures",
     "description": "“Holding Territory, Making Futures.” Other Side of the Story: Communication Studies Graduate Studies Colloquium, Concordia University, Montreal, QC. Keynote. Dec. 6, 2017.",
     "headline_url": "",
@@ -1913,8 +1991,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "10/31/2017",
+    "end date": "10/31/2017",
     "headline": "Decolonizing Immersive Media",
     "description": "“Decolonizing Immersive Media.” Enterprising Culture Conference, CFC Media Lab. Corus Quay, Toronto, ON. Opening Keynote. Oct. 31, 2017.",
     "headline_url": "",
@@ -1926,8 +2004,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "06/04/2017",
+    "end date": "06/04/2017",
     "headline": "Populating the Future Imaginary: Visualizing the Future of Indigenous Communities",
     "description": "“Populating the Future Imaginary: Visualizing the Future of Indigenous Communities.” Communities and the Visual Dimension Conference, Kibbutzim College &amp; Herzliya Museum of Contemporary Art, Tel Aviv, Israel. Special Guest Speaker. Jun. 4, 2017.",
     "headline_url": "",
@@ -1939,8 +2017,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "03/25/2017",
+    "end date": "03/25/2017",
     "headline": "Writing the Thoughts of Systems: Computation, Culture, and Control",
     "description": "“Writing the Thoughts of Systems: Computation, Culture, and Control.” Ampersand, McGill University, Montreal, QC. Special Guest Speaker. Mar. 25, 2017.",
     "headline_url": "",
@@ -1952,8 +2030,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "03/15/2017",
+    "end date": "03/16/2017",
     "headline": "Indigenous Culture and Digital Media",
     "description": "“Indigenous Culture and Digital Media.” Human Library Arts in a Digital World Summit. Canada Council for the Arts, Arsenal Contemporary Art Gallery, Montreal, QC. Mar. 15 - 16, 2017.",
     "headline_url": "",
@@ -1965,8 +2043,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "10/28/2016",
+    "end date": "10/28/2016",
     "headline": "An Orderly Assemblage of Biases: Computation as Cultural Material",
     "description": "“An Orderly Assemblage of Biases: Computation as Cultural Material.” Crossing Boundaries, University of Lethbridge, Lethbridge, AB. Keynote. Oct. 28, 2016.",
     "headline_url": "",
@@ -1978,8 +2056,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "10/06/2016",
+    "end date": "10/06/2016",
     "headline": "Populating the Future Imaginary: Visualizing Indigenous Futures",
     "description": "“Populating the Future Imaginary: Visualizing Indigenous Futures.” International Visual Literacy Association Annual Conference, Concordia University, Montreal, QC. Keynote. Oct. 6, 2016.",
     "headline_url": "",
@@ -1991,8 +2069,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "09/09/2016",
+    "end date": "09/10/2016",
     "headline": "An Orderly Assemblage of Biases: Troubling the Monocultural Stack",
     "description": "“An Orderly Assemblage of Biases: Troubling the Monocultural Stack.” Indigenous Archives in the Digital Age Symposium, Dartmouth College, Hanover, NH. Plenary Speaker. Sept. 9 - 10, 2016.",
     "headline_url": "",
@@ -2004,8 +2082,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/06/2016",
+    "end date": "04/08/2016",
     "headline": "Inside the PoEMM Project",
     "description": "“Inside the PoEMM Project.” Rutgers-Camden Digital Studies Center, Stedman Gallery, Rutgers University, Camden, NJ. Special Guest Speaker. Apr. 6 - 8 , 2016.",
     "headline_url": "",
@@ -2017,8 +2095,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "03/10/2016",
+    "end date": "03/12/2016",
     "headline": "Sharing Futures",
     "description": "“Sharing Futures.” Centre for Professional and Applied Ethics, University of Manitoba, MB. Special Guest Speaker. Mar. 10 - 12, 2016.",
     "headline_url": "",
@@ -2030,8 +2108,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "02/12/2016",
+    "end date": "02/13/2016",
     "headline": "On Not Taking What You Are Given: Computational   Material and its Consequences for Indigenous Culture",
     "description": "“On Not Taking What You Are Given: Computational Material and its Consequences for Indigenous Culture.” WHERE NEXT Symposium, Calgary, AB. Keynote. Feb. 12-13, 2016.",
     "headline_url": "",
@@ -2043,8 +2121,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "02/01/2014",
+    "end date": "02/01/2014",
     "headline": "The P.o.E.M.M. Cycle: First Reflections",
     "description": "“The P.o.E.M.M. Cycle: First Reflections.” New Oceania Literary Series, University of Hawai’i at Mānoa, Honolulu, HI. Keynote. Feb. 2014.",
     "headline_url": "",
@@ -2056,8 +2134,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "05/01/2013",
+    "end date": "05/01/2013",
     "headline": "Aboriginal Territories in   Cyberspace",
     "description": "Skawennati, and Jason Edward Lewis. “Aboriginal Territories in Cyberspace.” Differential Mobilities: Movement and Mediation in Networked Societies, Concordia University, Montreal, QC. Keynote Speaker. May 2013.",
     "headline_url": "https://www.hastac.org/opportunities/cfp-differential-mobilities-movement-and-mediation-networked-societies",
@@ -2069,8 +2147,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2026",
-    "end date": "01/01/2026",
+    "start date": "07/26/2026",
+    "end date": "07/31/2026",
     "headline": "Collaborative Design Methodologies for Weaving Culturally Grounded Visual Identities for Technology Development",
     "description": "Waiwiri, Renee, Tarcisio Cataldi, Kimiora Whaanga, Julia Fortin, Johnson Witehira, and Jason Edward Lewis. &quot;Collaborative Design Methodologies for Weaving Culturally Grounded Visual Identities for Technology Development&quot;. Human Computer Interaction International Conference, Montreal, QC Canada. July 26 - 31, 2026.",
     "headline_url": "",
@@ -2082,8 +2160,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "06/26/2019",
+    "end date": "06/29/2019",
     "headline": "Workshops on Indigenous Protocols and Artificial Intelligence: A Report",
     "description": "Lewis, Jason Edward, Noelani Arista, Melanie Cheung, Hemi Whaanga, and Suzanne Kite. “Workshops on Indigenous Protocols and Artificial Intelligence: A Report.&quot; Native American and Indigenous Studies Association Annual Conference, University of Waikato, Hamilton, NZ. Panel. Jun. 26-29, 2019.",
     "headline_url": "http://www.indigenous-ai.net/newsandevents",
@@ -2095,8 +2173,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "06/21/2019",
+    "end date": "06/24/2019",
     "headline": "Aina Paikai.  “Video games, AI, Oh My!",
     "description": "Lewis, Jason Edward, Chris Kahunaha, Eril Lau and ‘Aina Paikai. “Video games, AI, Oh My!”, Panel in the Science Fiction Research Association Annual Conference, Chaminade University, Honolulu, HI. June 21-24, 2019.",
     "headline_url": "http://www.sfra.org/event-3259985",
@@ -2108,8 +2186,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "05/16/2019",
+    "end date": "05/18/2019",
     "headline": "Developing Indigenous Protocols for the Design of Artificial Intelligence",
     "description": "Lewis, Jason Edward and Suzanne Kite. “Developing Indigenous Protocols for the Design of Artificial Intelligence.&quot; Humanities Arts Science Technology Alliance and Collaboratory Annual Conference, University of British Columbia, Vancouver, BC. May 16-18, 2019.",
     "headline_url": "https://www.hastac.org/hastac-conferences/hastac-2019-decolonizing-technologies-reprogramming-education",
@@ -2121,8 +2199,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "05/29/2018",
+    "end date": "05/29/2018",
     "headline": "Building Indigenous Futures",
     "description": "“Building Indigenous Futures.” iX Path Symposium, Société des arts technologiques, Montreal, QC. May 29, 2018.",
     "headline_url": "https://sat.qc.ca/en/albums/symposium-ix-2019-0",
@@ -2134,8 +2212,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "11/19/2016",
+    "end date": "11/19/2016",
     "headline": "Initiative for Indigenous Futures",
     "description": "“Initiative for Indigenous Futures.” Indigenous Media Futures. American Anthropological Association, Minneapolis, MN. Panel. Nov. 19, 2016.",
     "headline_url": "",
@@ -2147,8 +2225,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "11/01/2015",
+    "end date": "11/01/2015",
     "headline": "A Brief (Media) History of the Indigenous Future",
     "description": "“A Brief (Media) History of the Indigenous Future.” Recreate: Theories, Methods, and Practices of Research-Creation in the Histories of Media Art, Science and Technology. Nov. 2015.",
     "headline_url": "http://www.mediaarthistory.org/wp-content/uploads/2015/10/MAH_PROGRAM_30.10.2015.docx.pdf",
@@ -2160,8 +2238,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "08/01/2015",
+    "end date": "08/01/2015",
     "headline": "Written. Not Found. Not Generated. Not Random",
     "description": "“Written. Not Found. Not Generated. Not Random.” Electronic Literature Organization Annual Conference, Bergen, Norway. Aug. 2015.",
     "headline_url": "",
@@ -2173,8 +2251,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "06/04/2015",
+    "end date": "06/04/2015",
     "headline": "TimeTraveller™ Screening",
     "description": "Lewis, Jason Edward, and Skawennati. “TimeTraveller™ Screening.” Native American and Indigenous Studies Association Annual Conference, Washington, DC. June 4, 2015.",
     "headline_url": "",
@@ -2186,8 +2264,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "03/01/2014",
+    "end date": "03/01/2014",
     "headline": "Design Agency for Indigenous, Immigrant, and Invisible Youth in Identity Building with Digital Media",
     "description": "Lewis, Jason Edward, and Skawennati. “Design Agency for Indigenous, Immigrant, and Invisible Youth in Identity Building with Digital Media.” Digital Media and Learning 2014, Boston, MA. Panel. Mar. 2014.",
     "headline_url": "",
@@ -2199,8 +2277,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2010",
-    "end date": "01/01/2010",
+    "start date": "05/01/2010",
+    "end date": "05/01/2010",
     "headline": "Skins 1.0: a Curriculum for Designing with First Nations Youth",
     "description": "Lameman, Beth A., Jason Edward Lewis and Skawennati. “Skins 1.0: a Curriculum for Designing with First Nations Youth,” FuturePlay Conference, Vancouver, BC. May 2010.",
     "headline_url": "",
@@ -2212,8 +2290,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "05/01/2009",
+    "end date": "05/01/2009",
     "headline": "Skins: Virtual Modding as Self-   Determination",
     "description": "Lameman, Beth A., Jason Lewis, and Skawennati, “Skins: Virtual Modding as Self- Determination”, Native American and Indigenous Studies Association 1st Annual Conference, University of Minnesota, Minneapolis, MN. May 2009.",
     "headline_url": "",
@@ -2225,8 +2303,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "07/01/2008",
+    "end date": "07/01/2008",
     "headline": "Lost in Transportation",
     "description": "Lévesque, Maroussia and Jason Lewis. “Lost in Transportation.” International Society of Electronic Arts Symposium, Singapore. Jul. 2008.",
     "headline_url": "https://perma.cc/J3J9-B2UM",
@@ -2238,8 +2316,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "09/01/2007",
+    "end date": "09/01/2007",
     "headline": "Writing-Designing-Programming: The Next Text Project",
     "description": "“Writing-Designing-Programming: The Next Text Project.” in the Digital Arts and Culture Conference, Perth, Australia. Sept. 2007.",
     "headline_url": "",
@@ -2277,8 +2355,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "12/01/2000",
+    "end date": "12/01/2000",
     "headline": "All Things Text",
     "description": "“All Things Text.&quot; International Society of Electronic Art Symposium, Paris, France. Dec. 2000.",
     "headline_url": "",
@@ -2290,8 +2368,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1997",
-    "end date": "01/01/1997",
+    "start date": "08/01/1997",
+    "end date": "08/01/1997",
     "headline": "WordNozzle: Painting with Words",
     "description": "“WordNozzle: Painting with Words.” Special Interest Group Graphics (SIGGRAPH) Annual Conference, Los Angeles, CA. Aug. 1997.",
     "headline_url": "",
@@ -2303,8 +2381,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1993",
-    "end date": "01/01/1993",
+    "start date": "09/01/1993",
+    "end date": "09/01/1993",
     "headline": "An Exploration of   Engineering Learning",
     "description": "Brereton, M.F., J.Greeno, L.J.Leifer, J. Lewis and C. Linde. “An Exploration of Engineering Learning,” Fifth International Conference on Design Theory and Methodology, American Society of Mechanical Engineering Technical Conferences, Albuquerque, NM. Sept. 1993.",
     "headline_url": "",
@@ -2316,8 +2394,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1993",
-    "end date": "01/01/1993",
+    "start date": "08/01/1993",
+    "end date": "08/01/1993",
     "headline": "Innovative   Assessment of Innovative Curricula: Video Interaction Analysis of Synthesis Exercises",
     "description": "Brereton, M.F., J.Greeno, L.J.Leifer, J. Lewis and C.Linde. “Innovative Assessment of Innovative Curricula: Video Interaction Analysis of Synthesis Exercises.” American Society of Engineering Educators Annual Conference. Aug. 1993.",
     "headline_url": "",
@@ -2329,8 +2407,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1992",
-    "end date": "01/01/1992",
+    "start date": "11/01/1992",
+    "end date": "11/01/1992",
     "headline": "Interaction, Intervention, & Collaboration: the Video CaseBook   Project",
     "description": "“Interaction, Intervention, &amp; Collaboration: the Video CaseBook Project.” Workshop on the Technology and Pedagogy for Collaborative Problem-Solving as a Context for Learning (pre-CSCW ‘92 conference workshop), Ontario Institute for Studies in Education, Toronto, ON. Nov. 1992.",
     "headline_url": "https://telearn.hal.science/hal-00190530v1/document",
@@ -2342,8 +2420,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1992",
-    "end date": "01/01/1992",
+    "start date": "10/01/1992",
+    "end date": "10/01/1992",
     "headline": "Media-Literate and Media-Hip: Hypermedia and the New Media Literacy",
     "description": "“Media-Literate and Media-Hip: Hypermedia and the New Media Literacy.” Computer-Using Educators Annual Conference, Santa Clara Convention Center, Santa Clara, CA. Oct. 1992.",
     "headline_url": "",
@@ -2355,8 +2433,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2022",
-    "end date": "01/01/2022",
+    "start date": "03/02/2022",
+    "end date": "03/02/2022",
     "headline": "to practice an understanding that the world is made",
     "description": "Zuluaga, Natalia, Alenda Y. Chang and Jason Edward Lewis. “to practice an understanding that the world is made.” Shift Space Magazine. March 2, 2022.",
     "headline_url": "https://www.shiftspace.pub/to-practice-an-understanding-that-the-world-is-made#article-top",
@@ -2407,8 +2485,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "04/01/2008",
+    "end date": "04/01/2008",
     "headline": "What Do We Lose When We Make People Disappear? The Passage Oublié Project",
     "description": "Lévesque, Maroussia, and Jason Lewis. “What Do We Lose When We Make People Disappear? The Passage Oublié Project.” <em>Wi: Journal of Mobile Media</em> 1, no. 1. Spring 2008.",
     "headline_url": "",
@@ -2420,8 +2498,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "10/01/2006",
+    "end date": "10/01/2006",
     "headline": "p2P: Cityspeak",
     "description": "Lévesque, Maroussia, Lucie Bélanger, and Jason Lewis. “p2P: Cityspeak’s Reconfiguration of Public Media Space.” <em>Wi: Journal of the Mobile Digital Commons Network</em> 1, no. 1. Fall 2006.",
     "headline_url": "",
@@ -2433,8 +2511,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "07/01/2005",
+    "end date": "07/01/2005",
     "headline": "Aboriginal Territories in Cyberspace",
     "description": "Lewis, Jason and Skawennati Tricia Fragnito. “Aboriginal Territories in Cyberspace.” <em>Cultural Survival Quarterly</em><em> </em>29, no. 2 (pp. 29-31). Summer 2005.",
     "headline_url": "https://www.dropbox.com/scl/fi/f7scao4klf4qx7lmqjm4u/Lewis-J-and-S-Fragnito.-Aborignal-Territories-in-Cyberspace.-Cultural-Survival-Quarterly.pdf?rlkey=h6gg48est2qvchflulwmlp70e&dl=0",
@@ -2446,8 +2524,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "04/01/2004",
+    "end date": "04/01/2004",
     "headline": "Terra Nullius, Terra Incognit a  : Aboriginal Reservations About Cyberspace",
     "description": "“Terra Nullius, Terra Incognita : Aboriginal Reservations About Cyberspace.” <em>BlackFlash</em> 22, no. 1. Spring 2004.",
     "headline_url": "",
@@ -2459,11 +2537,193 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2026",
-    "end date": "01/01/2026",
+    "start date": "11/07/2026",
+    "end date": "11/07/2026",
+    "headline": "Whose Knowledge is Legible to AI",
+    "description": "“Whose Knowledge is Legible to AI.” Falling Walls Science Summit, Falling Walls Science House, Berlin, Germany. Panel. Nov. 7, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "10/22/2026",
+    "end date": "10/22/2026",
+    "headline": "Integrating Canada",
+    "description": "“Integrating Canada’s National AI Strategy into Graduate Career Preparedness,” Canadian Association of Graduate Studies, online. Panel with Bonnie Stewart. Moderator: Katrina Godwin. Oct. 22, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "10/22/2026",
+    "end date": "10/22/2026",
+    "headline": "Journey Into Research",
+    "description": "“Journey Into Research,” Join Research Canada, online. Moderator: Samyar Shafiee. Oct. 22, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "10/10/2026",
+    "end date": "10/10/2026",
+    "headline": "Abundant Intelligences",
+    "description": "Lewis, Jason Edward and Mashinka Hakopian. “Abundant Intelligences.” VLC Forum 2026: Matter of Intelligence, Vera List Center for Art and Politics, The New School, New York, NY. Conversation. Oct. 10, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "09/23/2026",
+    "end date": "09/23/2026",
+    "headline": "Opening Remarks, Abundant Intelligences",
+    "description": "“Opening Remarks, Abundant Intelligences.” Wíhanble S’a Center Open House, Bard College, Massena Campus. Opening Remarks. Sept. 23, 2026.",
+    "headline_url": "https://www.bard.edu/news/events/opening-remarks-abundant-intelligences-jason-edward-lewis",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "09/18/2026",
+    "end date": "09/18/2026",
+    "headline": "From Impoverished Intelligence to Abundant Intelligences",
+    "description": "“From Impoverished Intelligence to Abundant Intelligences.” Other Cultures of AI – Online Seminar Series. Research Center for the Philosophy of Technology, University of Milan. Keynote. Online. Sept. 18, 2026.",
+    "headline_url": "https://philtech.unimi.it/2026/01/21/other-cultures-of-ai-online-seminar-series/",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "09/17/2026",
+    "end date": "09/17/2026",
+    "headline": "Elevating Women",
+    "description": "“Elevating Women’s Voices in AI.” 2X Global Summit 2026: Grounded Capital, Global Partners, Grand Quay of the Port of Montreal, Montreal, QC. Fishbowl. Sept. 17, 2026.",
+    "headline_url": "https://www.2xglobal.org/2x-global-summit-2026-en",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "04/16/2026",
+    "end date": "04/16/2026",
+    "headline": "Judge, Project Review",
+    "description": "Judge, Project Review. AI Pono Teach the Teachers Series II, Purple Mai’a. Honolulu, HI. 16 April, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "03/02/2026",
+    "end date": "03/02/2026",
+    "headline": "Seeking Abundance through Indigenous AI",
+    "description": "“Seeking Abundance through Indigenous AI.” AI Pono Teach the Teachers Series II, Purple Mai’a. Honolulu, HI. 2 March, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "12/02/2025",
+    "end date": "12/02/2025",
+    "headline": "Seeking Abundance through Indigenous AI",
+    "description": "“Seeking Abundance through Indigenous AI.” AI Pono Teach the Teachers Series I, Purple Mai’a. Honolulu, HI. 2 December, 2025.",
+    "headline_url": "",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "10/07/2025",
+    "end date": "10/07/2025",
+    "headline": "Indigenous Data Sovereignty in the Techno-Social Age",
+    "description": "Indigenous Data Sovereignty in the Techno-Social Age.” Connected Minds 2025 Conference, York University, Toronto, ON. Panel. Oct. 7, 2025.",
+    "headline_url": "https://www.yorku.ca/research/connected-minds/connected-minds-2025-conference-exploring-the-intersection-of-brains-machines-and-society/?utm_source=chatgpt.com",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "11/05/2025",
+    "end date": "11/05/2025",
+    "headline": "Tok Stori on Artificial Intelligence & Indigenous Knowledge",
+    "description": "“Tok Stori on Artificial Intelligence &amp; Indigenous Knowledge.” Pacific Islands Studies: Continuity &amp; Community Conference, University of Hawai‘i at Mānoa, Honolulu, HI. Talk Story. Nov. 5, 2025.",
+    "headline_url": "https://sites.google.com/hawaii.edu/cpis75thanniversary/day-1-5-nov",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "11/14/2025",
+    "end date": "11/14/2025",
+    "headline": "Seeking Abundance: Integrating Indigenous Knowledge Systems and Artificial Intelligence",
+    "description": "“Seeking Abundance: Integrating Indigenous Knowledge Systems and Artificial Intelligence.” Advancing Indigenous Perspectives in Artificial Intelligence Speaker Series, Navajo Technical University, Chinle, AZ. Nov. 14, 2025.",
+    "headline_url": "https://www.facebook.com/NavajoTech/posts/ntu-ai-speaker-series-advancing-indigenous-perspectives-in-artificial-intelligen/1237734018396390/",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "02/20/2026",
+    "end date": "02/20/2026",
+    "headline": "Artificial Intelligence Based on Indigenous Knowledge Systems",
+    "description": "“Artificial Intelligence Based on Indigenous Knowledge Systems.” CALL at the Crossroads: Engaging with Generative AI, University of Hawai‘i at Mānoa, Honolulu, HI. Workshop. Feb. 20, 2026.",
+    "headline_url": "https://sites.google.com/hawaii.edu/call-at-the-crossroads/friday-workshops/friday-workshop-descriptions",
+    "project": "",
+    "group": "Invited Lectures",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "01/29/2026",
+    "end date": "01/29/2026",
     "headline": "ili, Katerina Teaiwa. “AI and Pacific Knowledges",
     "description": "Kruse, Line-Noue Memea, Jason Edward Lewis, Gillian Duenas, Tevita O. Ka‘ili, Katerina Teaiwa. “AI and Pacific Knowledges”. Panel. Oceania Pacific Studies Association Conference. Honolulu, HI. January 29, 2026.",
-    "headline_url": "",
+    "headline_url": "https://www.facebook.com/UHcpis/photos/-the-inaugural-oceania-pacific-studies-association-opsa-conference-program-is-he/1594450245673293/?utm_source=chatgpt.com",
     "project": "",
     "group": "Invited Lectures",
     "org": "",
@@ -2472,11 +2732,11 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2024",
-    "end date": "01/01/2024",
+    "start date": "08/23/2024",
+    "end date": "08/23/2024",
     "headline": "Abundant Intelligences at the Intersections of Neuroscience, AI, Art, and Indigenous Knowledges",
-    "description": "Jerbi, Karim, J Two Bears, M Cheung, and Jason Edward Lewis. “Abundant Intelligences at the Intersections of Neuroscience, AI, Art, and Indigenous Knowledges”. MUTEK25<em>. </em>Montreal, QC. August 23, 2024.",
-    "headline_url": "",
+    "description": "Jerbi, Karim, Jackson Two Bears, Mélanie Cheung, and Jason Edward Lewis. “Abundant Intelligences at the Intersections of Neuroscience, AI, Art, and Indigenous Knowledges.” MUTEK Forum 2024, Monument-National, Montreal, QC. Panel. Aug. 23, 2024.",
+    "headline_url": "https://abundant-intelligences.net/news/abint-panel-at-mutek-2024/",
     "project": "",
     "group": "Invited Lectures",
     "org": "",
@@ -2485,8 +2745,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2024",
-    "end date": "01/01/2024",
+    "start date": "03/12/2024",
+    "end date": "03/12/2024",
     "headline": "AI Next Frontier: Breaking the Chains of Colonial Algorithms",
     "description": "Palmer, Karen, Ruha Benjamin, Jason Edward Lewis, and Kamable Musavalui. “AI Next Frontier: Breaking the Chains of Colonial Algorithms.” Panel. SXSW 2024, Austin, TX. March 12, 2024.",
     "headline_url": "https://panelpicker.sxsw.com/vote/134343",
@@ -2498,8 +2758,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "05/24/2023",
+    "end date": "05/24/2023",
     "headline": "Artist Spotlight: AI, Art, & the Seneca Creation Story",
     "description": "Winger-Bearskin, Amelia and Jason Edward Lewis. “Artist Spotlight: AI, Art, &amp; the Seneca Creation Story”, Human-centered AI Institute, Stanford University, Palo Alto, CA. Panel. May 24, 2023",
     "headline_url": "https://www.youtube.com/watch?v=EYivS8-Qzlk&list=PLYLBSCrrqNXzWmT6tr9GcdZCsuNAImdVg&index=8",
@@ -2511,8 +2771,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "12/09/2021",
+    "end date": "12/09/2021",
     "headline": "Welcome to the Indigenous Future",
     "description": "Winger-Bearskin, Amelia, Ron Eglash, Jason Edward Lewis, and Marisa Olson. “Welcome to the Indigenous Future.” Digital Studies Institute, University of Michigan, Ann Arbor, MI. Panel. Dec. 9, 2021",
     "headline_url": "https://www.digitalstudies.umich.edu/news-events/all-events.detail.html/89388-21664061.html",
@@ -2524,8 +2784,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "11/30/2021",
+    "end date": "11/30/2021",
     "headline": "Inspiring the Future: Activism, Advocacy and Allyship in Neuro/A",
     "description": "El Hady, Ahmed, Jordan Harrod, LLana James, Danielle Nadin, Karim Jerbi and Jason Edward Lewis. “Inspiring the Future: Activism, Advocacy and Allyship in Neuro/A.” Montreal AI and Neuroscience (MAIN) 2021. Université de Montréal, Montréal, QC. Panel. Nov. 30, 2021.",
     "headline_url": "https://www.main2021.org/",
@@ -2537,8 +2797,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "10/02/2021",
+    "end date": "10/02/2021",
     "headline": "Indigenous Future Imaginaries",
     "description": "Dinkins, Stephanie, Jason Edward Lewis, Mimi Onuha, and Moreshin Allahyari. “Indigenous Future Imaginaries.” Afro-now-ism and Radical Artistic Actions for building shared, ethical and non-colonial AI Infrastructures. Society for Literature, Science and the Arts (SLSA) 2021. University of Michigan, Ann Arbor, MI. Panel. Oct. 2, 2021.",
     "headline_url": "https://easychair.org/smart-program/SLSA2021/",
@@ -2550,8 +2810,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/30/2021",
+    "end date": "09/30/2021",
     "headline": "Arts  are  the Future; Everything Else is Exhausted",
     "description": "“Arts <em>are</em> the Future; Everything Else is Exhausted”. Canadian Association of Fine Arts Deans. Sept. 30, 2021.",
     "headline_url": "https://cafad.ca/English/documents/DRAFT%202021%20CAFAD%20Conference%20-%20Itinerary_EN%20%28website_version%29%202.pdf",
@@ -2563,8 +2823,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/28/2021",
+    "end date": "09/28/2021",
     "headline": "The Future Imaginary",
     "description": "“The Future Imaginary”. Artificial Intelligence for Information Accessibility - AI4IA. Sept. 28, 2021.",
     "headline_url": "https://youtu.be/bhsVn_LfgHk",
@@ -2576,8 +2836,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/27/2021",
+    "end date": "09/27/2021",
     "headline": "The Future is Indigenous: Culture, Knowledge and Computation",
     "description": "“The Future is Indigenous: Culture, Knowledge and Computation”. Pacific Basin Institute Lecture Series. Pomona College, Claremont, CA. Sept. 27, 2021.",
     "headline_url": "https://www.pomona.edu/administration/pacific-basin-institute/events",
@@ -2589,8 +2849,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "08/26/2021",
+    "end date": "08/28/2021",
     "headline": "From Impoverished Intelligence to Abundant  Intelligences",
     "description": "Agrawal, Harshit, Jason Edward Lewis, Kanta Dihal, Bing Song and Aarathi Krishnan. “From Impoverished Intelligence to Abundant Intelligences”. &quot;Narratives and Visions&quot;. AI and Humanity Conference. SNF Nostos Festival. Athens, Greece. Panel. Aug. 26 - 28, 2021.",
     "headline_url": "https://vimeo.com/598920419",
@@ -2602,8 +2862,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "06/14/2021",
+    "end date": "06/17/2021",
     "headline": "All Our Data  Are Belong  to Us",
     "description": "&quot;All Our Data Are Belong to Us&quot;. Indigidata - Indigenous Data Science Education. Workshop. Jun. 14 - 17, 2021.",
     "headline_url": "https://mobile.twitter.com/indigidata/status/1404832827233951746",
@@ -2615,8 +2875,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "06/10/2021",
+    "end date": "06/10/2021",
     "headline": "Perl is Not Humble",
     "description": "Dixon-Romàn, Ezekiel, Suzanne Kite, Johannes Bruder, Ceyda Yolgormez and Jason Edward Lewis. &quot;Perl is Not Humble&quot;. Experimenting on Computational Governmentalities. Panel. Jun. 10, 2021.",
     "headline_url": "https://governingthrough.design/activities/experimenting-on-computational-governmentalities/",
@@ -2628,8 +2888,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "05/20/2021",
+    "end date": "05/20/2021",
     "headline": "Hél čhaŋkú kiŋ ȟpáye (There lies the road). A Dialogue About Making Art in a Good Way",
     "description": "&quot;Hél čhaŋkú kiŋ ȟpáye (There lies the road). A Dialogue About Making Art in a Good Way,&quot; <em>As for Protocols—To Hold Things Together </em>Symposium. Basis voor actuele kunst, Utrecht, and the Vera List Center for Art and Politics, The New School, New York, NY. Symposium. May 20, 2021.",
     "headline_url": "https://veralistcenter.org/events/kite/",
@@ -2641,8 +2901,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "05/12/2021",
+    "end date": "05/17/2021",
     "headline": "Integrating AI with Indigenous Knowledge Systems - Preliminary Thoughts",
     "description": "“Integrating AI with Indigenous Knowledge Systems - Preliminary Thoughts”. Coastal Biocultural Restoration as a Nexus for Innovation Convergence Accelerator Workshop. Purple Mai‘a. Honolulu, HI. May 12 - 17, 2021.",
     "headline_url": "https://whova.com/embedded/session/biocu_202105/1630983/?view=",
@@ -2654,8 +2914,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "04/08/2021",
+    "end date": "04/08/2021",
     "headline": "From Impoverished Intelligence to Abundant Intelligences",
     "description": "“From Impoverished Intelligence to Abundant Intelligences.” Unfolding Intelligence: The Art and Science of Contemporary Computation Symposium. MIT Centre for Art, Science and Technology, Cambridge, MA. Apr. 8, 2021.",
     "headline_url": "https://youtu.be/ZrCtDityNI0",
@@ -2667,8 +2927,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/27/2021",
+    "end date": "01/27/2021",
     "headline": "Activating AbTeC  Island",
     "description": "“Activating AbTeC Island.” Workshop on Exploring the Digital Needs of Niagara&#x27;s Arts Community.” FirstOntario Performing Arts Centre. St. Catharines, ON. Jan. 27, 2021.",
     "headline_url": "https://niagaraknowledgeexchange.com/wp-content/uploads/sites/2/2021/04/FirstOntarioPAC-DigitalSummitFinalReport.pdf",
@@ -2680,8 +2940,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/22/2021",
+    "end date": "01/22/2021",
     "headline": "Connective Tissues; Hyperdense Textures; Relational Technologies",
     "description": "Maya Indira, Ganesh, Sabelo Mhlambi, and Jason Edward Lewis. “Connective Tissues; Hyperdense Textures; Relational Technologies.” Mutating Hazards: New Threats and Injustices in AI, CTM Festival, Berlin, Germany. Moderator: Roxanne, Tiara. Panel. Jan. 22, 2021. {Link}",
     "headline_url": "https://youtu.be/Xe1Xu0RAcPc",
@@ -2693,8 +2953,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/20/2021",
+    "end date": "01/20/2021",
     "headline": "In Conversation with Stephanie Dinkins",
     "description": "“In Conversation with Stephanie Dinkins,” Scratch Space: Virtual Conversations On the Role of the Radical Imaginary, Montalvo Arts Centre, Saratoga, CA. Jan. 20, 2021.",
     "headline_url": "https://youtu.be/Ge_qbcY12Hw?t=1063",
@@ -2706,8 +2966,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/14/2021",
+    "end date": "01/14/2021",
     "headline": "The Initiative for Indigenous Futures",
     "description": "“The Initiative for Indigenous Futures.” Foresight Talks, Institute for the Future, Palo Alto, CA. Jan. 14, 2021.",
     "headline_url": "https://youtu.be/j95eVsM8lGY",
@@ -2719,8 +2979,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "12/11/2020",
+    "end date": "12/11/2020",
     "headline": "Reflections on Indigenous Protocol and AI",
     "description": "Kite, Suzanne, Ashley Cordes, Oiwi Parker Jones, Jason Edward Lewis. “Reflections on Indigenous Protocol and AI.” Resistance AI Workshop, NeurIPS. Panel. Dec. 11, 2020.",
     "headline_url": "https://nips.cc/Conferences/2020/ScheduleMultitrack?event=16151#wse-detail-19463",
@@ -2732,8 +2992,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "12/10/2020",
+    "end date": "12/10/2020",
     "headline": "Indigenous Protocol and AI",
     "description": "“Indigenous Protocol and AI.” ...this is not made of language but energy. Art Gallery of York University, Toronto, ON. Speaker Series. Dec. 10, 2020.",
     "headline_url": "https://agyu.art/project/frameworks-and-futures/",
@@ -2745,8 +3005,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "12/10/2020",
+    "end date": "12/10/2020",
     "headline": "Indigenous Technological Sovereignty",
     "description": "“Indigenous Technological Sovereignty.” Indigenous in AI Affinity Group, NeurIPS. Workshop. Dec. 10, 2020.",
     "headline_url": "https://neurips.cc/virtual/2020/affinity-workshop/19537",
@@ -2758,8 +3018,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "12/09/2020",
+    "end date": "12/09/2020",
     "headline": "22nd-Century Proto-Typing: Strategies for Building Indigenous Future Imaginaries",
     "description": "“22nd-Century Proto-Typing: Strategies for Building Indigenous Future Imaginaries.” We Count Initiative”, OCAD University, Toronto, ON. Dec. 9, 2020.",
     "headline_url": "https://wecount.inclusivedesign.ca/initiatives/building-indigenous-future-imaginaries/",
@@ -2771,8 +3031,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "11/25/2020",
+    "end date": "11/25/2020",
     "headline": "Indigenous Knowledge and Digital/AI Technologies",
     "description": "“Indigenous Knowledge and Digital/AI Technologies.” Quebec Indigenous Data Ethics, University of Quebec in Outaouais, Ottawa, ON. Nov. 25, 2020.",
     "headline_url": "",
@@ -2784,8 +3044,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "11/25/2020",
+    "end date": "11/25/2020",
     "headline": "The Future is Reaching for Us: Indigenous Protocol and AI",
     "description": "“The Future is Reaching for Us: Indigenous Protocol and AI”. Law, Technology and Society Speaker Series, University of Ottawa, Ottawa, ON. November 25, 2020.",
     "headline_url": "https://youtu.be/yIwu-wRFdv4",
@@ -2797,8 +3057,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/05/2020",
+    "end date": "10/05/2020",
     "headline": "Ask Us Anything About AI",
     "description": "<em>Ask Us Anything About AI</em>. Concordia University, Oct. 5, 2020. Montreal, QC.",
     "headline_url": "https://www.concordia.ca/next-gen/digital-strategy/speakers-series.html",
@@ -2810,8 +3070,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/21/2020",
+    "end date": "10/21/2020",
     "headline": "Indigenous Lab Roundtable",
     "description": "Indigenous Lab Roundtable. imagineNATIVE Film and Media Festival. Toronto, ON. Panel. Oct. 21, 2020.",
     "headline_url": "",
@@ -2823,8 +3083,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/15/2020",
+    "end date": "10/15/2020",
     "headline": "Nuit Blanche Talks",
     "description": "Nuit Blanche Talks. Nuit Blanche, City of Toronto. Toronto, ON. Guest. Oct. 15, 2020.",
     "headline_url": "https://youtu.be/xx5iJHCgNy8",
@@ -2836,8 +3096,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/08/2020",
+    "end date": "10/08/2020",
     "headline": "Coded Bias",
     "description": "<em>Coded Bias.</em> AI for Humanity Series, Mila AI Institute, Montreal, QC. Panel. Oct. 8, 2020.",
     "headline_url": "https://mila.quebec/en/ai-society/",
@@ -2849,8 +3109,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "07/25/2020",
+    "end date": "07/25/2020",
     "headline": "AI as Relation",
     "description": "“AI as Relation.” New Narratives for the 21st Century, Beyond Festival-Future Design Symposium, ZKM Karlsruhe, Karlsruhe, Germany. Panel. Jul. 25, 2020.",
     "headline_url": "https://www.beyond-symposium.com/de/symposium/new-narratives-for-the-21st-century/",
@@ -2862,8 +3122,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "07/15/2020",
+    "end date": "07/15/2020",
     "headline": "Cognitive Injustice: An Indigenous Protocol and A.I. Perspective",
     "description": "“Cognitive Injustice: An Indigenous Protocol and A.I. Perspective.” Histories of AI: A Genealogy of Power, Mellon Sawyer Seminar. University of Cambridge, Cambridge, England. Presentation. Jul. 15, 2020.",
     "headline_url": "https://www.hps.cam.ac.uk/research/projects/histories-of-ai",
@@ -2875,8 +3135,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "06/10/2020",
+    "end date": "06/10/2020",
     "headline": "IM4 Knowledge Transfer Series",
     "description": "“IM4 Knowledge Transfer Series.” IM4 Lab, Vancouver, BC. Jun. 10, 2020.",
     "headline_url": "https://im4lab.com/workshop/im4-knowledge-transfer-series-week-1/",
@@ -2888,8 +3148,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "05/08/2019",
+    "end date": "05/10/2019",
     "headline": "Indigenous Protocol and A.I. Working Group",
     "description": "“Indigenous Protocol and A.I. Working Group.” AI, Ethics and Society. University of Alberta, Edmonton, AB. May 8 - 10, 2019.",
     "headline_url": "https://www.ualberta.ca/kule-institute/news-events/ai-ethics-and-society-conference/index.html",
@@ -2901,8 +3161,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "05/04/2019",
+    "end date": "05/05/2019",
     "headline": "Indigenous Protocol and A.I. Working Group",
     "description": "“Indigenous Protocol and A.I. Working Group.” Ethics and AI - A CIFAR Discussion. New Orleans, May 4 - 5, 2019.",
     "headline_url": "https://cifar.ca/cifarnews/2019/07/29/ethical-ai-a-discussion/",
@@ -2914,8 +3174,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "04/04/2019",
+    "end date": "04/04/2019",
     "headline": "Indigenous Protocol and A.I. - A Conversation",
     "description": "Lewis, Jason Edward, Skawennati, Scott Benesiinaabandan and Suzanne Kite. “Indigenous Protocol and A.I. - A Conversation.” 4th Space: Let&#x27;s Talk About Artificial Intelligence Series. Indigenous. Concordia University. Apr. 4, 2019.",
     "headline_url": "https://www.facebook.com/events/819209575106824/",
@@ -2927,8 +3187,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "09/20/2018",
+    "end date": "09/22/2018",
     "headline": "Channels on the Dial. Human and Non-Human Co-creation, from Artificial Intelligence, to Machine Learning, to Biological Systems",
     "description": "“Channels on the Dial. Human and Non-Human Co-creation, from Artificial Intelligence, to Machine Learning, to Biological Systems.” Collective Wisdom: Co-creating Media with Communities, Across Disciplines, and with Algorithms Symposium. MIT Media Lab. Panel. Sept. 20 - 22, 2018.",
     "headline_url": "https://cocreationstudio.mit.edu/symposium/#schedule",
@@ -2940,8 +3200,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "07/21/2018",
+    "end date": "07/22/2018",
     "headline": "Building an Indigenous Future Imaginary",
     "description": "“Building an Indigenous Future Imaginary.” Symposium on Contemporary Art in Hawai’i. Boxjelly. Jul. 21 - 22, 2018.",
     "headline_url": "https://www.facebook.com/events/519299165169372/?ref=newsfeed",
@@ -2953,8 +3213,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "06/08/2018",
+    "end date": "06/09/2018",
     "headline": "Digital Relations Roundtable",
     "description": "Digital Relations Roundtable. Indigenous Science, Technology and Society: Toward Sovereign Bodies &amp; Sustainable Relations Symposium. University of Alberta, Edmonton, AB. Jun. 8 - 9, 2018.",
     "headline_url": "https://indigenoussts.com/indigenous-science-technology-and-society-toward-sovereign-bodies-and-sustainable-relations/",
@@ -2966,8 +3226,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/16/2017",
+    "end date": "12/16/2017",
     "headline": "2167  with Scott Benesiinaabandan",
     "description": "“<em>2167 </em>with Scott Benesiinaabandan.” OBORO, Montreal, QC. Interviewer. Dec. 16, 2017.",
     "headline_url": "",
@@ -2979,8 +3239,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/01/2017",
+    "end date": "12/01/2017",
     "headline": "Technology as Decolonial Tools",
     "description": "“Technology as Decolonial Tools.” The Future Imaginary Symposium, Winnipeg Art Gallery, Winnipeg, MB. Panelist. Dec. 1, 2017.",
     "headline_url": "",
@@ -2992,8 +3252,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "11/28/2017",
+    "end date": "11/28/2017",
     "headline": "Indigenous Virtual Spaces",
     "description": "“Indigenous Virtual Spaces”. The Future Imaginary Symposium, Winnipeg Art Gallery, Winnipeg, MB. Panelist. Nov. 28, 2017.",
     "headline_url": "",
@@ -3005,8 +3265,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "11/15/2017",
+    "end date": "11/15/2017",
     "headline": "The Indigenous Future Imaginary",
     "description": "“The Indigenous Future Imaginary.” Trudeau Foundation Annual Conference, The Omni Hotel, Montreal, QC. Panelist. Nov. 15, 2017.",
     "headline_url": "",
@@ -3018,8 +3278,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "02/05/2017",
+    "end date": "02/05/2017",
     "headline": "The Initiative for Indigenous Futures",
     "description": "“The Initiative for Indigenous Futures.” <em>Converge 2017</em>, Universities Canada, Ottawa, ON. Feb. 5, 2017.",
     "headline_url": "",
@@ -3031,8 +3291,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "12/04/2016",
+    "end date": "12/04/2016",
     "headline": "The Centrality of Marginality: Speculative Play About Memory, Race, Gender, and Sexuality in the Digital Arts",
     "description": "Khaled, Rilla and Jason Edward Lewis with Ayanna Dozier. “The Centrality of Marginality: Speculative Play About Memory, Race, Gender, and Sexuality in the Digital Arts.” Common Aliens of Canada Symposium. Atelier Céladon + Studio XX. Montreal, QC. Panel. Dec. 4, 2016.",
     "headline_url": "",
@@ -3044,8 +3304,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "11/12/2016",
+    "end date": "11/12/2016",
     "headline": "A (Brief) Media History of the Indigenous Future",
     "description": "“A (Brief) Media History of the Indigenous Future.” Teachings: Theories and Methodologies for Indigenous Art History in North America Symposium. Concordia University. Montreal, QC. Nov. 12, 2016. {link 1| link 2}",
     "headline_url": "",
@@ -3057,8 +3317,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "10/19/2016",
+    "end date": "10/23/2016",
     "headline": "Indigenous VR Spotlight",
     "description": "“Indigenous VR Spotlight”. imagineNATIVE Film + Media Arts Festival, Toronto, ON. Panel moderator. Oct. 19 - 23, 2016. {link 1| link 2}",
     "headline_url": "",
@@ -3070,8 +3330,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/14/2016",
+    "end date": "04/16/2016",
     "headline": "Indigenous Curriculum Initiatives",
     "description": "“Indigenous Curriculum Initiatives.” Canadian Conference of Deans of Arts, Humanities, and Social Sciences. Montreal, QC. Panel moderator. Apr. 14 - 16, 2016.",
     "headline_url": "",
@@ -3083,8 +3343,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "10/17/2015",
+    "end date": "10/17/2015",
     "headline": "Indigenous Gaming",
     "description": "“Indigenous Gaming.” imagineNATIVE Film + Media Festival 2015, Toronto, ON. Panel. Oct. 17, 2015.",
     "headline_url": "https://issuu.com/imaginenative/docs/compressed_2204_in_catalog-2",
@@ -3096,8 +3356,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "09/26/2015",
+    "end date": "09/26/2015",
     "headline": "TimeTraveller™",
     "description": "“TimeTraveller™.” Homecoming Fine Arts. Concordia University, Montreal, QC. Panel. Sept. 26, 2015.",
     "headline_url": "",
@@ -3109,8 +3369,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "07/01/2015",
+    "end date": "07/01/2015",
     "headline": "Practicing Perfect",
     "description": "“Practicing Perfect.” Pedagogy of Place: As Principle Element of Indigenous Arts, University of British Columbia, Okanagan. Kelowna, BC. Jul. 2015.",
     "headline_url": "",
@@ -3122,8 +3382,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "05/06/2015",
+    "end date": "05/06/2015",
     "headline": "At Play in the Fields of the Future",
     "description": "“At Play in the Fields of the Future.” The Walrus Talks Play, University of Toronto, Toronto, ON. May 6, 2015.",
     "headline_url": "",
@@ -3135,8 +3395,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "05/23/2015",
+    "end date": "05/23/2015",
     "headline": "Aboriginal Territories in Cyberspace: A Brief History",
     "description": "“Aboriginal Territories in Cyberspace: A Brief History.” Inaugural Natives in Game Development Symposium, UC Santa Cruz in Santa Clara, Santa Clara, CA. May 23, 2015.",
     "headline_url": "",
@@ -3148,8 +3408,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "03/26/2015",
+    "end date": "03/26/2015",
     "headline": "Theresa Hak Kyung Cha: Immatérial Live!",
     "description": "“Theresa Hak Kyung Cha: Immatérial Live!” Phi Centre, Montréal, QC. Panelist/performer. March 26, 2015.",
     "headline_url": "",
@@ -3161,8 +3421,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "11/24/2014",
+    "end date": "11/24/2014",
     "headline": "Indigenous Future Imaginaries",
     "description": "“Indigenous Future Imaginaries.” Odell Aboriginal Colloquium, Centre on Public Management and Policy, Ottawa, ON. Nov. 24, 2014.",
     "headline_url": "",
@@ -3174,8 +3434,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "11/04/2014",
+    "end date": "11/04/2014",
     "headline": "Indigenous Future Imaginaries",
     "description": "“Indigenous Future Imaginaries.” Avant Canada: Annual Conference of the Canadian Studies Association, Brock University, St. Catharines, ON. Nov. 4, 2014.",
     "headline_url": "",
@@ -3187,8 +3447,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "10/24/2014",
+    "end date": "10/24/2014",
     "headline": "Coded Territories: Tracing Indigenous Pathways in New Media Art Launch",
     "description": "“Coded Territories: Tracing Indigenous Pathways in New Media Art Launch.” imagineNATIVE Festival, Ryerson Image Centre, Ryerson University, Toronto, ON. Oct. 24, 2014.",
     "headline_url": "",
@@ -3200,8 +3460,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "10/22/2014",
+    "end date": "10/22/2014",
     "headline": "A History of the Indigenous Future?   Indigenous Methodologies Workshop",
     "description": "“A History of the Indigenous Future? Indigenous Methodologies Workshop”. OCAD University, Toronto, ON. Oct. 22, 2014.",
     "headline_url": "",
@@ -3213,8 +3473,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "10/17/2014",
+    "end date": "10/17/2014",
     "headline": "Aboriginal New Media Arts Archive",
     "description": "“Aboriginal New Media Arts Archive.” Collective Think Tank. Iakwé:iahr - Aboriginal Curatorial Collective Colloquium, Concordia University, Montreal, QC. Panel. Oct. 17, 2014.",
     "headline_url": "",
@@ -3226,8 +3486,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "02/01/2014",
+    "end date": "02/01/2014",
     "headline": "The Past, Present and Future of Aboriginal Territories in Cyberspace",
     "description": "Skawennati and Jason Edward Lewis. “The Past, Present and Future of Aboriginal Territories in Cyberspace.” Local/Global Colloquium, Dept. of Political Science. University of Hawai’i at Mānoa, Honolulu, HI. Feb. 2014.",
     "headline_url": "",
@@ -3239,8 +3499,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "11/01/2013",
+    "end date": "11/01/2013",
     "headline": "Creating Aboriginal Territories in Cyberspace",
     "description": "Skawennati and Jason Edward Lewis. “Creating Aboriginal Territories in Cyberspace.” Media and the Participatory Condition, McGill University &amp; Musée d’art contemporain, Montreal, QC. Nov. 2013.",
     "headline_url": "",
@@ -3252,8 +3512,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "09/25/2013",
+    "end date": "09/25/2013",
     "headline": "Aura vs. Apple, or the Rich Get Richer While the Bastards Go Unloved",
     "description": "“Aura vs. Apple, or the Rich Get Richer While the Bastards Go Unloved.” “Aura in the Age of Computational Reproduction.” Chercher le texte: Electronic Literature Organization Conference 2013. Panel. Paris, France. Sept. 25, 2013.",
     "headline_url": "",
@@ -3265,8 +3525,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "09/14/2013",
+    "end date": "09/14/2013",
     "headline": "The Future Imaginary",
     "description": "“The Future Imaginary.” TEDxMontreal 2013. <em>Société</em> <em>des</em> <em>Arts</em> <em>Technologiques</em>, Montréal, QC. Sept. 14, 2013.",
     "headline_url": "",
@@ -3278,8 +3538,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "05/01/2013",
+    "end date": "05/01/2013",
     "headline": "Whispers Against Each Earlobe: Poetry for Excitable [Mobile] Media",
     "description": "“Whispers Against Each Earlobe: Poetry for Excitable [Mobile] Media.” Encuentro Inter-Universitario: Argentina/Canada, Espacio Fundación Telefónica, Buenos Aires, Argentina. May 2013.",
     "headline_url": "https://www.telefonica.com.ar/fundacion/que-hacemos-difundimos-conocimiento-actividades-encuentro-interuniversitario.html",
@@ -3291,8 +3551,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "04/01/2013",
+    "end date": "04/01/2013",
     "headline": "Gran d  Theft Rez",
     "description": "“Grand Theft Rez.” e*Scape Conference on Technology Integrated Learning. Montreal, QC. Apr. 2013.",
     "headline_url": "",
@@ -3304,8 +3564,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "03/02/2013",
+    "end date": "03/02/2013",
     "headline": "AbTeC: World Domination",
     "description": "“AbTeC: World Domination.” Transmissions Symposium: Sharing Indigenous Knowledge and Histories in the Digital Era, Concordia University. Montreal, QC. Mar. 2, 2013.",
     "headline_url": "",
@@ -3317,8 +3577,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "02/01/2013",
+    "end date": "02/01/2013",
     "headline": "The Future is Out There: Aboriginal Territories in Cyberspace",
     "description": "Skawennati and Jason Edward Lewis. “The Future is Out There: Aboriginal Territories in Cyberspace.” Akwesasne First Annual Comic Convention. St. Regis, QC. Feb. 2013.",
     "headline_url": "",
@@ -3343,8 +3603,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "11/01/2012",
+    "end date": "11/01/2012",
     "headline": "Unbelievably Complicated and Insanely Satisfying: Re-skinning the Pop Video Game",
     "description": "Skawennati and Jason Edward Lewis. “Unbelievably Complicated and Insanely Satisfying: Re-skinning the Pop Video Game.” “Pre/Occupy Theory: Rethinking Critical Theory and Media Practice”. Ryerson University, Toronto, ON. Speaker Series. Nov. 2012.",
     "headline_url": "",
@@ -3356,8 +3616,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "06/01/2012",
+    "end date": "06/01/2012",
     "headline": "The Space and Place of the Screen",
     "description": "“The Space and Place of the Screen.” Mutek Festival. Monument-Nationale, Montreal, QC. Panel. Jun. 2012.",
     "headline_url": "",
@@ -3369,8 +3629,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "11/01/2011",
+    "end date": "11/01/2011",
     "headline": "Ethnographic Terminalia",
     "description": "“Ethnographic Terminalia” exhibition. Eastern Bloc, Montreal, QC. Panel. Nov. 2011.",
     "headline_url": "",
@@ -3382,8 +3642,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "10/01/2011",
+    "end date": "10/01/2011",
     "headline": "POP-clamation  in Indigenous New Media",
     "description": "“POP-clamation in Indigenous New Media.” imagineNATIVE Festival, Toronto, ON. Panel. Oct. 2011.",
     "headline_url": "",
@@ -3395,8 +3655,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "10/01/2011",
+    "end date": "10/01/2011",
     "headline": "What is so Vital to the General Public Welfare",
     "description": "“What is so Vital to the General Public Welfare.” imagineNATIVE Festival, Toronto, ON. Artist Talk. Oct. 2011.",
     "headline_url": "",
@@ -3408,8 +3668,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "06/01/2011",
+    "end date": "06/01/2011",
     "headline": "Whose Idea Was This? Four Questions that Plague(d) Me",
     "description": "“Whose Idea Was This? Four Questions that Plague(d) Me.” Common Pulse Symposium. Durham Art Gallery &amp; Ontario College of Art and Design, Durham, ON. Jun. 2011.",
     "headline_url": "https://www2.ocadu.ca/sites/www2.ocadu.ca/files/project/Common_Pulse_Transcripts.pdf",
@@ -3421,8 +3681,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "05/01/2011",
+    "end date": "05/01/2011",
     "headline": "Post PostScript Please!",
     "description": "“Post PostScript Please!” Typo Berlin 2011. FontShop, Berlin, Germany. May 2011.",
     "headline_url": "",
@@ -3434,8 +3694,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "04/01/2011",
+    "end date": "04/01/2011",
     "headline": "Oral History and the Fine Arts",
     "description": "“Oral History and the Fine Arts.” FOFA Gallery, Concordia University, Montreal, QC. Panel. Apr. 2011.",
     "headline_url": "",
@@ -3447,8 +3707,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2010",
-    "end date": "01/01/2010",
+    "start date": "05/01/2010",
+    "end date": "05/01/2010",
     "headline": "Skins: Aboriginal Storytelling & Game Design",
     "description": "Lameman, Beth, Jason Edward Lewis and Skawennati. “Skins: Aboriginal Storytelling &amp; Game Design.” Canadian Games Studies Association Conference, Montreal, QC. May 2010.",
     "headline_url": "",
@@ -3473,8 +3733,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "08/01/2009",
+    "end date": "08/01/2009",
     "headline": "TimeTraveller™ & Skins: Debuts and Recollections",
     "description": "Skawennati and Jason Edward Lewis. “TimeTraveller™ &amp; Skins: Debuts and Recollections.” 67th Annual World Science Fiction Convention, Montreal, QC. Aug 2009.",
     "headline_url": "",
@@ -3486,8 +3746,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "05/01/2009",
+    "end date": "05/01/2009",
     "headline": "Open Culture: Worth the Trouble?",
     "description": "“Open Culture: Worth the Trouble?” Colloque Histoires et Archives, arts et litératures hypermédiatiques, Montreal, QC. May 2009.",
     "headline_url": "",
@@ -3499,8 +3759,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "05/01/2009",
+    "end date": "05/01/2009",
     "headline": "Future First Nations: Rezzing the 22nd Century",
     "description": "“Future First Nations: Rezzing the 22nd Century.” With Beth A. Dillon, Skawennati Fragnito, and Bea Parsons. Canadian Games Studies Association Conference, Ottawa, ON. May 2009.",
     "headline_url": "",
@@ -3512,8 +3772,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "05/01/2009",
+    "end date": "05/01/2009",
     "headline": "Skins: Virtual Modding as Self-Determination",
     "description": "“Skins: Virtual Modding as Self-Determination.” With Beth A. Dillon, Skawennati Fragnito, and Bea Parsons. Native American and Indigenous Studies Association 1st Annual Conference, University of Minnesota, Minneapolis, MN. May 2009.",
     "headline_url": "",
@@ -3525,8 +3785,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "11/01/2008",
+    "end date": "11/01/2008",
     "headline": "Technology vs. Democracy",
     "description": "“Technology vs. Democracy.” Panel at Electric Fields Symposium, Ottawa, ON. November 2008.",
     "headline_url": "",
@@ -3538,8 +3798,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "09/01/2008",
+    "end date": "09/01/2008",
     "headline": "Grasping at Straws: Experiments in Digital Text",
     "description": "“Grasping at Straws: Experiments in Digital Text.” Nouvelles Technologies Nouvelles Textualités, UQAM, Montreal. September 2008.",
     "headline_url": "",
@@ -3551,8 +3811,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "08/01/2008",
+    "end date": "08/01/2008",
     "headline": "Lost in Transportation",
     "description": "“Lost in Transportation.” With Maroussia Lévesque. ISEA 2008, Singapore. August 2008.",
     "headline_url": "",
@@ -3564,8 +3824,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "06/01/2008",
+    "end date": "06/01/2008",
     "headline": "A wheel a pick a shovel",
     "description": "“A wheel a pick a shovel.” Space Gallery, Portland, ME. June 2008.",
     "headline_url": "",
@@ -3577,8 +3837,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "10/01/2007",
+    "end date": "10/01/2007",
     "headline": "Like Pulling Teeth: User-Generated Text and Its Discontents",
     "description": "“Like Pulling Teeth: User-Generated Text and Its Discontents.” Urban Screens Manchester, Manchester, UK. October 2007.",
     "headline_url": "",
@@ -3590,8 +3850,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "05/01/2007",
+    "end date": "05/01/2007",
     "headline": "New Media, New Language?",
     "description": "“New Media, New Language?” Panel: “Out of the Box,” moderated by Alice van der Kiel. Blue Metropolis Literary Festival, Montreal, QC. May 2007.",
     "headline_url": "",
@@ -3603,8 +3863,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "05/01/2007",
+    "end date": "05/01/2007",
     "headline": "The Threat of Text",
     "description": "“The Threat of Text.” With Maroussia Lévesque. Public Lettering Conference, Montreal, QC. May 2007.",
     "headline_url": "",
@@ -3616,8 +3876,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "03/01/2007",
+    "end date": "03/01/2007",
     "headline": "Immobile Nation",
     "description": "“Immobile Nation.” With Maroussia Lévesque, Lucie Bélanger and Elie Zananiri. Mobile Nation Conference, Toronto, ON. March 2007.",
     "headline_url": "",
@@ -3629,8 +3889,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "11/01/2006",
+    "end date": "11/01/2006",
     "headline": "Cityspeak, Citywide",
     "description": "“Cityspeak, Citywide.” With Maroussia Lévesque and Lucie Bélanger. Mobilefest Conference on Mobile Technology, Sao Paulo, Brazil. November 2006.",
     "headline_url": "",
@@ -3642,8 +3902,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "08/01/2006",
+    "end date": "08/01/2006",
     "headline": "Chasing Our Own Tails?: Mobile Methodologies, Technological Tautologies and Project EMU",
     "description": "“Chasing Our Own Tails?: Mobile Methodologies, Technological Tautologies and Project EMU.” With Barbara Crow, Kim Sawchuck, and Michael Longford. Royal Geographic Society Annual Conference, London, UK. August 2006.",
     "headline_url": "",
@@ -3655,8 +3915,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "06/01/2006",
+    "end date": "06/01/2006",
     "headline": "Designing Communications: Artists, Engineers and Evaluators",
     "description": "“Designing Communications: Artists, Engineers and Evaluators.” With Antoine Biswas, Barbara Crow, Michael Longford, and Kim Sawchuck. Canadian Communications Association Annual Meeting, Toronto, ON. June 2006.",
     "headline_url": "",
@@ -3668,8 +3928,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "04/01/2006",
+    "end date": "04/01/2006",
     "headline": "Where are you?: Shifting Notions of Time, Space and Place",
     "description": "“Where are you?: Shifting Notions of Time, Space and Place.” With Barbara Crow and Michael Longford. Zankel Memorial Lecture, Skidmore College, Saratoga Springs, NY. April 2006.",
     "headline_url": "",
@@ -3681,8 +3941,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "03/01/2006",
+    "end date": "03/01/2006",
     "headline": "Writing Material",
     "description": "“Writing Material.” Defiant Imagination Series Closing Lecture, Musée des beaux-arts de Montreal, QC. March 2006.",
     "headline_url": "",
@@ -3694,8 +3954,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "10/01/2005",
+    "end date": "10/01/2005",
     "headline": "NextText",
     "description": "“NextText.” Hexagram Mondays, The Society of Art and Technology, Montreal, QC. October 2005.",
     "headline_url": "",
@@ -3707,8 +3967,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "09/01/2005",
+    "end date": "09/01/2005",
     "headline": "Private-to-Public Speech: The City sp eak Project",
     "description": "“Private-to-Public Speech: The Cityspeak Project.” With Maroussia Lévesque and Zehuan Liu. Urban Screens 05 Symposium, Amsterdam. September 2005.",
     "headline_url": "",
@@ -3720,8 +3980,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "05/01/2005",
+    "end date": "05/01/2005",
     "headline": "Between Reading and Looking",
     "description": "“Between Reading and Looking.” Bodies in Play, Banff New Media Institute, Banff Centre for the Arts, Banff, AB. May 2005.",
     "headline_url": "",
@@ -3733,8 +3993,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "04/01/2005",
+    "end date": "04/01/2005",
     "headline": "Cityspeak p2P : private to Public",
     "description": "“Cityspeak p2P : private to Public.” Mobile Digital Commons Network Symposium, Montreal, QC. April 2005.",
     "headline_url": "",
@@ -3746,8 +4006,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "10/01/2004",
+    "end date": "10/01/2004",
     "headline": "The Digital and the Material",
     "description": "“The Digital and the Material.” Textologies: An Interdisciplinary Workshop on Multimedia Technologies, Ethics and Culture.” McMasters University, Hamilton, ON. October 2004.",
     "headline_url": "",
@@ -3759,8 +4019,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "06/01/2004",
+    "end date": "06/01/2004",
     "headline": "A More Developed Life: Comments on the Materiality of Digital Media",
     "description": "“A More Developed Life: Comments on the Materiality of Digital Media.” 2nd Annual Conference on Typography and Visual Communication, Thessaloniki, Greece. June 2004.",
     "headline_url": "",
@@ -3772,8 +4032,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "05/01/2004",
+    "end date": "05/01/2004",
     "headline": "The Next Text",
     "description": "“The Next Text.” Typo 04, Berlin, Germany. May 2004.",
     "headline_url": "",
@@ -3785,8 +4045,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2003",
-    "end date": "01/01/2003",
+    "start date": "07/01/2003",
+    "end date": "07/01/2003",
     "headline": "Screaming in Bold",
     "description": "“Screaming in Bold.” TypeCon 03, Minneapolis, MN. July 2003.",
     "headline_url": "",
@@ -3798,8 +4058,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2001",
-    "end date": "01/01/2001",
+    "start date": "09/01/2001",
+    "end date": "09/01/2001",
     "headline": "New Mediators: The Social Life of Digital Art",
     "description": "“New Mediators: The Social Life of Digital Art.” Panel. Pacific Film Archive/Berkeley Art Museum/GenArt SF, Berkeley, CA. September 2001.",
     "headline_url": "",
@@ -3811,8 +4071,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "11/01/2000",
+    "end date": "11/01/2000",
     "headline": "Innovative Models: Art and Technology Centers, Community Relationships, and Funding Directives",
     "description": "“Innovative Models: Art and Technology Centers, Community Relationships, and Funding Directives.” Panel. Art Frontiers: Industries, Artists, Partnerships Conference, San Jose, CA. November 2000.",
     "headline_url": "",
@@ -3824,8 +4084,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "08/01/2000",
+    "end date": "08/01/2000",
     "headline": "The ActiveText Project ,  Interactive Screen 0",
     "description": "“The ActiveText Project, Interactive Screen 0.” Banff Centre for the Arts, Banff, AB. August 2000.",
     "headline_url": "",
@@ -3837,8 +4097,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "03/01/2000",
+    "end date": "03/01/2000",
     "headline": "Strange Alchemy",
     "description": "“Strange Alchemy.” UCLA Department of Design Invited Lectures Series, UCLA, Los Angeles, CA. March 2000.",
     "headline_url": "",
@@ -3850,8 +4110,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1999",
-    "end date": "01/01/1999",
+    "start date": "10/01/1999",
+    "end date": "10/01/1999",
     "headline": "Trying Something New: Art, Technology and Venture Capital at Arts Alliance Laboratory",
     "description": "“Trying Something New: Art, Technology and Venture Capital at Arts Alliance Laboratory.” European Multimedia Labs 5, Bore Place, Kent, UK. October 1999.",
     "headline_url": "",
@@ -3863,8 +4123,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1999",
-    "end date": "01/01/1999",
+    "start date": "09/01/1999",
+    "end date": "09/01/1999",
     "headline": "Plastic Text",
     "description": "“Plastic Text.” Navigating Intelligence Summit, Banff Centre for the Arts, Banff, AB. September 1999.",
     "headline_url": "",
@@ -3876,8 +4136,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1999",
-    "end date": "01/01/1999",
+    "start date": "05/01/1999",
+    "end date": "05/01/1999",
     "headline": "Dynamic Text, or Why Should We Worry About Text When We Still Have Video and Audio to Figure Out?",
     "description": "“Dynamic Text, or Why Should We Worry About Text When We Still Have Video and Audio to Figure Out?” Sync or Stream Streaming Media Symposium, New Media Institute, Banff Centre for the Arts, Banff, AB. May 1999.",
     "headline_url": "",
@@ -3889,8 +4149,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1997",
-    "end date": "01/01/1997",
+    "start date": "03/01/1997",
+    "end date": "03/01/1997",
     "headline": "The Trouble with Text",
     "description": "“The Trouble with Text.” New Media Workshop, Banff Centre for the Arts, Banff, AB. March 1997.",
     "headline_url": "",
@@ -3902,8 +4162,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/1992",
-    "end date": "01/01/1992",
+    "start date": "11/01/1992",
+    "end date": "11/01/1992",
     "headline": "Invisibilities at the Interface",
     "description": "“Invisibilities at the Interface.” With Adrian Chan. Technologies of Vision Conference, Stanford University, Stanford, CA. November 1992. (originally titled: “The Communicative Interface”)",
     "headline_url": "",
@@ -3915,8 +4175,34 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "01/01/2025",
+    "end date": "01/01/2025",
+    "headline": "National Research Council Canada",
+    "description": "National Research Council Canada. Digital Technologies Research Centre Advisory Board. Member. 2025–present.",
+    "headline_url": "",
+    "project": "",
+    "group": "Policy Papers",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "03/25/2026",
+    "end date": "03/25/2026",
+    "headline": "Standing Senate Committee on Social Affairs, Science and Technology",
+    "description": "Standing Senate Committee on Social Affairs, Science and Technology. Expert witness for study on the impact of artificial intelligence in Canada. Senate of Canada, Ottawa, ON. Mar. 25, 2026.",
+    "headline_url": "",
+    "project": "",
+    "group": "Policy Papers",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": "Dissemination"
+  },
+  {
+    "start date": "11/14/2023",
+    "end date": "11/14/2023",
     "headline": "Canada Research Coordinating Committee, Vision to Action, 2018 - 2023",
     "description": "Amilhon, Bénédict, Cathleen Crudden, and Jason Edward Lewis. “Canada Research Coordinating Committee, Vision to Action, 2018 - 2023”, Canadian Science Policy Conference, Ottawa, ON. Panel. Nov. 14, 2023 {description | video}",
     "headline_url": "",
@@ -3928,8 +4214,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "11/01/2021",
+    "end date": "11/01/2021",
     "headline": "Artificial Intelligence for Science and Engineering Research",
     "description": "“Artificial Intelligence for Science and Engineering Research”. Report Peer Reviewer. Council of Canadian Academies and the National Research Council for the Canadian Institute for Advanced Research, the Canadian Institutes of Health Research, the Natural Sciences and Engineering Research Council, and Social Sciences and Humanities Research Council. Ottawa, ON. Nov. 1, 2021.",
     "headline_url": "https://www.cca-reports.ca/wp-content/uploads/2022/05/Leaps-and-Boundaries_FINAL-DIGITAL.pdf",
@@ -3941,8 +4227,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "03/26/2021",
+    "end date": "03/26/2021",
     "headline": "Report on the Indigenous Protocol and AI Working Group",
     "description": "“Report on the Indigenous Protocol and AI Working Group.” Shaping the Future of AI through Cultural Diversity: Third Roundtable on the Ethics of AI. UNESCO, Paris. March 26, 2021.",
     "headline_url": "https://www.univ-adrar.edu.dz/wp-content/uploads/2021/03/programme_ethicsofai_26032021.pdf",
@@ -3954,8 +4240,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "02/26/2021",
+    "end date": "02/26/2021",
     "headline": "EDI vs. Epistemology",
     "description": "“EDI vs. Epistemology”. Workshop on Inclusive and Intersectional Research and Analysis in Engineering and Computer Science. National Science Foundation (USA) and National Science and Engineering Research Council (Canada) joint session. Feb. 26, 2021.",
     "headline_url": "",
@@ -3967,8 +4253,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "09/30/2020",
+    "end date": "09/30/2020",
     "headline": "Horizon Talks: Indigenous Futures",
     "description": "“Horizon Talks: Indigenous Futures”, Policy Horizons Canada. Ottawa, ON. Sept. 30, 2020.",
     "headline_url": "https://horizons.service.canada.ca/en/2021/01/08/horizons-talks-indigenous-futures/index.shtml",
@@ -3980,8 +4266,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "02/01/2020",
+    "end date": "02/01/2020",
     "headline": "Indigenous Protocol and Artificial Intelligence Position Paper",
     "description": "Lewis, Jason Edward, editor. “Indigenous Protocol and Artificial Intelligence Position Paper.” Indigenous Protocol and Artificial Intelligence Working Group and the Canadian Institute for Advanced Research (CIFAR), Honolulu, Hawaiʻi, February 2020.",
     "headline_url": "https://spectrum.library.concordia.ca/id/eprint/986506/7/Indigenous_Protocol_and_AI_2020.pdf",
@@ -4019,8 +4305,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "10/06/2015",
+    "end date": "10/06/2015",
     "headline": "Social Sciences and the Humanities Research Council",
     "description": "Social Sciences and the Humanities Research Council. Presentation on Indigenous research futures. Ottawa, ON. October 6, 2015.",
     "headline_url": "https://publications.gc.ca/collections/collection_2016/crsh-sshrc/CR1-3-2016-eng.pdf",
@@ -4032,8 +4318,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "06/08/2015",
+    "end date": "06/08/2015",
     "headline": "Aboriginal Affairs and Northern Development Canada",
     "description": "Aboriginal Affairs and Northern Development Canada. Presentation on Aboriginal Territories in Cyberspace to Senior Management Group. With Skawennati. Ottawa, ON. June 8, 2015.",
     "headline_url": "",
@@ -4045,8 +4331,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "03/13/2013",
+    "end date": "03/13/2013",
     "headline": "Community Wellness Working Group, First Nations and Inuit Health, Health   Canada",
     "description": "Community Wellness Working Group, First Nations and Inuit Health, Health Canada. Presentation on Skins Workshops on Aboriginal Storytelling and Video Game Design. Montreal, QC. March 13, 2013.",
     "headline_url": "",
@@ -4058,8 +4344,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Dissemination"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "05/28/2021",
+    "end date": "05/28/2021",
     "headline": "From Impoverished Intelligence to Abundant Intelligences",
     "description": "“From Impoverished Intelligence to Abundant Intelligences.” Medium, May 28, 2021.",
     "headline_url": "https://jasonedwardlewis.medium.com/from-impoverished-intelligence-to-abundant-intelligences-90559f718e7f",
@@ -4071,8 +4357,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/28/2016",
+    "end date": "04/28/2016",
     "headline": "Building a future in which indigenous people are present and thriving",
     "description": "“Building a future in which indigenous people are present and thriving.” With Skawennati. <em>Montreal Gazette</em>, Montreal, QC. April 28, 2016.",
     "headline_url": "",
@@ -4084,8 +4370,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/03/2016",
+    "end date": "04/03/2016",
     "headline": "La Presse",
     "description": "“l’Avenir autochtone, c’est aussi le vôtre.” With Skawennati. <em>La Presse</em>, Montreal, QC. April 3, 2016.",
     "headline_url": "",
@@ -4292,8 +4578,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "11/04/2017",
+    "end date": "12/02/2017",
     "headline": "Owerà:ke Non Aié:nahne / Filling in the Blank Spaces / Combler les espaces vides: An AbTeC Retrospective. Leonard & Bina Ellen Gallery, Montreal, QC. November 4 - December 2, 2017.",
     "description": "",
     "headline_url": "",
@@ -4305,8 +4591,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "05/01/2015",
+    "end date": "06/01/2015",
     "headline": "His Blood, In Search of a Face (The P.o.E.M.M. Cycle). DHC/Art & the PHI Centre, Montreal, QC. May - June 2015.",
     "description": "",
     "headline_url": "",
@@ -4318,8 +4604,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "09/01/2012",
+    "end date": "09/01/2012",
     "headline": "Touch: The Art of the Mobile App, Featuring Works by Jason Edward Lewis. Nouspace Gallery & Media Lounge, Vancouver, WA. September 2012.",
     "description": "",
     "headline_url": "",
@@ -4331,8 +4617,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "10/01/2011",
+    "end date": "10/01/2011",
     "headline": "Vital to the General Public Welfare. Edward Day Gallery & imagineNATIVE Festival, Toronto, ON. October 2011.",
     "description": "",
     "headline_url": "",
@@ -4344,8 +4630,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "03/01/2011",
+    "end date": "04/01/2011",
     "headline": "Words Found on an Empty Beach. ArtEngine, Ottawa, ON. March - April 2011.",
     "description": "",
     "headline_url": "",
@@ -4357,8 +4643,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2010",
-    "end date": "01/01/2010",
+    "start date": "06/01/2010",
+    "end date": "06/01/2010",
     "headline": "Things You’ve Said Before But We Never Heard. FOFA Gallery, Montreal, QC. June 2010.",
     "description": "",
     "headline_url": "",
@@ -4370,8 +4656,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "02/01/2007",
+    "end date": "03/01/2007",
     "headline": "Everything You’d Thought We’d Forgotten. OBORO, Montreal, QC. February - March 2007.",
     "description": "",
     "headline_url": "",
@@ -4383,8 +4669,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2022",
-    "end date": "01/01/2022",
+    "start date": "09/17/2022",
+    "end date": "12/11/2022",
     "headline": "Poets with a Video Camera: Videopoetry 1980 - 2020. Surrey Art Gallery, Surrey, B.C. Sept. 17 - Dec. 11, 2022. Curator: Tom Konyves.",
     "description": "",
     "headline_url": "",
@@ -4396,8 +4682,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "08/02/2020",
+    "end date": "08/02/2020",
     "headline": "afterflash. Electronic Literature Organization Exhibition, Washington State University, Vancouver, WA. May 24 - August 2 - 31, 2021. Curator: Dene Grigar.",
     "description": "",
     "headline_url": "",
@@ -4409,8 +4695,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/22/2020",
+    "end date": "10/31/2020",
     "headline": "Sāmoan Hxstories, Screens and Intimacies. imagineNATIVE Film + Media Festival, Montreal, QC. October 22 - 31, 2020. Curator: Léuli Eshrāghi.",
     "description": "",
     "headline_url": "",
@@ -4422,8 +4708,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "06/21/2020",
+    "end date": "06/21/2020",
     "headline": "Kahwatsiretátie: Teionkwariwaienna Tekariwaiennawahkòntie. Biennale d'art contemporain autochtone, Montreal, April 23 - June 21, Montreal.",
     "description": "",
     "headline_url": "",
@@ -4435,8 +4721,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "10/19/2018",
+    "end date": "10/20/2018",
     "headline": "We++, Subtle Technologies Festival, Toronto, ON. October 19 - 20, 2018.",
     "description": "",
     "headline_url": "",
@@ -4449,7 +4735,7 @@ window.__TIMELINE_DATA__ = [
   },
   {
     "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "end date": "04/01/2016",
     "headline": "Electronic Literature: A Matter of Bits. Curators: Jim Brown. Stedman Gallery, Rutgers-Camden Center for the Arts, Camden NJ. January - April 2016.",
     "description": "",
     "headline_url": "",
@@ -4461,8 +4747,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "06/01/2014",
+    "end date": "06/01/2014",
     "headline": "Currents: The Santa Fe International New Media Festival. Curators: Frank Ragano & Mariannah Amster. Santa Fe, NM. June 2014.",
     "description": "",
     "headline_url": "",
@@ -4487,8 +4773,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "05/01/2014",
+    "end date": "09/01/2014",
     "headline": "San Jose Institute of Contemporary Art, San Jose, CA. May - September 2014.",
     "description": "",
     "headline_url": "",
@@ -4500,8 +4786,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "05/01/2013",
+    "end date": "05/01/2013",
     "headline": "Cyber Arts Gallery, Boston, MA. May 2013.",
     "description": "",
     "headline_url": "",
@@ -4514,7 +4800,7 @@ window.__TIMELINE_DATA__ = [
   },
   {
     "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "end date": "03/01/2013",
     "headline": "Fellows of Contemporary Art, Los Angeles, CA. January - March 2013.",
     "description": "",
     "headline_url": "",
@@ -4526,8 +4812,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "03/01/2014",
+    "end date": "03/01/2014",
     "headline": "Moving Words: Kinetic Poetry and Prose, 1984 - 2014. Curator: Dene Grigar. Illuminations Gallery, National University of Ireland, Maynooth, Ireland. March 2014.",
     "description": "",
     "headline_url": "",
@@ -4539,8 +4825,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "09/01/2013",
+    "end date": "09/01/2013",
     "headline": "Les littératures numériques d’hier à demain, Bibliothèque Nationale Française, Paris, France. September 2013.",
     "description": "",
     "headline_url": "",
@@ -4565,8 +4851,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "07/01/2013",
+    "end date": "09/01/2013",
     "headline": "Sunderland Museum and Art Gallery, Sunderland, U.K. July - September 2013.",
     "description": "",
     "headline_url": "",
@@ -4578,8 +4864,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "05/01/2013",
+    "end date": "07/01/2013",
     "headline": "20:21 Visual Arts Centre, Scunthorpe, U.K. May - July 2013.",
     "description": "",
     "headline_url": "",
@@ -4592,7 +4878,7 @@ window.__TIMELINE_DATA__ = [
   },
   {
     "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "end date": "05/01/2013",
     "headline": "Beaney Gallery, Canterbury, U.K. January - May 2013.",
     "description": "",
     "headline_url": "",
@@ -4604,8 +4890,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "02/01/2013",
+    "end date": "04/01/2013",
     "headline": "Harley Gallery, Welbeck, U.K. February - April 2013.",
     "description": "",
     "headline_url": "",
@@ -4617,8 +4903,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "06/30/2012",
+    "start date": "12/01/2011",
+    "end date": "02/01/2012",
     "headline": "Bilston Craft Gallery, Bilston, U.K. December 2011 - February 2012.",
     "description": "",
     "headline_url": "",
@@ -4630,8 +4916,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "09/01/2011",
+    "end date": "10/01/2011",
     "headline": "Devon Gallery + A Fine Line, Devon, U.K. September - October 2011.",
     "description": "",
     "headline_url": "",
@@ -4656,8 +4942,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "06/01/2012",
+    "end date": "06/01/2012",
     "headline": "The ELO Media Arts Exhibit. Curators: Dene Grigar and Kathi Inman Berrens. Electronic Literature Organization 2012 Convention, Morgantown, WV. Jun 2012.",
     "description": "",
     "headline_url": "",
@@ -4682,8 +4968,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "06/30/2012",
+    "start date": "11/01/2011",
+    "end date": "02/01/2012",
     "headline": "Language to Cover a Wall. Curator: Loss Pequeño Glazier. UB Art Gallery, Buffalo, NY. November 2011 - February 2012.",
     "description": "",
     "headline_url": "",
@@ -4695,8 +4981,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "03/01/2011",
+    "end date": "04/01/2011",
     "headline": "[IN-TUR-PRI-TEY-SHUHNZI]. Curator: Pohanna Pyne Feinberg. FOFA Gallery, Montreal, QC. March - April 2011.",
     "description": "",
     "headline_url": "",
@@ -4708,8 +4994,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "03/01/2011",
+    "end date": "04/01/2011",
     "headline": "Objet Indirect Object. Curators: Marie-Hélène Leblanc & Steven Loft. Daïmon, Ottawa, ON. March - April 2011.",
     "description": "",
     "headline_url": "",
@@ -4721,8 +5007,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2010",
-    "end date": "01/01/2010",
+    "start date": "10/01/2010",
+    "end date": "12/01/2010",
     "headline": "Montréal: Sur le fleuve des langues. Bibliothèque et Archives nationales du Québec, Montréal, QC. October - December 2010.",
     "description": "",
     "headline_url": "",
@@ -4734,8 +5020,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2010",
-    "end date": "01/01/2010",
+    "start date": "11/01/2010",
+    "end date": "11/01/2010",
     "headline": "Machinima Expo 2010. Curator: Cristina García-Lasuén. www.machinima-expo.com. November 2010.",
     "description": "",
     "headline_url": "",
@@ -4747,8 +5033,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "10/01/2009",
+    "end date": "10/01/2009",
     "headline": "imagineNATIVE Festival. Curator: Jason Ryle. Jewish Community Centre, Toronto, ON. October 2009.",
     "description": "",
     "headline_url": "",
@@ -4760,8 +5046,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "02/01/2009",
+    "end date": "02/01/2009",
     "headline": "Nuit Blanche + NT2. Curator: Alice van der Kiel. Université du Québec à         Montréal, Montreal, QC. February 2009.",
     "description": "",
     "headline_url": "",
@@ -4773,8 +5059,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "02/01/2009",
+    "end date": "02/01/2009",
     "headline": "5 in 12, Canadian Centre for Architecture, Montreal, QC. February 2009.",
     "description": "",
     "headline_url": "",
@@ -4786,8 +5072,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "02/01/2009",
+    "end date": "02/01/2009",
     "headline": "Technofolies, Montreal Science Center, Montreal, QC. February 2009.",
     "description": "",
     "headline_url": "",
@@ -4799,8 +5085,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "10/01/2008",
+    "end date": "10/01/2008",
     "headline": "Interrupt 08. Curator: John Cayley. Brown University, Providence, RI. October 2008.",
     "description": "",
     "headline_url": "",
@@ -4812,8 +5098,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "09/01/2008",
+    "end date": "09/01/2008",
     "headline": "Carte blanche Elektra. Curator: Alan Thiebault. Maison des métallos, Paris, France. September 2008.",
     "description": "",
     "headline_url": "",
@@ -4825,8 +5111,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "07/01/2008",
+    "end date": "07/01/2008",
     "headline": "Les étés de la danse de Paris. Curator: Alan Thiebault. Grands Ballets Canadiens de Montréal, Paris, France. July 2008.",
     "description": "",
     "headline_url": "",
@@ -4838,8 +5124,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "06/01/2008",
+    "end date": "08/01/2008",
     "headline": "SEND: Conversations in Evolving Media. Curator: Linda L. Lambertson. Institute for Contemporary Art, Portland, ME. June - August 2008.",
     "description": "",
     "headline_url": "",
@@ -4851,8 +5137,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "10/01/2007",
+    "end date": "10/01/2007",
     "headline": "Roma Europa Festival, Brancaleone. Curator: Alan Thiebault. Rome, Italy. October 2007.",
     "description": "",
     "headline_url": "",
@@ -4864,8 +5150,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "11/01/2007",
+    "end date": "11/01/2007",
     "headline": "Québec Is Fashionably Late. Curator: Alan Thiebault. ModeMuseum Provincie, Antwerp, Belgium. November 2007.",
     "description": "",
     "headline_url": "",
@@ -4877,8 +5163,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "06/30/2008",
+    "start date": "07/01/2007",
+    "end date": "08/01/2008",
     "headline": "Terminal Zero One. Curator: Year Zero One Collective. International Terminal, Pearson International Airport, Toronto, ON. July 2007 - August 2008.",
     "description": "",
     "headline_url": "",
@@ -4890,8 +5176,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "05/01/2007",
+    "end date": "05/01/2007",
     "headline": "Elektra 08. Curator: Alan Thiebault. Usine C, Montreal, QC. May 2007.",
     "description": "",
     "headline_url": "",
@@ -4903,8 +5189,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "05/01/2007",
+    "end date": "05/01/2007",
     "headline": "Public Lettering Exhibition. Curator: Matt Soar. VAV Gallery, Montreal, QC. May 2007.",
     "description": "",
     "headline_url": "",
@@ -4916,8 +5202,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "11/01/2006",
+    "end date": "11/01/2006",
     "headline": "MobileFest. Curator: Paulo Hartman. Sesc Paulista, Sao Paulo, Brazil. November 2006.",
     "description": "",
     "headline_url": "",
@@ -4929,8 +5215,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "10/01/2005",
+    "end date": "10/01/2005",
     "headline": "New Forms Festival. Curator: Daina Warren. Museum of Anthropology, University of British Columbia, Vancouver, BC. October 2005.",
     "description": "",
     "headline_url": "",
@@ -4942,8 +5228,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2004",
-    "end date": "06/30/2007",
+    "start date": "10/01/2004",
+    "end date": "07/01/2007",
     "headline": "Native Views: Influences of Modern Culture. Artrain USA, Tempe, AZ. Fall 2004 - Summer 2007.",
     "description": "",
     "headline_url": "",
@@ -4955,8 +5241,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2003",
-    "end date": "01/01/2003",
+    "start date": "10/01/2003",
+    "end date": "10/01/2003",
     "headline": "Literary Games, poems that go, no. 14. poemsthatgo.com. Fall 2003.",
     "description": "",
     "headline_url": "",
@@ -4968,8 +5254,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2002",
-    "end date": "01/01/2002",
+    "start date": "12/01/2002",
+    "end date": "12/01/2002",
     "headline": "Eat, HorizonZero, no. 5. horizonzero.ca. December 2002.",
     "description": "",
     "headline_url": "",
@@ -4981,8 +5267,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2001",
-    "end date": "01/01/2001",
+    "start date": "05/01/2001",
+    "end date": "05/01/2001",
     "headline": "CyberPowWow 2K. Curators: Archer Pechawis and Skawennati Tricia Fragnito. cyberpowwow.net. May 2001.",
     "description": "",
     "headline_url": "",
@@ -4994,8 +5280,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "12/01/2000",
+    "end date": "12/01/2000",
     "headline": "ISEA 2000. Paris, France. December 2000.",
     "description": "",
     "headline_url": "",
@@ -5007,8 +5293,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "06/30/2002",
+    "start date": "09/01/2000",
+    "end date": "08/01/2002",
     "headline": "Print on Screen, Ars Electronica Center, Linz, Austria. September 2000 - August 2002.",
     "description": "",
     "headline_url": "",
@@ -5020,8 +5306,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2002",
-    "end date": "01/01/2002",
+    "start date": "09/01/2002",
+    "end date": "11/01/2002",
     "headline": "Net Narratives. Curator: Marisa S. Olsen. SF CameraWorks, San Francisco, CA. September - November 2002.",
     "description": "",
     "headline_url": "",
@@ -5033,8 +5319,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "09/01/2000",
+    "end date": "09/01/2000",
     "headline": "CyberArts 2000, O.K. Centrum for Contemporary Art, Linz, Austria. September 2000.",
     "description": "",
     "headline_url": "",
@@ -5046,8 +5332,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/1998",
-    "end date": "01/01/1998",
+    "start date": "05/01/1998",
+    "end date": "05/01/1998",
     "headline": "Digital Dirt. Curators: Arthur and Marilouise Kroker. CTHEORY. ctheory.com. May 1998.",
     "description": "",
     "headline_url": "",
@@ -5059,8 +5345,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/1998",
-    "end date": "01/01/1998",
+    "start date": "10/01/1998",
+    "end date": "10/01/1998",
     "headline": "Mill Valley Film Festival, Mill Valley, CA. October 1998.",
     "description": "",
     "headline_url": "",
@@ -5072,8 +5358,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/1995",
-    "end date": "01/01/1995",
+    "start date": "03/01/1995",
+    "end date": "03/01/1995",
     "headline": "SelfStorage. Curators: Laurie Anderson and Brian Eno. Art Angel, Wimberley, London, England. March 1995.",
     "description": "",
     "headline_url": "",
@@ -5085,8 +5371,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "05/05/2023",
+    "end date": "05/07/2023",
     "headline": "When the Earth Began: The Way of the Skydwellers. Native New York Film Festival, New York, NY, May 5-7, 2023. Executive Producer.",
     "description": "",
     "headline_url": "",
@@ -5098,8 +5384,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2022",
-    "end date": "01/01/2022",
+    "start date": "11/03/2022",
+    "end date": "11/27/2022",
     "headline": "Past Future Forward: The Making of a Hawaiian Video Game. Hawaiian International Film Festival (HIFF), Honolulu, HI, Nov. 3-27, 2022. Director & Producer.",
     "description": "",
     "headline_url": "",
@@ -5111,8 +5397,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2022",
-    "end date": "01/01/2022",
+    "start date": "10/20/2022",
+    "end date": "10/25/2022",
     "headline": "When the Earth Began: The Way of the Skydwellers. imagineNATIVE Film & Media Festival, Toronto, ON, Oct. 20 - 25, 2022. Executive Producer.",
     "description": "",
     "headline_url": "",
@@ -5124,8 +5410,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2022",
-    "end date": "01/01/2022",
+    "start date": "11/04/2022",
+    "end date": "11/12/2022",
     "headline": "When the Earth Began: The Way of the Skydwellers. American Indian Film Festival, San Francisco, CA, Nov. 4 - 12, 2022. Executive Producer.",
     "description": "",
     "headline_url": "",
@@ -5137,8 +5423,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2022",
-    "end date": "01/01/2022",
+    "start date": "11/15/2022",
+    "end date": "11/20/2022",
     "headline": "When the Earth Began: The Way of the Skydwellers. LA Skins Festival, Los Angeles, CA, Nov. 15 - 20, 2022. Executive Producer.",
     "description": "",
     "headline_url": "",
@@ -5293,8 +5579,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "10/15/2021",
+    "end date": "10/15/2021",
     "headline": "Nakehk’o, Melaw (Curator). Indigenous Futures: Rooted and Ascending. AbTeC Gallery, Second Life online world. Produced at Aboriginal Territories in Cyberspace, Indigenous Futures Research Cluster, Concordia University, Montreal. 19 Aug – 15 Oct., 2021. Co-producer with Skawennati.",
     "description": "",
     "headline_url": "",
@@ -5306,8 +5592,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "10/15/2021",
+    "end date": "10/15/2021",
     "headline": "Heslep, Davis (Curator). Trails and Overflow. AbTeC Gallery, Second Life online world. Produced at Aboriginal Territories in Cyberspace, Indigenous Futures Research Cluster, Concordia University, Montreal. 19 Aug – 15 Oct., 2021. Co-producer with Skawennati.",
     "description": "",
     "headline_url": "",
@@ -5319,8 +5605,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "04/30/2021",
+    "end date": "04/30/2021",
     "headline": "Paul, Sage and Lisa Myers (Curators). A Thread That Never Breaks. AbTeC Gallery, Second Life online world. Produced at Aboriginal Territories in Cyberspace, Indigenous Futures Research Cluster, Concordia University, Montreal. 28 Jan. – 30 April, 2021. Co-producer with Skawennati.",
     "description": "",
     "headline_url": "",
@@ -5332,8 +5618,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/15/2021",
+    "end date": "01/15/2021",
     "headline": "Skawennati (Curator). Skátne Tión:nis: Many Faces, One Mind. AbTeC Gallery, Second Life online world. Produced at Aboriginal Territories in Cyberspace, Indigenous Futures Research Cluster, Concordia University, Montreal. 25 Sept., 2020 – 15 Jan., 2021. Co-producer with Skawennati.",
     "description": "",
     "headline_url": "",
@@ -5345,8 +5631,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "09/04/2020",
+    "end date": "09/04/2020",
     "headline": "Skawennati (Curator). REFORMATTED. AbTeC Gallery, Second Life online world. Produced at Aboriginal Territories in Cyberspace, Indigenous Futures Research Cluster, Concordia University, Montreal. 1 May – 4 Sept., 2020. Co-producer with Skawennati.",
     "description": "",
     "headline_url": "",
@@ -5657,8 +5943,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": "Art"
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "05/15/2023",
+    "end date": "07/15/2023",
     "headline": "Abundant Intelligences Residency 1.0",
     "description": "<em>Abundant Intelligences Residency 1.0</em>, Montalvo Arts Centre, Saratoga, CA. May 15 - July 15, 2023.",
     "headline_url": "",
@@ -5670,8 +5956,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "06/01/2015",
+    "end date": "07/01/2015",
     "headline": "Pedagogy of Place: As Principle Element of Indigenous Arts",
     "description": "<em>Pedagogy of Place: As Principle Element of Indigenous Arts</em>, University of British Columbia, Okanagan. Kelowna, BC. June - July 2015.",
     "headline_url": "",
@@ -5683,8 +5969,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "06/01/2008",
+    "end date": "06/01/2008",
     "headline": "MFA Visiting Artist",
     "description": "<em>MFA Visiting Artist</em>, MFA program, Maine College of Art, Portland, ME. June 2008.",
     "headline_url": "",
@@ -5696,8 +5982,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "10/01/2004",
+    "end date": "12/01/2004",
     "headline": "25 Pieces of Paper",
     "description": "<em>25 Pieces of Paper</em>, residency at blasthaus gallery, San Francisco, CA. October - December 2004.",
     "headline_url": "",
@@ -5709,8 +5995,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "05/01/2000",
+    "end date": "05/01/2000",
     "headline": "CyberPowWow",
     "description": "<em>CyberPowWow</em>, residency at Banff Centre for the Arts, Banff, AB. May 2000. {Link}",
     "headline_url": "http://www.cyberpowwow.net/gallery.html",
@@ -5722,8 +6008,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "03/01/2019",
+    "end date": "05/01/2019",
     "headline": "Jesse Tungilik, Future Imaginary Residency, Indigenous Futures Cluster, hosted by IIF,  Inuit Futures and the Faculty of Fine Arts,  Milieux Institute for Art, Culture and Technology, Concordia Univer",
     "description": "Jesse Tungilik, Future Imaginary Residency, Indigenous Futures Cluster, hosted by IIF, Inuit Futures and the Faculty of Fine Arts, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. March - May 2019.",
     "headline_url": "",
@@ -5735,8 +6021,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "02/01/2018",
+    "end date": "04/01/2020",
     "headline": "Dayna Danger, Aboriginal Territories in Cyberspace Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. February 2018 - April 2",
     "description": "Dayna Danger, Aboriginal Territories in Cyberspace Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. February 2018 - April 2020.",
     "headline_url": "",
@@ -5748,8 +6034,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "05/01/2018",
+    "end date": "06/01/2018",
     "headline": "Achimostawinan Games, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. May - June 2018.",
     "description": "Achimostawinan Games, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. May - June 2018.",
     "headline_url": "",
@@ -5761,8 +6047,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "03/01/2018",
+    "end date": "03/01/2018",
     "headline": "Nathan Young, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. March 2018.",
     "description": "Nathan Young, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. March 2018.",
     "headline_url": "",
@@ -5774,8 +6060,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/01/2017",
+    "end date": "12/01/2017",
     "headline": "June Scudeler, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. December 2017.",
     "description": "June Scudeler, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. December 2017.",
     "headline_url": "",
@@ -5787,8 +6073,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "07/01/2017",
+    "end date": "07/01/2017",
     "headline": "Earthline Tattoo Collective, Future Imaginary Residency, UBC Okanagan, University of British Columbia",
     "description": "Earthline Tattoo Collective, Future Imaginary Residency, UBC Okanagan, University of British Columbia. July 2017.",
     "headline_url": "",
@@ -5800,8 +6086,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "10/01/2017",
+    "end date": "11/01/2017",
     "headline": "Jordan Bennett, Future Imaginary Residency, Winnipeg Art Gallery, Winnipeg, MB. October - November 2017.",
     "description": "Jordan Bennett, Future Imaginary Residency, Winnipeg Art Gallery, Winnipeg, MB. October - November 2017.",
     "headline_url": "",
@@ -5813,8 +6099,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "05/01/2017",
+    "end date": "12/01/2017",
     "headline": "Hannah Claus, Aboriginal Territories in Cyberspace Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. May - December 2017.",
     "description": "Hannah Claus, Aboriginal Territories in Cyberspace Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. May - December 2017.",
     "headline_url": "",
@@ -5827,7 +6113,7 @@ window.__TIMELINE_DATA__ = [
   },
   {
     "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "end date": "07/01/2016",
     "headline": "Scott Benesiinaabandan,  Future Imaginary Residency , Indigenous   Futures Cluster,  Milieux  Institute for Art, Culture and Technology, Concordia University, Montreal, QC. J anuary - July 2016.",
     "description": "Scott Benesiinaabandan, Future Imaginary Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. January - July 2016.",
     "headline_url": "",
@@ -5839,8 +6125,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "07/01/2016",
+    "end date": "07/01/2016",
     "headline": "Ruben Farrus , Obx Labs Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. February to July 2016.",
     "description": "Ruben Farrus, Obx Labs Residency, Indigenous Futures Cluster, Milieux Institute for Art, Culture and Technology, Concordia University, Montreal, QC. February to July 2016.",
     "headline_url": "",
@@ -5852,8 +6138,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "03/01/2012",
+    "end date": "04/01/2013",
     "headline": "Scott Benesiinaabandan, Hexagram Research Institute, Canada Council for the Arts New Media Residency",
     "description": "Scott Benesiinaabandan, Hexagram Research Institute, Canada Council for the Arts New Media Residency. March 2012 - April 2013.",
     "headline_url": "",
@@ -5865,8 +6151,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "03/01/2010",
+    "end date": "04/01/2011",
     "headline": "Skawennati Fragnito, Hexagram Research Institute, Canada Council for the Arts New Media Residency",
     "description": "Skawennati Fragnito, Hexagram Research Institute, Canada Council for the Arts New Media Residency. March 2010 - April 2011.",
     "headline_url": "",
@@ -5878,8 +6164,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "10/01/2000",
+    "end date": "10/01/2000",
     "headline": "Sara Diamond, Residencies at Arts Alliance Laboratory no",
     "description": "Sara Diamond, Residencies at Arts Alliance Laboratory no. 3, San Francisco, CA. October 2000.",
     "headline_url": "",
@@ -5891,8 +6177,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "04/01/2000",
+    "end date": "04/01/2000",
     "headline": "Archer Pechawis, Residencies at Arts Alliance Laboratory, no",
     "description": "Archer Pechawis, Residencies at Arts Alliance Laboratory, no. 2, San Francisco, CA. April 2000.",
     "headline_url": "",
@@ -5904,8 +6190,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "02/01/2000",
+    "end date": "02/01/2000",
     "headline": "Sha Xin Wei, Residencies at Arts Alliance Laboratory, no",
     "description": "Sha Xin Wei, Residencies at Arts Alliance Laboratory, no. 1, San Francisco, CA. February 2000.",
     "headline_url": "",
@@ -6190,8 +6476,47 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "09/24/2026",
+    "end date": "09/24/2026",
+    "headline": "AI threat goes beyond just misuse of data",
+    "description": "“AI threat goes beyond just misuse of data.” Native America Calling (radio/podcast). Sept. 24, 2026.",
+    "headline_url": "https://www.nativeamericacalling.com/thursday-september-24-2026-ai-threat-goes-beyond-just-misuse-of-data/",
+    "project": "",
+    "group": "Press Coverage",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": ""
+  },
+  {
+    "start date": "06/22/2026",
+    "end date": "06/22/2026",
+    "headline": "Episode 2: feat. Jason Lewis",
+    "description": "Morton, Erin and Murray Yeomans (hosts). “Episode 2: feat. Jason Lewis.” RejectEd The Podcast (podcast). June 22, 2026.",
+    "headline_url": "https://shows.acast.com/rejected-thepodcast/episodes/episode-2-jason-lewis",
+    "project": "",
+    "group": "Press Coverage",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": ""
+  },
+  {
+    "start date": "06/19/2026",
+    "end date": "06/19/2026",
+    "headline": "This Concordia professor is leading a global initiative to bring Indigenous knowledge to AI",
+    "description": "Seale, Andrew. “This Concordia professor is leading a global initiative to bring Indigenous knowledge to AI.” Be Giant. Jun. 19, 2026.",
+    "headline_url": "https://www.begiant.ca/stories/people/jason-edward-lewis-concordia-indigenous-ai",
+    "project": "",
+    "group": "Press Coverage",
+    "org": "",
+    "program": "",
+    "funding_group": "",
+    "category_group": ""
+  },
+  {
+    "start date": "05/12/2023",
+    "end date": "05/12/2023",
     "headline": "Indigeneity in the Digital Age",
     "description": "Bal, Ravtosh (host). “Indigeneity in the Digital Age.” <em>The Technically Human Podcast</em> (podcast), <em>Ethical Technology Initiative at California Polytechnic State University</em>. May 12, 2023",
     "headline_url": "https://www.etcalpoly.org/the-technically-human-podcast/indigeneity-in-the-digital-age",
@@ -6203,8 +6528,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2023",
-    "end date": "01/01/2023",
+    "start date": "01/23/2023",
+    "end date": "01/23/2023",
     "headline": "Indigenous interactions with artificial intelligence",
     "description": "Spruce, Shawn (host). “Indigenous interactions with artificial intelligence.” <em>Native America Calling. </em>Jan. 23, 2023",
     "headline_url": "https://www.nativeamericacalling.com/monday-january-23-2023-indigenous-interactions-with-artificial-intelligence/?fbclid=IwAR3oImnrV0_Pkumn5xtrefk4LBhqypNbJMhIZFx9OXBacUcOeoReP7DQrbk",
@@ -6216,8 +6541,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "10/14/2021",
+    "end date": "10/14/2021",
     "headline": "Break the Digital Monoculture: Interview with Jason Edward Lewis",
     "description": "Sejbaek, Anna (host). “Break the Digital Monoculture: Interview with Jason Edward Lewis.” <em>Digital Earth. </em>Oct. 14, 2021  Drage, Eleanor and Kerry Mackereth (hosts). “Indigenous Protocols.” The Good Robot (podcast). tbd",
     "headline_url": "https://www.digitalearth.art/break-the-digital-monoculture-jason-edward-lewis",
@@ -6229,8 +6554,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/19/2021",
+    "end date": "09/19/2021",
     "headline": "Computation, Philosophy, and Indigenous Futures: A Conversation with Jason Edward Lewis",
     "description": "Pascariu, Casiana. “Computation, Philosophy, and Indigenous Futures: A Conversation with Jason Edward Lewis”. EPIC - Ethnopraxis in Industry Association. Sept. 19, 2021.",
     "headline_url": "https://www.epicpeople.org/computation-philosophy-indigenous-futures-jason-edward-lewis/",
@@ -6242,8 +6567,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/08/2021",
+    "end date": "09/08/2021",
     "headline": "Indigenous AI 101",
     "description": "Doyle-Burke, Dylan and Jessie Smith (hosts). “Indigenous AI 101.” <em>Radical AI </em>(podcast). Sept. 8, 2021.",
     "headline_url": "https://www.radicalai.org/indigenous-ai",
@@ -6268,8 +6593,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "01/08/2021",
+    "end date": "01/08/2021",
     "headline": "Indigenous Futurisms",
     "description": "Young, Norah (host). “Indigenous Futurisms.” Kim Kaschor (host). <em>Spark</em>, CBC. Toronto/Montreal. Jan. 8, 2021.",
     "headline_url": "",
@@ -6281,8 +6606,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "12/22/2020",
+    "end date": "12/22/2020",
     "headline": "Protocols, Permissions, and Non-Human Communication with the Indigenous Protocol and Artificial Intelligence Working Group",
     "description": "Dryhurst, Mat and Holly Herndon (hosts). “Protocols, Permissions, and Non-Human Communication with the Indigenous Protocol and Artificial Intelligence Working Group.” With Suzanne Kite. <em>Interdependence </em>(podcast). Dec. 22, 2020.",
     "headline_url": "",
@@ -6294,8 +6619,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "11/15/2020",
+    "end date": "11/15/2020",
     "headline": "Machines as kin or the new colonisers? Indigenous tech revolutionaries rethinking A.I",
     "description": "Mitchell, Natasha (host). “Machines as kin or the new colonisers? Indigenous tech revolutionaries rethinking A.I.” With Angie Abdilla. <em>Science Friction</em> (podcast). November 15, 2020.",
     "headline_url": "",
@@ -6307,8 +6632,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2020",
-    "end date": "01/01/2020",
+    "start date": "10/08/2020",
+    "end date": "10/08/2020",
     "headline": "Making Kin with the Machines",
     "description": "Brinkman, Demetrios (host). “Making Kin with the Machines”. <em>Are You a Robot?</em> (podcast). October 8, 2020.",
     "headline_url": "",
@@ -6320,8 +6645,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "07/01/2019",
+    "end date": "07/01/2019",
     "headline": "SIGGRAPH Art Gallery 2018",
     "description": "Haruguchi, Iwao. “SIGGRAPH Art Gallery 2018.” DiVA Digital, Interactive and Visual Arts, vol. 46, Summer 2019, 20-21.",
     "headline_url": "",
@@ -6333,8 +6658,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "06/01/2019",
+    "end date": "06/01/2019",
     "headline": "Concevoir l",
     "description": "“Concevoir l’intelligence artificielle autrement.” <em>Le Devoir.</em> June 2019. https://www.ledevoir.com/contenu-commandite/556637/concevoir-l-intelligence-artificielle-autrement.",
     "headline_url": "",
@@ -6346,8 +6671,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "04/29/2019",
+    "end date": "04/29/2019",
     "headline": "Concordia",
     "description": "Murdoch, Andy. “Concordia’s Jason Edward Lewis wants ethical artificial intelligence with an Indigenous worldview.” Concordia University News. April 29, 2019. http://www.concordia.ca/news/stories/2019/04/30/concordias-jason-lewis-wants-ethical-artificial-intelligence-with-an-indigenous-worldview.html",
     "headline_url": "",
@@ -6359,8 +6684,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "01/14/2019",
+    "end date": "01/14/2019",
     "headline": "Staking a Claim in a Virtual World",
     "description": "<em>APTN News</em>. “Staking a Claim in a Virtual World.” Video interview, <em>YouTube</em>, 2:24, January 14, 2019. https://youtu.be/5uayGAhW_Pg .",
     "headline_url": "",
@@ -6372,8 +6697,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "09/06/2018",
+    "end date": "09/06/2018",
     "headline": "Indigenous peoples are decolonizing virtual worlds",
     "description": "Keating, Cecilia. “Indigenous peoples are decolonizing virtual worlds.” <em>High Country News</em>. September 6, 2018.",
     "headline_url": "",
@@ -6385,8 +6710,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "06/12/2018",
+    "end date": "06/12/2018",
     "headline": "Jason Edward Lewis",
     "description": "Couture, Sadie. “Jason Edward Lewis”. <em>COHDScast</em>, Concordia Centre for Oral History and Digital Storytelling. June 12, 2018.",
     "headline_url": "",
@@ -6398,8 +6723,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "06/01/2018",
+    "end date": "06/01/2018",
     "headline": "Indigenous Futurism & Aboriginal Territories in Cyberspace with Jason Edward Lewis",
     "description": "Bye, Kent. “Indigenous Futurism &amp; Aboriginal Territories in Cyberspace with Jason Edward Lewis”. <em>Voices of VR Podcast</em>. June 1, 2018.",
     "headline_url": "",
@@ -6411,8 +6736,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "05/03/2018",
+    "end date": "05/03/2018",
     "headline": "The Sun Never Sets on AbTeC Island",
     "description": "Pabani, Aliya and Allie Graham. “The Sun Never Sets on AbTeC Island.” <em>Canada Land Show. </em>May 3, 2018.",
     "headline_url": "",
@@ -6424,8 +6749,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "02/10/2018",
+    "end date": "02/10/2018",
     "headline": "La r é conciliation peut-elle se faire par les arts?",
     "description": "Baillargeon, Stéphane and Catherine Lalonde. “La réconciliation peut-elle se faire par les arts?” <em>Le Devoir. </em>February 10, 2018.",
     "headline_url": "",
@@ -6450,8 +6775,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "10/30/2017",
+    "end date": "10/30/2017",
     "headline": "Dunk,  Renée",
     "description": "Dunk, Renée. ”Indigenous digital art -- past, present and future.” Concordia University. October 30, 2017.",
     "headline_url": "",
@@ -6463,8 +6788,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "10/17/2017",
+    "end date": "10/17/2017",
     "headline": "ImagineNATIVE gathers dark VR visions of the future",
     "description": "Whyte, Murray. “ImagineNATIVE gathers dark VR visions of the future.” <em>Toronto Star. </em>October 17, 2017.",
     "headline_url": "",
@@ -6476,8 +6801,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "09/01/2017",
+    "end date": "09/01/2017",
     "headline": "Artist Interview",
     "description": "Létourneau, André Eric and Cynthia Noury. “Artist Interview.” <em>Archee : cyberart et cyberculture artistique</em>, September 1, 2017.",
     "headline_url": "",
@@ -6489,8 +6814,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "08/16/2017",
+    "end date": "08/16/2017",
     "headline": "Games and Culture",
     "description": "Lum, Burt and Ryan Ozawa. “Games and Culture.” <em>Bytemarks Café</em>, Hawiian Public Radio. August 16, 2017.",
     "headline_url": "",
@@ -6502,8 +6827,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "06/29/2017",
+    "end date": "06/29/2017",
     "headline": "Indigenous artists create virtual-reality vision of a future Canada",
     "description": "McGinn, Dave. “Indigenous artists create virtual-reality vision of a future Canada.” <em>The Globe and Mail. </em>June 29, 2017.",
     "headline_url": "",
@@ -6515,8 +6840,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "05/28/2017",
+    "end date": "05/28/2017",
     "headline": "Your Guide to Montreal",
     "description": "Ocelotl Aquirre, Oscar and Nahka Bertrand, Agathe Tournoux. “Your Guide to Montreal’s Hidden Indigenous Character.” <em>CBC News. </em>May 28, 2017.",
     "headline_url": "",
@@ -6528,8 +6853,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "05/18/2017",
+    "end date": "05/18/2017",
     "headline": "A New Era of Storytelling Blends Technology, Culture",
     "description": "Galdeira, Kyle. “A New Era of Storytelling Blends Technology, Culture.” <em>Kamehameha Schools. </em>May 18, 2017.",
     "headline_url": "",
@@ -6541,8 +6866,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "05/01/2017",
+    "end date": "05/01/2017",
     "headline": "Imaginer son avenir",
     "description": "Rettino-Parazelli, Karl. “Imaginer son avenir.” <em>Le Devoir. </em>May 1, 2017.",
     "headline_url": "",
@@ -6554,8 +6879,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "04/19/2017",
+    "end date": "04/19/2017",
     "headline": "Episode 3 - Jason Lewis",
     "description": "Létourneau, André Éric. “Episode 3 - Jason Lewis.” <em>Hex_Wave </em>by<em> Hexagram. </em>April 19, 2017.",
     "headline_url": "",
@@ -6567,8 +6892,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "11/14/2016",
+    "end date": "11/14/2016",
     "headline": "Playing in a Decolonized World",
     "description": "Guevara, Emilee. “Playing in a Decolonized World.” <em>The Link</em>, November 14, 2016.",
     "headline_url": "",
@@ -6593,8 +6918,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "10/01/2016",
+    "end date": "10/01/2016",
     "headline": "A Meeting Ground Without Borders",
     "description": "Lejtenyi, Patrick. “A Meeting Ground Without Borders.” <em>Concordia University Magazine </em>(Fall 2016): 51 - 55.",
     "headline_url": "",
@@ -6606,8 +6931,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "06/02/2016",
+    "end date": "06/02/2016",
     "headline": "The Difficult History of Indigenous People in Video Games",
     "description": "Delamont, Kieran. “The Difficult History of Indigenous People in Video Games.” <em>The Atlantic Monthly</em>, June 2, 2016.",
     "headline_url": "",
@@ -6619,8 +6944,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "05/08/2016",
+    "end date": "05/08/2016",
     "headline": "Revendications territoriales…dans le cyberspace",
     "description": "Benessaieh, Karim. “Revendications territoriales…dans le cyberspace.” <em>La Presse</em>, May 8, 2016.",
     "headline_url": "",
@@ -6632,8 +6957,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/01/2016",
+    "end date": "04/01/2016",
     "headline": "Milieux Institute: Concordia",
     "description": "Seidman, Karen. “Milieux Institute: Concordia’s cutting-edge hub.” <em>Montreal Gazette</em>, April 1, 2016.",
     "headline_url": "",
@@ -6645,8 +6970,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/11/2016",
+    "end date": "04/11/2016",
     "headline": "Indigenous students call for more cultural spaces at Concordia University",
     "description": "Fennario, Tom. “Indigenous students call for more cultural spaces at Concordia University.” <em>Aboriginal Peoples Television Network</em>. April 11, 2016.",
     "headline_url": "",
@@ -6658,8 +6983,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/01/2016",
+    "end date": "04/01/2016",
     "headline": "Indigenous Video Games You Should Download",
     "description": "“Indigenous Video Games You Should Download.” <em>Muskrat Magazine</em>, April 1, 2016.",
     "headline_url": "",
@@ -6671,8 +6996,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "04/11/2016",
+    "end date": "04/11/2016",
     "headline": "Indigenous students call for more cultural spaces at Concordia University",
     "description": "Fennario, Tom. “Indigenous students call for more cultural spaces at Concordia University.” <em>Aboriginal Peoples Television Network</em>. April 11, 2016.",
     "headline_url": "",
@@ -6684,8 +7009,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "03/31/2016",
+    "end date": "03/31/2016",
     "headline": "Students petition for more Native engagement",
     "description": "Deer, Jessica. “Students petition for more Native engagement.” <em>The Eastern Door</em>. Kahnawake Mohawk Territory, QC. March 31, 2016.",
     "headline_url": "",
@@ -6697,8 +7022,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "03/22/2016",
+    "end date": "03/22/2016",
     "headline": "Reimagining Native Americans in the Arts",
     "description": "“Reimagining Native Americans in the Arts”. <em>Al Jazeera</em>. March 22, 2016. (TimeTraveller™)",
     "headline_url": "",
@@ -6710,8 +7035,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "03/07/2016",
+    "end date": "03/07/2016",
     "headline": "Entre inquiétude et espoir: des Autochtones dessinent leur avenir",
     "description": "Provost, Anne-Marie. “Entre inquiétude et espoir: des Autochtones dessinent leur avenir.” <em>ICI Montreal</em>,<em> CBC</em>. March 7, 2016.",
     "headline_url": "",
@@ -6723,8 +7048,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "02/22/2016",
+    "end date": "02/22/2016",
     "headline": "Initiative for Indigenous Futures, la présence autochtone dans l",
     "description": "“Initiative for Indigenous Futures, la présence autochtone dans l’avenir.” <em>VICE du Jour Canada</em>. February 22, 2016.",
     "headline_url": "",
@@ -6736,8 +7061,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "02/05/2016",
+    "end date": "02/05/2016",
     "headline": "Concordian creates visuals for Elton John",
     "description": "Gibbons, James. “Concordian creates visuals for Elton John’ latest.” Concordia University. February 5, 2016.",
     "headline_url": "",
@@ -6749,8 +7074,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "01/29/2016",
+    "end date": "01/29/2016",
     "headline": "Imagining Indigenous Futures",
     "description": "Wohlberg, Megan. “Imagining Indigenous Futures.” <em>Edge North.</em> January 29, 2016.",
     "headline_url": "",
@@ -6775,8 +7100,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "01/25/2016",
+    "end date": "01/25/2016",
     "headline": "Fully Empowered ‘Digital Natives",
     "description": "Durand, Christian. “Fully Empowered ‘Digital Natives’: A new Concordia-led partnership aims to equip Aboriginal youth with tools to shape their future.” Concordia University. January 25, 2016.",
     "headline_url": "",
@@ -6788,8 +7113,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "08/21/2015",
+    "end date": "08/21/2015",
     "headline": "Rattlesnake, word creatures, and PoEMMs you can touch",
     "description": "“Rattlesnake, word creatures, and PoEMMs you can touch.” Concordia University. August 21, 2015.",
     "headline_url": "",
@@ -6801,8 +7126,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "04/01/2015",
+    "end date": "04/01/2015",
     "headline": "Great Concordians: Jason Edward Lewis",
     "description": "“Great Concordians: Jason Edward Lewis.” Concordia University. April 2015.",
     "headline_url": "",
@@ -6814,8 +7139,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "11/06/2014",
+    "end date": "11/06/2014",
     "headline": "University Rankings 2015: Methodology",
     "description": "Dwyer, Mary. “University Rankings 2015: Methodology.” <em>Macleans.</em> November 6, 2014.",
     "headline_url": "",
@@ -6827,8 +7152,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2014",
-    "end date": "01/01/2014",
+    "start date": "08/06/2014",
+    "end date": "08/06/2014",
     "headline": "Poetic Codings @ SJICA",
     "description": "Lautamo, Mikko. “Poetic Codings @ SJICA.” <em>Square Cylinder</em>. August 6, 2014.",
     "headline_url": "",
@@ -6840,8 +7165,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "12/18/2013",
+    "end date": "12/18/2013",
     "headline": "Artist Profile: Skawennati – Kahnawake Mohawk",
     "description": "Garlow, Nahnda. “Artist Profile: Skawennati – Kahnawake Mohawk.” <em>Two Row Times.</em> December 18, 2013. (Aboriginal Territories in Cyberspace.)",
     "headline_url": "",
@@ -6853,8 +7178,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "10/12/2013",
+    "end date": "10/12/2013",
     "headline": "Ghost Dance at Ryerson Image Centre: outrage for the past, hope for the future",
     "description": "Whyte, Murray. “Ghost Dance at Ryerson Image Centre: outrage for the past, hope for the future.” <em>Toronto Star</em>. October 12, 2013.",
     "headline_url": "",
@@ -6866,8 +7191,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "06/19/2013",
+    "end date": "06/19/2013",
     "headline": "Learning to design new worlds",
     "description": "Fennario, Tom. “Learning to design new worlds”. <em>Aboriginal Peoples Television Network</em>. APTN Montreal. June 19, 2013.",
     "headline_url": "",
@@ -6879,8 +7204,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "01/25/2013",
+    "end date": "01/25/2013",
     "headline": "Read a life story from the Human Library",
     "description": "Scott, Marian. “Read a life story from the Human Library.” <em>Montreal Gazette.</em> January 25, 2013.",
     "headline_url": "",
@@ -6892,8 +7217,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "01/25/2013",
+    "end date": "01/25/2013",
     "headline": "The Human Library",
     "description": "Mennie, James. “The Human Library.” <em>Montreal Gazette.</em> January 25, 2013. Audio interview.",
     "headline_url": "",
@@ -6905,8 +7230,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "10/20/2012",
+    "end date": "10/20/2012",
     "headline": "Un premiere jeu video Mohawk réalisé par des autochtones de Kahnawake",
     "description": "“Un premiere jeu video Mohawk réalisé par des autochtones de Kahnawake”. Nouvelles Regionales de Montreal, <em>Premiere Chaine</em>, Radio-Canada Montreal. Louise Rousseau (Producer), Eve Payette (Reporter). October 20, 2012.",
     "headline_url": "",
@@ -6918,8 +7243,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "10/20/2012",
+    "end date": "10/20/2012",
     "headline": "Aboriginal video game puts modern twist on tradition of storytelling",
     "description": "“Aboriginal video game puts modern twist on tradition of storytelling”. <em>CTV News</em>, CTV Montreal. Colin Grant (Producer), Aphrodite Salas (Reporter). October 20, 2012.",
     "headline_url": "",
@@ -6931,8 +7256,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "07/10/2012",
+    "end date": "07/10/2012",
     "headline": "Poetry for Smartphones",
     "description": "“Poetry for Smartphones”, <em>Click</em>, BBC, London. Colin Grant (Producer), Gareth Mitchell (Host). July 10, 2012.",
     "headline_url": "",
@@ -6944,8 +7269,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "05/07/2012",
+    "end date": "05/07/2012",
     "headline": "The Place to Be is Here",
     "description": "“The Place to Be is Here.” <em>Concordia Magazine</em>, Concordia University, Montreal, QC. May 7, 2012.",
     "headline_url": "",
@@ -6957,8 +7282,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "03/03/2012",
+    "end date": "03/03/2012",
     "headline": "Electric Powwows, Speaking Indigenously, and Claiming Cyberspace",
     "description": "“Electric Powwows, Speaking Indigenously, and Claiming Cyberspace.” Jodie Martinson (Producer), Norah Young (Host). <em>Spark</em>, CBC. Toronto/Montreal. March 3, 2012.",
     "headline_url": "",
@@ -6970,8 +7295,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "11/27/2011",
+    "end date": "11/27/2011",
     "headline": "2067: Indigenous Futures",
     "description": "Pelletier, Francine. “2067: Indigenous Futures.”<em> Thinking Out Loud. </em>November 27, 2011.",
     "headline_url": "",
@@ -6983,8 +7308,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "03/27/2011",
+    "end date": "03/27/2011",
     "headline": "Aboriginal Territories in Cyberspace",
     "description": "“Aboriginal Territories in Cyberspace.” Judith Schuyler (Producer). <em>Aboriginal Voices Radio</em>, Ottawa, ON. 27 March 2011.",
     "headline_url": "",
@@ -6996,8 +7321,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "04/01/2009",
+    "end date": "04/01/2009",
     "headline": "From First Nations to Second Life",
     "description": "Di Giorgio, Anna. “From First Nations to Second Life.” <em>Concordia University Magazine</em>. Concordia University, Montreal, QC. Spring 2009 .",
     "headline_url": "",
@@ -7009,8 +7334,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "09/03/2009",
+    "end date": "09/03/2009",
     "headline": "Taking Tradition to Cyberspace",
     "description": "Herland, Karen. “Taking Tradition to Cyberspace.” <em>Concordia Journal</em> 5, no. 1. Concordia University, Montreal, QC. September 3, 2009.",
     "headline_url": "",
@@ -7022,8 +7347,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "04/01/2009",
+    "end date": "04/01/2009",
     "headline": "From First Nations to Second Life",
     "description": "Di Giorgio, Anna. “From First Nations to Second Life.” <em>Concordia University Magazine</em>. Concordia University, Montreal, QC. Spring 2009 .",
     "headline_url": "",
@@ -7035,8 +7360,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "11/01/2008",
+    "end date": "11/01/2008",
     "headline": "Elektra: Carte blanche a la Maison des Métalos",
     "description": "“Elektra: Carte blanche a la Maison des Métalos.” <em>Musiques et Cultures Digitales</em> 49, Paris, France. November 2008.",
     "headline_url": "",
@@ -7048,8 +7373,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "09/25/2008",
+    "end date": "09/25/2008",
     "headline": "Elektra, invite fusionnel de la Maison des Métalos",
     "description": "“Elektra, invite fusionnel de la Maison des Métalos.” <em>Liberation.fr</em>, Paris, France. September 25, 2008.",
     "headline_url": "",
@@ -7061,8 +7386,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "06/25/2008",
+    "end date": "06/25/2008",
     "headline": "Meta-Networkers",
     "description": "“Meta-Networkers.” Portland Phoenix, Portland, ME, USA. June 25, 2008.",
     "headline_url": "",
@@ -7074,8 +7399,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2008",
-    "end date": "01/01/2008",
+    "start date": "06/19/2008",
+    "end date": "06/19/2008",
     "headline": "Talk Exchange",
     "description": "“Talk Exchange.” Go Weekly Entertainment Section, Portland Press Herald, Portland, ME, USA. June 19, 2008. (section cover)",
     "headline_url": "",
@@ -7087,8 +7412,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "08/07/2007",
+    "end date": "08/07/2007",
     "headline": "Flights of Fancy",
     "description": "“Flights of Fancy.” Christopher De Wolf, <em>National Post</em>, Toronto, ON. 7 August 2007.",
     "headline_url": "",
@@ -7100,8 +7425,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "07/16/2007",
+    "end date": "07/16/2007",
     "headline": "Terminally Bored?",
     "description": "“Terminally Bored?” Nadja Sayej, Globe and Mail, Toronto, ON. 16 July 2007.",
     "headline_url": "",
@@ -7113,8 +7438,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "07/12/2007",
+    "end date": "07/12/2007",
     "headline": "Airport Art",
     "description": "“Airport Art.” Peter Goddard, <em>The Star.com</em>, Toronto, ON. 12 July 2007.",
     "headline_url": "",
@@ -7126,8 +7451,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "07/01/2007",
+    "end date": "07/01/2007",
     "headline": "Romancing the Geek:  A Review of Everything You Thought We",
     "description": "“Romancing the Geek: <em>A Review of Everything You Thought We’d Forgotten.</em>” Skawennati Fragnito, <em>BlackFlash</em> 24. no. 3 (Spring/Summer 2007).",
     "headline_url": "",
@@ -7139,8 +7464,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "04/19/2007",
+    "end date": "04/19/2007",
     "headline": "Vitalsigns",
     "description": "“Vitalsigns.” Christopher DeWolf, <em>Montreal Gazette</em>, Montreal, Quebec. 19 April 2007.",
     "headline_url": "",
@@ -7152,8 +7477,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "01/27/2007",
+    "end date": "01/27/2007",
     "headline": "5 á 6",
     "description": "“5 á 6.” Katherine Gomby (Producer). <em>CBC National Radio</em>, Montreal, Quebec. 27 January 2007.",
     "headline_url": "",
@@ -7165,8 +7490,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "01/04/2007",
+    "end date": "01/04/2007",
     "headline": "NoiseMakers 2007: Digital graffitist",
     "description": "“NoiseMakers 2007: Digital graffitist.” <em>Montreal Mirror.</em> 4 January 2007.",
     "headline_url": "",
@@ -7178,8 +7503,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "11/28/2006",
+    "end date": "11/28/2006",
     "headline": "Adopted Out",
     "description": "“Adopted Out.” Youngdeer, Merrit (Producer). Live radio interview on Native America Calling. Albuquerque, NM. 28 November 2006.",
     "headline_url": "",
@@ -7191,8 +7516,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "04/17/2006",
+    "end date": "04/17/2006",
     "headline": "Native Poets",
     "description": "“Native Poets.” Gatewood, Terra (Producer). Live radio interview on Native America Calling. Albuquerque, NM. 17 April 2006.",
     "headline_url": "",
@@ -7204,8 +7529,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "04/06/2006",
+    "end date": "04/06/2006",
     "headline": "Writing Material: Text-messaging as public art",
     "description": "“Writing Material: Text-messaging as public art.” <em>Concordia Journal</em> 1, no. 11. 6 April 2006.",
     "headline_url": "",
@@ -7217,8 +7542,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2005",
-    "end date": "01/01/2005",
+    "start date": "05/19/2005",
+    "end date": "05/19/2005",
     "headline": "Mobile Digital Commons Net explores politics and poetics",
     "description": "“Mobile Digital Commons Net explores politics and poetics.” <em>Concordia Thursday Report </em>21, no. 6. 19 May 2005.",
     "headline_url": "",
@@ -7230,8 +7555,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2004",
-    "end date": "01/01/2004",
+    "start date": "10/07/2004",
+    "end date": "10/07/2004",
     "headline": "Online community for handheld technology",
     "description": "“Online community for handheld technology.” <em>Concordia’s Thursday Report</em> 29, no. 3. 7 October 2004.",
     "headline_url": "",
@@ -7243,8 +7568,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2000",
-    "end date": "01/01/2000",
+    "start date": "11/01/2000",
+    "end date": "12/01/2000",
     "headline": "Text Tunes",
     "description": "“Text Tunes.” <em>artbyte,</em> November-December 2000.",
     "headline_url": "",
@@ -7295,8 +7620,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "04/01/2017",
+    "end date": "04/01/2017",
     "headline": "Coded Territories: Tracing Indigenous Pathways in New Media. Eds. Steve Loft & Kerry Swanson. Calgary: University of Alberta Press, 2014. [Review]",
     "description": "McMahon, Rob. “Coded Territories: Tracing Indigenous Pathways in New Media. Eds. Steve Loft &amp; Kerry Swanson. Calgary: University of Alberta Press, 2014. [Review].” <em>BC Studies: The British Columbia Quarterly </em>193 (Spring 2017).",
     "headline_url": "",
@@ -7464,8 +7789,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "12/12/2009",
+    "end date": "12/12/2009",
     "headline": "Mobile Media Poetics",
     "description": "Raley, Rita. “Mobile Media Poetics.” In <em>The Present and Future of Humanist Inquiry in the</em><em> </em><em>Digital Field</em>, Digital Arts and Culture 2009, Arts Computation Engineering, UC Irvine (December 12, 2009).",
     "headline_url": "",
@@ -7529,8 +7854,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "09/11/2021",
+    "end date": "09/12/2021",
     "headline": "Imagining Indigenous AI Futures",
     "description": "<em>Imagining Indigenous AI Futures. </em>With Suzanne Kite, Michelle Brown and Ceyda Yolgörmez. Ars Electronica Festival, Linz, Germany. Sept. 11 - 12, 2021.",
     "headline_url": "",
@@ -7542,8 +7867,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "08/13/2021",
+    "end date": "08/15/2021",
     "headline": "Imagining Indigenous AI Futures",
     "description": "<em>Imagining Indigenous AI Futures. </em>With Suzanne Kite, Michelle Brown and Ceyda Yolgörmez. Future of Code Politics. Gründerin der Ethical Tech Society Lorena Jaume-Palasí, der Techniksoziologin Fiona Krakenbürger, Initiativen CodingRights, Musea M.A.M.I. und Indigenous Protocols and AI Working Group. Kampnagel, Germany. August 13 - 15, 2021.",
     "headline_url": "",
@@ -7555,8 +7880,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "05/27/2021",
+    "end date": "06/04/2021",
     "headline": "Imagining Indigenous AI Futures",
     "description": "<em>Imagining Indigenous AI Futures. </em>With Suzanne Kite, Michelle Brown and Ceyda Yolgörmez. Congress 2021, University of Alberta, Edmonton AB. May 27 - June 4, 2021.",
     "headline_url": "",
@@ -7568,8 +7893,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "11/16/2021",
+    "end date": "11/20/2021",
     "headline": "Indigenous Language in the Digital Realm Think Tank",
     "description": "<em>Indigenous Language in the Digital Realm Think Tank, </em>Banff Centre for Arts and Creativity, Banff, AB. 16 - 20 November 2021. Co-lead.",
     "headline_url": "",
@@ -7581,8 +7906,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "11/09/2021",
+    "end date": "11/13/2021",
     "headline": "*ai::Anishinaabemowin",
     "description": "<em>*ai::Anishinaabemowin, </em>Indigenous Knowledge, Artificial Intelligence, and Digital Worlds. Indigenous Digital Delegation at MIT, MIT Co-Creation Lab, MIT, Boston, MA. 9 - 13 November, 2021.",
     "headline_url": "",
@@ -7594,8 +7919,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2021",
-    "end date": "01/01/2021",
+    "start date": "08/19/2021",
+    "end date": "08/22/2021",
     "headline": "Symposium on the Future Imaginary 4",
     "description": "<em>Symposium on the Future Imaginary 4</em>. Co-organizer; Davis Heslep, lead organizer. Western Arctic Moving Pictures, Yellowknife, NWT. August 19 - 22, 2021.",
     "headline_url": "",
@@ -7607,8 +7932,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "06/01/2019",
+    "end date": "06/01/2019",
     "headline": "Indigenous Protocol and A.I",
     "description": "<em>Indigenous Protocol and A.I</em>. <em>Workshop 2.</em> Kahala, Oahu, HI. 26 May - 1 June, 2019.",
     "headline_url": "",
@@ -7620,8 +7945,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2019",
-    "end date": "01/01/2019",
+    "start date": "03/02/2019",
+    "end date": "03/03/2019",
     "headline": "Indigenous Protocol and A.I",
     "description": "<em>Indigenous Protocol and A.I</em>. <em>Workshop 1. </em>Ka Weiwei Collective and LAVA Lab, University of Hawai‘i at Manoa, Honolulu, HI. 2 - 3 March 2019.",
     "headline_url": "",
@@ -7633,8 +7958,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "07/01/2017",
+    "end date": "08/01/2017",
     "headline": "Skins 6.0: Kanaeokana/He Au Hou : Making Mo’olelo Through Video Games 2",
     "description": "<em>Skins 6.0: Kanaeokana/He Au Hou : Making Mo’olelo Through Video Games 2</em>. With Skawennati. Hālau ‘Īnana, Kamehameha Schools, Honolulu, HI. Co-organizer. July - August 2017.",
     "headline_url": "",
@@ -7646,8 +7971,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "05/24/2018",
+    "end date": "05/24/2018",
     "headline": "Achimostawinan Games - Indigenous Futures Cluster Presents",
     "description": "Achimostawinan Games - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. May 24, 2018.",
     "headline_url": "",
@@ -7659,8 +7984,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "04/07/2018",
+    "end date": "04/07/2018",
     "headline": "Suzanne Kite - Indigenous Futures Cluster Presents",
     "description": "Suzanne Kite - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. April 7, 2018.",
     "headline_url": "",
@@ -7672,8 +7997,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "04/06/2018",
+    "end date": "04/06/2018",
     "headline": "Ryan McMahon - Indigenous Futures Cluster Presents",
     "description": "Ryan McMahon - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. April 6, 2018.",
     "headline_url": "",
@@ -7685,8 +8010,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2018",
-    "end date": "01/01/2018",
+    "start date": "03/26/2018",
+    "end date": "03/26/2018",
     "headline": "Nathan Young - Indigenous Futures Cluster Presents",
     "description": "Nathan Young - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. March 26, 2018.",
     "headline_url": "",
@@ -7698,8 +8023,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "11/29/2017",
+    "end date": "12/03/2017",
     "headline": "Symposium on the Future Imaginary 3",
     "description": "<em>Symposium on the Future Imaginary 3</em>. Co-organizer; Julie Nagam, lead organizer. Winnipeg Art Gallery, Winnipeg, MB. Co-organizer. November 29 - December 3, 2017.",
     "headline_url": "",
@@ -7711,8 +8036,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/13/2017",
+    "end date": "12/13/2017",
     "headline": "June Scudeler - Indigenous Futures Cluster Presents",
     "description": "June Scudeler - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. December 13, 2017.",
     "headline_url": "",
@@ -7724,8 +8049,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/05/2017",
+    "end date": "12/05/2017",
     "headline": "Kauwila Mahi - Indigenous Futures Cluster Presents",
     "description": "Kauwila Mahi - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. December 5, 2017.",
     "headline_url": "",
@@ -7737,8 +8062,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "12/05/2017",
+    "end date": "12/05/2017",
     "headline": "Noelani Arista - Indigenous Futures Cluster Presents",
     "description": "Noelani Arista - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. December 5, 2017.",
     "headline_url": "",
@@ -7750,8 +8075,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "11/05/2017",
+    "end date": "11/05/2017",
     "headline": "Kristina Baudeman - Indigenous Futures Cluster Presents",
     "description": "Kristina Baudeman - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. November 5, 2017.",
     "headline_url": "",
@@ -7763,8 +8088,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "11/04/2017",
+    "end date": "12/02/2017",
     "headline": "AbTeC Workshop Series",
     "description": "AbTeC Workshop Series. With Skawennati. Leonard &amp; Bina Ellen Art Gallery, Montreal, QC. Co-organizer. November 4 - December 2, 2017.",
     "headline_url": "",
@@ -7776,8 +8101,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "10/27/2017",
+    "end date": "10/27/2017",
     "headline": "Elisa Harkins - Indigenous Futures Cluster Presents",
     "description": "Elisa Harkins - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. October 27, 2017.",
     "headline_url": "",
@@ -7789,8 +8114,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "10/26/2017",
+    "end date": "10/26/2017",
     "headline": "Suzanne Kite - Indigenous Futures Cluster Presents",
     "description": "Suzanne Kite - Indigenous Futures Cluster Presents. Concordia University, Montreal, QC. Organizer. October 26, 2017.",
     "headline_url": "",
@@ -7802,8 +8127,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "07/01/2017",
+    "end date": "08/01/2017",
     "headline": "Skins 5.0: Kanaeokana/He Au Hou: Making Mo’olelo Through Video Games",
     "description": "<em>Skins 5.0: Kanaeokana/He Au Hou: Making Mo’olelo Through Video Games</em>. With Skawennati. Hālau ‘Īnana, Kamehameha Schools, Honolulu, HI. Co-organizer. July - August 2017.",
     "headline_url": "",
@@ -7815,8 +8140,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "03/31/2017",
+    "end date": "03/31/2017",
     "headline": "Zoe Todd - Future Imaginary Lecture Series",
     "description": "Zoe Todd - Future Imaginary Lecture Series. Concordia University, Montreal, QC. Organizer. March 31, 2017.",
     "headline_url": "",
@@ -7828,8 +8153,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2017",
-    "end date": "01/01/2017",
+    "start date": "02/10/2017",
+    "end date": "02/10/2017",
     "headline": "Jolene Rickard - Future Imaginary Lecture Series",
     "description": "Jolene Rickard - Future Imaginary Lecture Series. Concordia University, Montreal, QC. Organizer. February 10, 2017.",
     "headline_url": "",
@@ -7841,8 +8166,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "11/11/2016",
+    "end date": "11/11/2016",
     "headline": "Alan Turner - Future Imaginary Lecture Series",
     "description": "Alan Turner - Future Imaginary Lecture Series. Concordia University, Montreal, QC. Organizer. November 11, 2016.",
     "headline_url": "",
@@ -7854,8 +8179,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2016",
-    "end date": "01/01/2016",
+    "start date": "10/21/2016",
+    "end date": "10/21/2016",
     "headline": "Kim TallBear - Future Imaginary Lecture Series",
     "description": "Kim TallBear - Future Imaginary Lecture Series. Concordia University, Montreal, QC. October 21, 2016.  Symposium on the Future Imaginary 2 . With Skawennati and Stephen Foster. UBC Okanagan, Kelowna, BC. Co-organizer. August 5, 201 6 .",
     "headline_url": "",
@@ -7867,8 +8192,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "10/17/2015",
+    "end date": "10/17/2015",
     "headline": "Symposium on the Future Imaginary",
     "description": "<em>Symposium on the Future Imaginary</em>. With Skawennati. imagineNATIVE Film + Media Arts Festival 2015, Toronto, ON. Co-organizer. October 17, 2015.",
     "headline_url": "",
@@ -7880,8 +8205,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "09/01/2015",
+    "end date": "09/01/2015",
     "headline": "Creating Futures: Visual Art, Film and New Media",
     "description": "<em>Creating Futures: Visual Art, Film and New Media.</em> With Grace Dillon. Symposium on <em>Creating Futures Rooted in Wonder: Bridges Between Indigenous, Science Fiction, and Fairy Tale Studies</em>, Honolulu, HI. September 2015.",
     "headline_url": "",
@@ -7893,8 +8218,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2015",
-    "end date": "01/01/2015",
+    "start date": "05/01/2015",
+    "end date": "05/01/2015",
     "headline": "Aboriginal Territories in Second Life: A How-To Guide",
     "description": "<em>Aboriginal Territories in Second Life: A How-To Guide.</em> With Skawennati. Canadian Indigenous and Native Studies Association, Concordia University, Montreal, QC. Co-organizer. May 2015.",
     "headline_url": "",
@@ -7906,8 +8231,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2013",
-    "end date": "01/01/2013",
+    "start date": "05/01/2013",
+    "end date": "06/01/2013",
     "headline": "Skins 4.0: World Domination",
     "description": "<em>Skins 4.0: World Domination</em>. With Skawennati. Concordia University, Montreal, QC &amp; Kahnawake Education Centre. Co-organizer. May - June 2013.",
     "headline_url": "",
@@ -7919,8 +8244,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "03/01/2012",
+    "end date": "08/01/2012",
     "headline": "Skins 3.0: Extended Play",
     "description": "<em>Skins 3.0: Extended Play</em>. With Skawennati. Concordia University, Montreal, QC &amp; Kahnawake Education Centre. Co-organizer. March - August 2012.",
     "headline_url": "",
@@ -7932,8 +8257,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2012",
-    "end date": "01/01/2012",
+    "start date": "02/01/2012",
+    "end date": "02/01/2012",
     "headline": "Les mots vifs/Woken Words 1",
     "description": "<em>Les mots vifs/Woken Words 1</em>. With Bruno Nadeau, David Johnston and Marc Fournel. Concordia University, Montreal, QC. Co-organizer. February 2012.",
     "headline_url": "",
@@ -7945,8 +8270,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2011",
-    "end date": "01/01/2011",
+    "start date": "08/01/2011",
+    "end date": "08/01/2011",
     "headline": "Skins 2.0: Skins Summer Institute on Aboriginal Storytelling and Video Game Design",
     "description": "<em>Skins 2.0: Skins Summer Institute on Aboriginal Storytelling and Video Game Design</em>. With Skawennati. Concordia University, Montreal, QC. Co-organizer. August 2011.",
     "headline_url": "",
@@ -7958,8 +8283,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2010",
-    "end date": "01/01/2010",
+    "start date": "10/01/2010",
+    "end date": "10/01/2010",
     "headline": "Making Movies in Virtual Worlds: A Machinima Workshop",
     "description": "<em>Making Movies in Virtual Worlds: A Machinima Workshop</em>. With Skawennati and Nancy-Elizabeth Townsend. imagineNATIVE Film + Media Arts Festival, Toronto, ON. Co-organizer. October 2010.",
     "headline_url": "",
@@ -7971,8 +8296,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "10/01/2009",
+    "end date": "10/01/2009",
     "headline": "Bending Letterforms with Mr. Softie",
     "description": "<em>Bending Letterforms with Mr. Softie</em>. With Bruno Nadeau. ATyp09, Mexico City, Mexico. Co-organizer. October 2009.",
     "headline_url": "",
@@ -7984,8 +8309,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "10/01/2009",
+    "end date": "10/01/2009",
     "headline": "Computational Typography with the NextText Library",
     "description": "<em>Computational Typography with the NextText Library</em>. With Elias Zananiri. ATyp09, Mexico City, Mexico. Co-organizer. October 2009.",
     "headline_url": "",
@@ -7997,8 +8322,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2009",
-    "end date": "01/01/2009",
+    "start date": "09/01/2008",
+    "end date": "06/01/2009",
     "headline": "Skins 1.0: Workshop on Aboriginal Storytelling and Video Game Design",
     "description": "<em>Skins 1.0: Workshop on Aboriginal Storytelling and Video Game Design</em>. With Skawennati. Kahnawake Survival School, Kahnawake First Nation, QC. Co-organizer. September 2008 - June 2009.",
     "headline_url": "",
@@ -8010,8 +8335,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2007",
-    "end date": "01/01/2007",
+    "start date": "11/01/2007",
+    "end date": "11/01/2007",
     "headline": "Aboriginal Territories in Cyberspace Second International Network Workshop",
     "description": "<em>Aboriginal Territories in Cyberspace Second International Network Workshop</em>. With Skawennati. Hexagram Research Institute, Concordia University, Montreal, QC. Co-organizer. November 2007.",
     "headline_url": "",
@@ -8023,8 +8348,8 @@ window.__TIMELINE_DATA__ = [
     "category_group": ""
   },
   {
-    "start date": "01/01/2006",
-    "end date": "01/01/2006",
+    "start date": "11/01/2006",
+    "end date": "11/01/2006",
     "headline": "Aboriginal Territories in Cyberspace First International Network Workshop",
     "description": "<em>Aboriginal Territories in Cyberspace First International Network Workshop</em>. With Skawennati. Hexagram Research Institute, Concordia University, Montreal, QC. Co-organizer. November 2006.",
     "headline_url": "",

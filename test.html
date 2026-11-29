@@ -289,6 +289,28 @@ function runTests(fw) {
   dr = fw.CVFormat._gdocParseDateRange('garbage-xyz-!!');
   assert(eq(dr, [null, null]), 'unparseable → [null, null]', dr, [null, null]);
 
+  // ── gdocExtractBibDate ───────────────────────────────────────────────────
+  section('gdocExtractBibDate — month/day from citation text');
+
+  const bibCases = [
+    ['Keynote. Oct. 22, 2021.', 2021, undefined, ['10/22/2021', '10/22/2021'], 'Mon. D, YYYY'],
+    ['Panel. Jun. 26-29, 2019.', 2019, undefined, ['06/26/2019', '06/29/2019'], 'Mon. D-D, YYYY (day range)'],
+    ['Oct. 22 – Nov. 3, 2021', 2021, undefined, ['10/22/2021', '11/03/2021'], 'Mon D – Mon D, YYYY'],
+    ['22 October 2021', 2021, undefined, ['10/22/2021', '10/22/2021'], 'D Month YYYY'],
+    ['Leonardo 51, No. 4, (pp. 422 – 423) August 2018.', 2018, undefined, ['08/01/2018', '08/01/2018'], 'Month YYYY in citation'],
+    ['May - June 2013.', 2013, undefined, ['05/01/2013', '06/01/2013'], 'Month - Month YYYY'],
+    ['Bilston, U.K. December 2011 - February 2012.', 2011, 2012, ['12/01/2011', '02/01/2012'], 'cross-year month range'],
+    ['Artrain USA. Fall 2004 - Summer 2007.', 2007, undefined, ['10/01/2004', '07/01/2007'], 'cross-year season range'],
+    ['Conference, December 12 - 15, Irvine: UC Irvine. 2009.', 2009, undefined, ['12/12/2009', '12/15/2009'], 'month/day without year → entry year'],
+    ['Sept. 4 – 16. 2004.', 2004, undefined, ['09/04/2004', '09/16/2004'], 'period before year'],
+    ['Marshall McLuhan Lecture. 2021.', 2021, undefined, [null, null], '"Marshall" is not March'],
+    ['Keynote. Oct. 6, 2015.', 2016, undefined, [null, null], 'date in a different year is ignored'],
+  ];
+  for (const [text, y, ey, want, label] of bibCases) {
+    const got = fw.CVFormat._gdocExtractBibDate(text, y, ey);
+    assert(eq(got, want), label, got, want);
+  }
+
   // ── generateTicks safety guard ───────────────────────────────────────────
   section('generateTicks — safety guard (Stage 2 fix)');
 

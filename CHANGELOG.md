@@ -1,5 +1,18 @@
 # Changelog
 
+## Session 25 — 2026-11-29
+
+### CV dates: use month/day from entry text instead of January 1
+- **Bug:** 620 of 649 public CV entries were placed at January 1 of their year. Citation-style entries (Strategy 3) and entries with a bare-year prefix only kept the year, even when the text named the month or day ("… Keynote. Oct. 22, 2021.")
+- New `extract_bib_date()` in `data/cv-data/fetch_cv_from_gdoc.py` and its mirror `gdocExtractBibDate()` in `utilities/cv-utilities.js` (used by `parseGDoc()` and `parseCVText()`) recover the month and day for the entry's year. Handles: `Oct. 22, 2021`, `Jun. 26-29, 2019`, `Oct. 22 – Nov. 3, 2021`, `22 October 2021`, `August 2018`, `May - June 2013`, `December 2011 - February 2012`, `Fall 2004 - Summer 2007`, `Fall 2020`, `Sept. 4 – 16. 2004`, and month/day with the year elsewhere in the entry
+- Takes the last matching date in the text whose year matches the entry's year, so publication years and unrelated dates are ignored; "Marshall" is not read as March
+- Bare-year and year-range prefixes (`2019`, `2011 - 12`) are refined the same way from the entry text
+- Python: dates are matched on `tag.get_text('')`, because `get_text(' ')` inserts spaces inside styled runs ("Oc t.", "S ept")
+- Result: 241 of 674 entries now fall on January 1 (those whose text gives only a year, or that really are in January); 433 carry their actual month or day
+- `cv-data-public.js` regenerated (674 entries, up from 649)
+- `test.html`: 12 new `gdocExtractBibDate` tests; 188/188 passing
+
+---
 ## Session 24 — 2026-04-02
 
 ### Fix: file drop-zone hidden on narrow windows

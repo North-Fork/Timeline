@@ -241,6 +241,107 @@ def parse_date_range(s):
     return None, None
 
 
+# ── Month/day extraction from bibliography-style text ────────────────────────
+# Many entries only carry a bare year as their date (a citation, or a "2019"
+# prefix), while the text itself names the month or day, e.g.
+#   "… Keynote. Oct. 22, 2021."   "… Leonardo 51, No. 4, August 2018."
+#   "… Bilston, U.K. December 2011 - February 2012."
+# extract_bib_date() recovers the month (and day, when given) so the event isn't
+# pinned to January 1.  Pass the RAW text (tag.get_text('')): get_text(' ')
+# inserts spaces inside styled runs ("Oc t.", "S ept").
+# Keep in sync with gdocExtractBibDate() in utilities/cv-utilities.js.
+
+_MON = (r'(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|'
+        r'Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?')
+_YR   = r'((?:19|20)\d{2})'
+_DASH = r'\s*[-–—/]\s*'
+_SEASONS = {'spring': 4, 'summer': 7, 'fall': 10, 'autumn': 10, 'winter': 1}
+# Ordered most → least specific; a span claimed by an earlier pattern is not
+# re-matched by a later one.
+_BIB_PATTERNS = [
+    ('mymy',  re.compile(rf'\b{_MON},?\s+{_YR}{_DASH}{_MON},?\s+{_YR}\b')),          # December 2011 - February 2012
+    ('sysy',  re.compile(rf'\b(Spring|Summer|Fall|Autumn|Winter),?\s+{_YR}{_DASH}(Spring|Summer|Fall|Autumn|Winter),?\s+{_YR}\b', re.I)),  # Fall 2004 - Summer 2007
+    ('mdmdy', re.compile(rf'\b{_MON}\s+(\d{{1,2}}){_DASH}{_MON}\s+(\d{{1,2}})[,.]?\s+{_YR}\b')),  # Oct. 22 - Nov. 3, 2021
+    ('mddy',  re.compile(rf'\b{_MON}\s+(\d{{1,2}})(?:{_DASH}(\d{{1,2}}))?[,.]?\s+{_YR}\b')),     # Oct. 22(-24), 2021
+    ('ddmy',  re.compile(rf'\b(\d{{1,2}})(?:{_DASH}(\d{{1,2}}))?\s+{_MON}[,.]?\s+{_YR}\b')),     # 22(-24) October 2021
+    ('mmy',   re.compile(rf'\b{_MON}{_DASH}{_MON}[,.]?\s+{_YR}\b')),                            # January - March 2013
+    ('my',    re.compile(rf'\b{_MON}[,.]?\s+{_YR}\b')),                                         # August 2018
+    ('sy',    re.compile(rf'\b(Spring|Summer|Fall|Autumn|Winter),?\s+{_YR}\b', re.I)),          # Fall 2020
+]
+# Fallback when no pattern above names the year: a month + day elsewhere in the
+# entry ("December 12 - 15, Irvine … 2009"), taken to be in the entry's year.
+_BIB_MD = re.compile(rf'\b{_MON}\s+(\d{{1,2}})(?:{_DASH}(\d{{1,2}}))?\b(?![,.]?\s*\d)')
+
+def _mon(s):
+    return MONTHS.get(s.lower().rstrip('.')[:3])
+
+def _day_ok(*ds):
+    return all(1 <= d <= 31 for d in ds)
+
+def _bib_match(kind, g, years):
+    """Decode one regex match → (start, end) or None if it doesn't fit `years`."""
+    if kind in ('mymy', 'sysy'):
+        conv = _mon if kind == 'mymy' else (lambda w: _SEASONS[w.lower()])
+        m1, y1, m2, y2 = conv(g[0]), int(g[1]), conv(g[2]), int(g[3])
+        # A cross-year range is accepted if either end falls in the entry's year(s)
+        if m1 and m2 and (y1 in years or y2 in years) and (y1, m1) <= (y2, m2):
+            return fmt(y1, m1), fmt(y2, m2)
+        return None
+    y = int(g[-1])
+    if y not in years:
+        return None
+    if kind == 'mdmdy':
+        m1, d1, m2, d2 = _mon(g[0]), int(g[1]), _mon(g[2]), int(g[3])
+        if m1 and m2 and _day_ok(d1, d2) and m1 <= m2:
+            return fmt(y, m1, d1), fmt(y, m2, d2)
+    elif kind == 'mddy':
+        mo, d1 = _mon(g[0]), int(g[1]); d2 = int(g[2]) if g[2] else d1
+        if mo and _day_ok(d1, d2):
+            return fmt(y, mo, d1), fmt(y, mo, max(d1, d2))
+    elif kind == 'ddmy':
+        d1 = int(g[0]); d2 = int(g[1]) if g[1] else d1; mo = _mon(g[2])
+        if mo and _day_ok(d1, d2):
+            return fmt(y, mo, d1), fmt(y, mo, max(d1, d2))
+    elif kind == 'mmy':
+        m1, m2 = _mon(g[0]), _mon(g[1])
+        if m1 and m2:
+            return fmt(y, m1), fmt(y, max(m1, m2))
+    elif kind == 'my':
+        mo = _mon(g[0])
+        if mo:
+            return fmt(y, mo), fmt(y, mo)
+    elif kind == 'sy':
+        mo = _SEASONS[g[0].lower()]
+        return fmt(y, mo), fmt(y, mo)
+    return None
+
+def extract_bib_date(text, year, end_year=None):
+    """Return (start, end) as MM/DD/YYYY for the last date in `text` that falls
+    in `year` (or starts in year..end_year for a range entry), or (None, None)
+    if the text gives nothing more precise than the bare year."""
+    text = re.sub(r'[\s\xa0]+', ' ', text)
+    text = re.sub(r' ([.,])', r'\1', text)
+    years = set(range(year, (end_year or year) + 1))
+    best, taken = None, []
+    for kind, rx in _BIB_PATTERNS:
+        for m in rx.finditer(text):
+            if any(m.start() < e and s < m.end() for s, e in taken):
+                continue
+            r = _bib_match(kind, m.groups(), years)
+            if not r:
+                continue
+            taken.append((m.start(), m.end()))
+            if best is None or m.start() > best[0]:
+                best = (m.start(), r)
+    if best is None and end_year is None:
+        for m in _BIB_MD.finditer(text):
+            mo, d1 = _mon(m.group(1)), int(m.group(2))
+            d2 = int(m.group(3)) if m.group(3) else d1
+            if mo and _day_ok(d1, d2):
+                best = (m.start(), (fmt(year, mo, d1), fmt(year, mo, max(d1, d2))))
+    return best[1] if best else (None, None)
+
+
 # ── Text splitting ────────────────────────────────────────────────────────────
 
 def split_date_prefix(text):
@@ -472,6 +573,20 @@ def parse_doc(html):
             if start:
                 rest_clean = rest.replace('\xa0', ' ').strip()
                 rest_clean = re.sub(r'\s*\{[^}]*\}\s*$', '', rest_clean).strip()
+                # Bare-year prefix ("2019   Title, Venue, Oct. 3, 2019"):
+                # take month/day from the text when it names a date in that year.
+                yr = re.fullmatch(r'(\d{4})(?:-(\d{2}|\d{4}))?', dc.replace(' ', ''))
+                if yr:
+                    sy = int(yr.group(1))
+                    ey = None
+                    if yr.group(2):
+                        ey = int(yr.group(2)) if len(yr.group(2)) == 4 else (sy // 100) * 100 + int(yr.group(2))
+                    s2, e2 = extract_bib_date(rest.replace('\xa0', ' '), sy, ey)
+                    if s2:
+                        start = s2
+                        # Keep the prefix's end year if the text only gave a start month
+                        if ey is None or int(e2[-4:]) == ey:
+                            end = e2
 
                 headline = rest_clean
                 desc     = ''
@@ -513,10 +628,12 @@ def parse_doc(html):
         years = re.findall(r'\b(19\d{2}|20\d{2})\b', clean_full)
         if years:
             year = int(years[-1])
-            d    = fmt(year)
+            start, end = extract_bib_date(raw_tag, year)
+            if not start:
+                start = end = fmt(year)
             row  = {
-                'start date':  d,
-                'end date':    d,
+                'start date':  start,
+                'end date':    end,
                 # For book chapters: quoted text is the chapter title (preferred for matching).
                 # For books / standalone works: no quotes → fall back to italic title.
                 'headline':    _strategy3_headline(tag, italic_classes, clean_full),
